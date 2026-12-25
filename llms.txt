@@ -9,3 +9,27 @@ Cada página tiene su versión en Markdown (el mismo nombre con .md). El curso e
 ## Tabla de contenido
 
 - [Tabla de contenido](https://aaramirez.github.io/mate-ecuaciones-diferenciales/temario.md)
+
+## Parte 1 · Ecuaciones de primer orden
+
+- [01. Qué es una EDO](https://aaramirez.github.io/mate-ecuaciones-diferenciales/01-que-es-una-ecuacion-diferencial.md)
+- [02. Métodos de primer orden](https://aaramirez.github.io/mate-ecuaciones-diferenciales/02-metodos-de-primer-orden.md)
+- [03. Modelos de primer orden](https://aaramirez.github.io/mate-ecuaciones-diferenciales/03-modelos-de-primer-orden.md)
+
+## Parte 2 · Ecuaciones lineales de orden n
+
+- [04. Teoría lineal](https://aaramirez.github.io/mate-ecuaciones-diferenciales/04-teoria-de-las-lineales.md)
+- [05. Coeficientes constantes](https://aaramirez.github.io/mate-ecuaciones-diferenciales/05-coeficientes-constantes.md)
+- [06. Transformada de Laplace](https://aaramirez.github.io/mate-ecuaciones-diferenciales/06-transformada-de-laplace.md)
+
+## Parte 3 · Series y funciones especiales
+
+- [07. Soluciones en series](https://aaramirez.github.io/mate-ecuaciones-diferenciales/07-soluciones-en-series.md)
+- [08. Frobenius y Bessel](https://aaramirez.github.io/mate-ecuaciones-diferenciales/08-frobenius-y-funciones-especiales.md)
+
+## Parte 4 · Teoría general, sistemas y estabilidad
+
+- [09. Existencia y unicidad](https://aaramirez.github.io/mate-ecuaciones-diferenciales/09-existencia-y-unicidad.md)
+- [10. Sistemas lineales](https://aaramirez.github.io/mate-ecuaciones-diferenciales/10-sistemas-lineales.md)
+- [11. Plano de fase](https://aaramirez.github.io/mate-ecuaciones-diferenciales/11-plano-de-fase.md)
+- [12. Estabilidad](https://aaramirez.github.io/mate-ecuaciones-diferenciales/12-estabilidad.md)
