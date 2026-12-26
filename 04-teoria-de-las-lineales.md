@@ -47,7 +47,7 @@ Si la ecuación viene con un coeficiente $a_0(x)$ delante de $y^{(n)}$, se divid
 
 **Proposición 4.4** (el operador L es lineal). Si $y$ y $z$ tienen $n$ derivadas en $I$ y $\alpha,\beta$ son constantes, entonces $L[\alpha y+\beta z]=\alpha L[y]+\beta L[z]$.
 
-**Demostración · [Proposición 4.4](https://aaramirez.github.io/mate-ecuaciones-diferenciales/04-teoria-de-las-lineales.html#ed04-operador).** La derivada de orden $k$ es lineal: $(\alpha y+\beta z)^{(k)}=\alpha y^{(k)}+\beta z^{(k)}$. Multiplicar por $p_k(x)$ también respeta sumas y múltiplos. Sumando los $n+1$ términos de $L$ (con $p_0=1$) queda $\alpha L[y]+\beta L[z]$. $\blacksquare$
+**Demostración · [Proposición 4.4](https://aaramirez.github.io/mate-ecuaciones-diferenciales/04-teoria-de-las-lineales.html#ed04-operador).** La derivada de orden $k$ es lineal: $(\alpha y+\beta z)^{(k)}=\alpha y^{(k)}+\beta z^{(k)}$. Multiplicar por $p_k(x)$ también respeta sumas y múltiplos. Sumando los $n+1$ términos de $L$ (con $p_0=1$) queda $\alpha L[y]+\beta L[z]$.
 
 ∎
 
@@ -57,7 +57,7 @@ La función $y\equiv0$ siempre resuelve la homogénea, así que el conjunto de s
 
 **Teorema 4.5** (principio de superposición). El **principio de superposición** (*superposition principle*) dice: (a) Si $y_1,\dots,y_m$ resuelven la homogénea $L[y]=0$ en $I$ y $c_1,\dots,c_m$ son constantes, la combinación $c_1y_1+\dots+c_my_m$ también la resuelve. (b) Si $L[u]=g_1$ y $L[v]=g_2$, entonces $L[\alpha u+\beta v]=\alpha g_1+\beta g_2$. (c) En particular, la diferencia de dos soluciones de $L[y]=g$ resuelve la homogénea $L[y]=0$.
 
-**Demostración · [Teorema 4.5](https://aaramirez.github.io/mate-ecuaciones-diferenciales/04-teoria-de-las-lineales.html#ed04-superposicion).** (b) es la [Proposición 4.4](https://aaramirez.github.io/mate-ecuaciones-diferenciales/04-teoria-de-las-lineales.html#ed04-operador) con $L[u]=g_1$ y $L[v]=g_2$. (a) es (b) con $g_1=\dots=0$, aplicada de a dos funciones y repetida. (c) es (b) con $g_1=g_2=g$, $\alpha=1$, $\beta=-1$: $L[u-v]=g-g=0$. $\blacksquare$
+**Demostración · [Teorema 4.5](https://aaramirez.github.io/mate-ecuaciones-diferenciales/04-teoria-de-las-lineales.html#ed04-superposicion).** (b) es la [Proposición 4.4](https://aaramirez.github.io/mate-ecuaciones-diferenciales/04-teoria-de-las-lineales.html#ed04-operador) con $L[u]=g_1$ y $L[v]=g_2$. (a) es (b) con $g_1=\dots=0$, aplicada de a dos funciones y repetida. (c) es (b) con $g_1=g_2=g$, $\alpha=1$, $\beta=-1$: $L[u-v]=g-g=0$.
 
 ∎
 
@@ -107,7 +107,7 @@ La prueba de independencia con un punto es el siguiente teorema.
 
 **Demostración · [Teorema 4.8](https://aaramirez.github.io/mate-ecuaciones-diferenciales/04-teoria-de-las-lineales.html#ed04-w-indep).** *Idea:* una combinación que vale cero en todo $I$ también la tienen sus derivadas, y en $x_0$ eso es un sistema lineal cuya matriz es la del wronskiano.
 
-Supón $c_1f_1+\dots+c_nf_n\equiv0$ en $I$. Derivando $k$ veces, $c_1f_1^{(k)}+\dots+c_nf_n^{(k)}\equiv0$ para $k=0,\dots,n-1$. Evaluadas en $x_0$, esas $n$ igualdades son $M\,\mathbf c=\mathbf 0$, donde $M$ es la matriz del [Definición 4.7](https://aaramirez.github.io/mate-ecuaciones-diferenciales/04-teoria-de-las-lineales.html#ed04-wronskiano) en $x_0$ y $\mathbf c=(c_1,\dots,c_n)$. Como $\det M=W(x_0)\neq0$, $M$ es invertible y $\mathbf c=\mathbf0$. $\blacksquare$
+Supón $c_1f_1+\dots+c_nf_n\equiv0$ en $I$. Derivando $k$ veces, $c_1f_1^{(k)}+\dots+c_nf_n^{(k)}\equiv0$ para $k=0,\dots,n-1$. Evaluadas en $x_0$, esas $n$ igualdades son $M\,\mathbf c=\mathbf 0$, donde $M$ es la matriz del [Definición 4.7](https://aaramirez.github.io/mate-ecuaciones-diferenciales/04-teoria-de-las-lineales.html#ed04-wronskiano) en $x_0$ y $\mathbf c=(c_1,\dots,c_n)$. Como $\det M=W(x_0)\neq0$, $M$ es invertible y $\mathbf c=\mathbf0$.
 
 ∎
 
@@ -208,7 +208,7 @@ La demostración está en el [cap. 9](https://aaramirez.github.io/mate-ecuacione
 
 **Demostración · [Teorema 4.10](https://aaramirez.github.io/mate-ecuaciones-diferenciales/04-teoria-de-las-lineales.html#ed04-dimension).** *Idea:* a cada solución se le asocia su «dato inicial», un vector de $\mathbb R^n$, y se prueba que esa correspondencia no pierde ni inventa nada.
 
-Fija $x_0\in I$ y define $T:S\to\mathbb R^n$ por $T(y)=\big(y(x_0),y'(x_0),\dots,y^{(n-1)}(x_0)\big)$. Es lineal, porque derivar y evaluar respetan sumas y múltiplos. Es **inyectiva** (*injective*, no manda dos soluciones distintas al mismo dato): si $T(y)=\mathbf 0$, tanto $y$ como la función cero resuelven el problema de valor inicial con datos todos nulos, y por la unicidad del [Teorema 4.9](https://aaramirez.github.io/mate-ecuaciones-diferenciales/04-teoria-de-las-lineales.html#ed04-eyu), $y\equiv0$. Es **sobreyectiva** (*surjective*, todo dato es alcanzado): dado $(b_0,\dots,b_{n-1})$, la existencia del [Teorema 4.9](https://aaramirez.github.io/mate-ecuaciones-diferenciales/04-teoria-de-las-lineales.html#ed04-eyu) da una solución $y$ con $T(y)=(b_0,\dots,b_{n-1})$. Una transformación lineal inyectiva y sobreyectiva es un **isomorfismo** (*isomorphism*, una correspondencia lineal uno a uno), así que $\dim S=\dim\mathbb R^n=n$. $\blacksquare$
+Fija $x_0\in I$ y define $T:S\to\mathbb R^n$ por $T(y)=\big(y(x_0),y'(x_0),\dots,y^{(n-1)}(x_0)\big)$. Es lineal, porque derivar y evaluar respetan sumas y múltiplos. Es **inyectiva** (*injective*, no manda dos soluciones distintas al mismo dato): si $T(y)=\mathbf 0$, tanto $y$ como la función cero resuelven el problema de valor inicial con datos todos nulos, y por la unicidad del [Teorema 4.9](https://aaramirez.github.io/mate-ecuaciones-diferenciales/04-teoria-de-las-lineales.html#ed04-eyu), $y\equiv0$. Es **sobreyectiva** (*surjective*, todo dato es alcanzado): dado $(b_0,\dots,b_{n-1})$, la existencia del [Teorema 4.9](https://aaramirez.github.io/mate-ecuaciones-diferenciales/04-teoria-de-las-lineales.html#ed04-eyu) da una solución $y$ con $T(y)=(b_0,\dots,b_{n-1})$. Una transformación lineal inyectiva y sobreyectiva es un **isomorfismo** (*isomorphism*, una correspondencia lineal uno a uno), así que $\dim S=\dim\mathbb R^n=n$.
 
 ∎
 
@@ -220,7 +220,7 @@ El teorema de arriba habla de cualquier lista de $n$ soluciones. Aquí se decide
 
 **Corolario 4.11** (el wronskiano de n soluciones). Sean $y_1,\dots,y_n$ soluciones de $L[y]=0$ en $I$ (con $p_k$ continuas). Son equivalentes: (a) son linealmente independientes en $I$; (b) $W(y_1,\dots,y_n)(x_0)\neq0$ en algún $x_0\in I$; (c) $W(y_1,\dots,y_n)(x)\neq0$ en **todo** $x\in I$; (d) forman una base de $S$.
 
-**Demostración · [Corolario 4.11](https://aaramirez.github.io/mate-ecuaciones-diferenciales/04-teoria-de-las-lineales.html#ed04-w-soluciones).** (c)⇒(b) es evidente, y (b)⇒(a) es el [Teorema 4.8](https://aaramirez.github.io/mate-ecuaciones-diferenciales/04-teoria-de-las-lineales.html#ed04-w-indep). (a)⇒(c): si fuera $W(x_1)=0$ en algún $x_1\in I$, las columnas de la matriz del wronskiano serían dependientes, y habría $c_1,\dots,c_n$ no todos nulos con $\sum_jc_jy_j^{(k)}(x_1)=0$ para $k=0,\dots,n-1$. La función $y=\sum_jc_jy_j$ resuelve $L[y]=0$ (superposición) con datos iniciales nulos en $x_1$; por la unicidad, $y\equiv0$ en $I$, y eso contradice la independencia. (a)⇔(d): $n$ vectores independientes en un espacio de dimensión $n$ son una base. $\blacksquare$
+**Demostración · [Corolario 4.11](https://aaramirez.github.io/mate-ecuaciones-diferenciales/04-teoria-de-las-lineales.html#ed04-w-soluciones).** (c)⇒(b) es evidente, y (b)⇒(a) es el [Teorema 4.8](https://aaramirez.github.io/mate-ecuaciones-diferenciales/04-teoria-de-las-lineales.html#ed04-w-indep). (a)⇒(c): si fuera $W(x_1)=0$ en algún $x_1\in I$, las columnas de la matriz del wronskiano serían dependientes, y habría $c_1,\dots,c_n$ no todos nulos con $\sum_jc_jy_j^{(k)}(x_1)=0$ para $k=0,\dots,n-1$. La función $y=\sum_jc_jy_j$ resuelve $L[y]=0$ (superposición) con datos iniciales nulos en $x_1$; por la unicidad, $y\equiv0$ en $I$, y eso contradice la independencia. (a)⇔(d): $n$ vectores independientes en un espacio de dimensión $n$ son una base.
 
 ∎
 
@@ -246,7 +246,7 @@ Primero, $n=2$. $W=y_1y_2'-y_1'y_2$, luego $W'=y_1y_2''-y_1''y_2$. Como $y_i''=-
 
 En general, la derivada de un determinante es la suma de $n$ determinantes, en cada uno de los cuales se deriva **una** fila. Derivar la fila $k$ (con $k<n$) da la fila $k+1$, y el determinante tiene dos filas iguales: vale $0$. Solo sobrevive el que deriva la última fila, que pasa a ser $(y_1^{(n)},\dots,y_n^{(n)})$. Por la ecuación, $y_j^{(n)}=-p_1y_j^{(n-1)}-p_2y_j^{(n-2)}-\dots-p_ny_j$. Restando a la última fila los múltiplos $p_2,\dots,p_n$ de las demás (que no cambia el determinante) queda $-p_1$ por la última fila original: $W'=-p_1W$.
 
-La ecuación $W'=-p_1W$ es de primer orden y separable. Con $P(x)=\int_{x_0}^xp_1$, $\big(We^{P}\big)'=W'e^P+Wp_1e^P=0$, de modo que $We^{P}$ es constante, igual a $W(x_0)$. $\blacksquare$
+La ecuación $W'=-p_1W$ es de primer orden y separable. Con $P(x)=\int_{x_0}^xp_1$, $\big(We^{P}\big)'=W'e^P+Wp_1e^P=0$, de modo que $We^{P}$ es constante, igual a $W(x_0)$.
 
 ∎
 
@@ -336,7 +336,7 @@ $$
 y''+py'+qy=v\underbrace{\big(y_1''+py_1'+qy_1\big)}_{=0}+y_1v''+\big(2y_1'+py_1\big)v'.
 $$
 
-Los términos con $v$ sin derivar suman cero porque $y_1$ es solución. Queda $y_1v''+(2y_1'+py_1)v'=0$. Con $w=v'$ y dividiendo entre $y_1w$, $\dfrac{w'}{w}=-2\dfrac{y_1'}{y_1}-p$, y al integrar, $\ln\lvert w\rvert=-2\ln\lvert y_1\rvert-\int p+\text{cte}$, es decir $w=C\,e^{-\int p}/y_1^2$. Tomando $C=1$ y $v=\int w$ resulta [(4.5)](https://aaramirez.github.io/mate-ecuaciones-diferenciales/04-teoria-de-las-lineales.html#eq:ed04-reduccion). El wronskiano: $W(y_1,vy_1)=y_1(v'y_1+vy_1')-y_1'vy_1=y_1^2\,v'=y_1^2w=e^{-\int p}$, que no se anula; por el [Corolario 4.11](https://aaramirez.github.io/mate-ecuaciones-diferenciales/04-teoria-de-las-lineales.html#ed04-w-soluciones), son base. $\blacksquare$
+Los términos con $v$ sin derivar suman cero porque $y_1$ es solución. Queda $y_1v''+(2y_1'+py_1)v'=0$. Con $w=v'$ y dividiendo entre $y_1w$, $\dfrac{w'}{w}=-2\dfrac{y_1'}{y_1}-p$, y al integrar, $\ln\lvert w\rvert=-2\ln\lvert y_1\rvert-\int p+\text{cte}$, es decir $w=C\,e^{-\int p}/y_1^2$. Tomando $C=1$ y $v=\int w$ resulta [(4.5)](https://aaramirez.github.io/mate-ecuaciones-diferenciales/04-teoria-de-las-lineales.html#eq:ed04-reduccion). El wronskiano: $W(y_1,vy_1)=y_1(v'y_1+vy_1')-y_1'vy_1=y_1^2\,v'=y_1^2w=e^{-\int p}$, que no se anula; por el [Corolario 4.11](https://aaramirez.github.io/mate-ecuaciones-diferenciales/04-teoria-de-las-lineales.html#ed04-w-soluciones), son base.
 
 ∎
 
@@ -374,7 +374,7 @@ $$
 
 con constantes $c_1,\dots,c_n$ únicas, y toda función de esa forma es solución.
 
-**Demostración · [Teorema 4.18](https://aaramirez.github.io/mate-ecuaciones-diferenciales/04-teoria-de-las-lineales.html#ed04-general).** Si $y$ resuelve $L[y]=g$, entonces $y-y_p$ resuelve la homogénea por el inciso (c) de la [Teorema 4.5](https://aaramirez.github.io/mate-ecuaciones-diferenciales/04-teoria-de-las-lineales.html#ed04-superposicion), así que es una combinación de la base; las constantes son únicas por la independencia. Recíprocamente, $L[y_p+\sum c_jy_j]=g+0=g$ por el inciso (b). $\blacksquare$
+**Demostración · [Teorema 4.18](https://aaramirez.github.io/mate-ecuaciones-diferenciales/04-teoria-de-las-lineales.html#ed04-general).** Si $y$ resuelve $L[y]=g$, entonces $y-y_p$ resuelve la homogénea por el inciso (c) de la [Teorema 4.5](https://aaramirez.github.io/mate-ecuaciones-diferenciales/04-teoria-de-las-lineales.html#ed04-superposicion), así que es una combinación de la base; las constantes son únicas por la independencia. Recíprocamente, $L[y_p+\sum c_jy_j]=g+0=g$ por el inciso (b).
 
 ∎
 

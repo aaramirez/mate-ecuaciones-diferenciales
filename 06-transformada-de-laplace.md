@@ -63,7 +63,7 @@ $$
 \int_0^T\lvert e^{-st}f(t)\rvert\,dt\le M\int_0^Te^{-(s-c)t}\,dt\le\frac M{s-c}\qquad\text{para todo }T.
 $$
 
-Una integral impropia de una función cuyo valor absoluto tiene integrales acotadas converge (absolutamente), y su valor satisface la misma cota. Como $M/(s-c)\to0$ al crecer $s$, $F(s)\to0$. $\blacksquare$
+Una integral impropia de una función cuyo valor absoluto tiene integrales acotadas converge (absolutamente), y su valor satisface la misma cota. Como $M/(s-c)\to0$ al crecer $s$, $F(s)\to0$.
 
 ∎
 
@@ -87,7 +87,7 @@ $$
 
 válidas para $s>a$ en la segunda y $s>0$ en las demás.
 
-**Demostración · [Proposición 6.6](https://aaramirez.github.io/mate-ecuaciones-diferenciales/06-transformada-de-laplace.html#ed06-elementales).** Para $e^{at}$: $\int_0^\infty e^{-(s-a)t}dt=\dfrac1{s-a}$ si $s>a$; con $a=0$ queda $\mathcal L\{1\}$. Para $t^n$, integrando por partes (el término $-t^ne^{-st}/s$ vale $0$ en $0$ y en $\infty$), $\mathcal L\{t^n\}=\dfrac ns\mathcal L\{t^{n-1}\}$, y por inducción $\mathcal L\{t^n\}=\dfrac{n!}{s^{n+1}}$. Para el seno y el coseno, el mismo cálculo de la exponencial con $a=i\omega$ (es válido porque $\lvert e^{i\omega t}\rvert=1$) da $\mathcal L\{e^{i\omega t}\}=\dfrac1{s-i\omega}=\dfrac{s+i\omega}{s^2+\omega^2}$; la parte real es la del coseno y la imaginaria, la del seno. $\blacksquare$
+**Demostración · [Proposición 6.6](https://aaramirez.github.io/mate-ecuaciones-diferenciales/06-transformada-de-laplace.html#ed06-elementales).** Para $e^{at}$: $\int_0^\infty e^{-(s-a)t}dt=\dfrac1{s-a}$ si $s>a$; con $a=0$ queda $\mathcal L\{1\}$. Para $t^n$, integrando por partes (el término $-t^ne^{-st}/s$ vale $0$ en $0$ y en $\infty$), $\mathcal L\{t^n\}=\dfrac ns\mathcal L\{t^{n-1}\}$, y por inducción $\mathcal L\{t^n\}=\dfrac{n!}{s^{n+1}}$. Para el seno y el coseno, el mismo cálculo de la exponencial con $a=i\omega$ (es válido porque $\lvert e^{i\omega t}\rvert=1$) da $\mathcal L\{e^{i\omega t}\}=\dfrac1{s-i\omega}=\dfrac{s+i\omega}{s^2+\omega^2}$; la parte real es la del coseno y la imaginaria, la del seno.
 
 ∎
 
@@ -103,7 +103,7 @@ Es la linealidad de la integral. Sigue la **primera traslación** (*first shifti
 
 **Teorema 6.8** (traslación en s). Si $\mathcal L\{f\}(s)=F(s)$ para $s>c$, entonces $\mathcal L\{e^{at}f(t)\}(s)=F(s-a)$ para $s>c+a$.
 
-**Demostración · [Teorema 6.8](https://aaramirez.github.io/mate-ecuaciones-diferenciales/06-transformada-de-laplace.html#ed06-tras-s).** $\int_0^\infty e^{-st}e^{at}f(t)\,dt=\int_0^\infty e^{-(s-a)t}f(t)\,dt=F(s-a)$. $\blacksquare$
+**Demostración · [Teorema 6.8](https://aaramirez.github.io/mate-ecuaciones-diferenciales/06-transformada-de-laplace.html#ed06-tras-s).** $\int_0^\infty e^{-st}e^{at}f(t)\,dt=\int_0^\infty e^{-(s-a)t}f(t)\,dt=F(s-a)$.
 
 ∎
 
@@ -123,7 +123,7 @@ $$
 \int_0^Te^{-st}f'(t)\,dt=e^{-sT}f(T)-f(0)+s\int_0^Te^{-st}f(t)\,dt.
 $$
 
-Pero $\lvert e^{-sT}f(T)\rvert\le Me^{-(s-c)T}\to0$ cuando $T\to\infty$. Al pasar al límite, $\mathcal L\{f'\}=-f(0)+sF(s)$. $\blacksquare$
+Pero $\lvert e^{-sT}f(T)\rvert\le Me^{-(s-c)T}\to0$ cuando $T\to\infty$. Al pasar al límite, $\mathcal L\{f'\}=-f(0)+sF(s)$.
 
 ∎
 
@@ -137,13 +137,13 @@ $$
 
 En particular, $\mathcal L\{f''\}=s^2F-sf(0)-f'(0)$.
 
-**Demostración · [Corolario 6.10](https://aaramirez.github.io/mate-ecuaciones-diferenciales/06-transformada-de-laplace.html#ed06-derivada-n).** Se aplica [(6.2)](https://aaramirez.github.io/mate-ecuaciones-diferenciales/06-transformada-de-laplace.html#eq:ed06-derivada) a $f^{(n-1)}$: $\mathcal L\{f^{(n)}\}=s\,\mathcal L\{f^{(n-1)}\}-f^{(n-1)}(0)$. Por inducción, $\mathcal L\{f^{(n-1)}\}=s^{n-1}F-\dots-f^{(n-2)}(0)$, y multiplicar por $s$ y restar $f^{(n-1)}(0)$ da la fórmula. $\blacksquare$
+**Demostración · [Corolario 6.10](https://aaramirez.github.io/mate-ecuaciones-diferenciales/06-transformada-de-laplace.html#ed06-derivada-n).** Se aplica [(6.2)](https://aaramirez.github.io/mate-ecuaciones-diferenciales/06-transformada-de-laplace.html#eq:ed06-derivada) a $f^{(n-1)}$: $\mathcal L\{f^{(n)}\}=s\,\mathcal L\{f^{(n-1)}\}-f^{(n-1)}(0)$. Por inducción, $\mathcal L\{f^{(n-1)}\}=s^{n-1}F-\dots-f^{(n-2)}(0)$, y multiplicar por $s$ y restar $f^{(n-1)}(0)$ da la fórmula.
 
 ∎
 
 **Proposición 6.11** (transformada de la integral). Si $f$ es seccionalmente continua y de orden exponencial, $\mathcal L\Big\{\displaystyle\int_0^tf(\tau)\,d\tau\Big\}=\dfrac{F(s)}s$ para $s>\max(c,0)$.
 
-**Demostración · [Proposición 6.11](https://aaramirez.github.io/mate-ecuaciones-diferenciales/06-transformada-de-laplace.html#ed06-integral).** Sea $g(t)=\int_0^tf$. Es continua, $g(0)=0$, $g'=f$ salvo en los saltos de $f$, y es de orden exponencial (si $c>0$, $\lvert g\rvert\le(M/c)e^{ct}$; si $c\le0$, está acotada por $Mt$ y esa función es de orden exponencial). Por [(6.2)](https://aaramirez.github.io/mate-ecuaciones-diferenciales/06-transformada-de-laplace.html#eq:ed06-derivada), $F=\mathcal L\{g'\}=sG-0$. $\blacksquare$
+**Demostración · [Proposición 6.11](https://aaramirez.github.io/mate-ecuaciones-diferenciales/06-transformada-de-laplace.html#ed06-integral).** Sea $g(t)=\int_0^tf$. Es continua, $g(0)=0$, $g'=f$ salvo en los saltos de $f$, y es de orden exponencial (si $c>0$, $\lvert g\rvert\le(M/c)e^{ct}$; si $c\le0$, está acotada por $Mt$ y esa función es de orden exponencial). Por [(6.2)](https://aaramirez.github.io/mate-ecuaciones-diferenciales/06-transformada-de-laplace.html#eq:ed06-derivada), $F=\mathcal L\{g'\}=sG-0$.
 
 ∎
 
@@ -157,7 +157,7 @@ $$
 \mathcal L\{u(t-a)\,f(t-a)\}(s)=e^{-as}F(s).\tag{6.4}
 $$
 
-**Demostración · [Teorema 6.12](https://aaramirez.github.io/mate-ecuaciones-diferenciales/06-transformada-de-laplace.html#ed06-tras-t).** La función vale $0$ para $t<a$, así que $\int_0^\infty e^{-st}u(t-a)f(t-a)\,dt=\int_a^\infty e^{-st}f(t-a)\,dt$. Con $\tau=t-a$ queda $\int_0^\infty e^{-s(\tau+a)}f(\tau)\,d\tau=e^{-as}F(s)$. $\blacksquare$
+**Demostración · [Teorema 6.12](https://aaramirez.github.io/mate-ecuaciones-diferenciales/06-transformada-de-laplace.html#ed06-tras-t).** La función vale $0$ para $t<a$, así que $\int_0^\infty e^{-st}u(t-a)f(t-a)\,dt=\int_a^\infty e^{-st}f(t-a)\,dt$. Con $\tau=t-a$ queda $\int_0^\infty e^{-s(\tau+a)}f(\tau)\,d\tau=e^{-as}F(s)$.
 
 ∎
 
@@ -213,7 +213,7 @@ Los polos de $F$ dicen cómo se comporta $f$ sin invertir nada.
 
 **Proposición 6.17** (los polos mandan). Sea $F=P/Q$ como antes. Si todos los polos (raíces de $Q$) tienen parte real negativa, entonces $f(t)\to0$, y lo hace como una exponencial.
 
-**Demostración · [Proposición 6.17](https://aaramirez.github.io/mate-ecuaciones-diferenciales/06-transformada-de-laplace.html#ed06-polos).** Por [Teorema 6.15](https://aaramirez.github.io/mate-ecuaciones-diferenciales/06-transformada-de-laplace.html#ed06-parciales), $f$ es una suma finita de términos $t^{k-1}e^{rt}$ (con $r$ un polo real) y $t^{k-1}e^{-\alpha t}\cos\beta t$ o $t^{k-1}e^{-\alpha t}\operatorname{sen}\beta t$ (con polos $-\alpha\pm i\beta$). Cada uno mide a lo sumo $t^{k-1}e^{(\operatorname{Re}p)t}$, con $p$ el polo. Si $\operatorname{Re}p<0$, ese producto tiende a $0$ para cualquier $k$, porque la exponencial gana a la potencia. Una suma finita de términos que tienden a $0$ tiende a $0$. $\blacksquare$
+**Demostración · [Proposición 6.17](https://aaramirez.github.io/mate-ecuaciones-diferenciales/06-transformada-de-laplace.html#ed06-polos).** Por [Teorema 6.15](https://aaramirez.github.io/mate-ecuaciones-diferenciales/06-transformada-de-laplace.html#ed06-parciales), $f$ es una suma finita de términos $t^{k-1}e^{rt}$ (con $r$ un polo real) y $t^{k-1}e^{-\alpha t}\cos\beta t$ o $t^{k-1}e^{-\alpha t}\operatorname{sen}\beta t$ (con polos $-\alpha\pm i\beta$). Cada uno mide a lo sumo $t^{k-1}e^{(\operatorname{Re}p)t}$, con $p$ el polo. Si $\operatorname{Re}p<0$, ese producto tiende a $0$ para cualquier $k$, porque la exponencial gana a la potencia. Una suma finita de términos que tienden a $0$ tiende a $0$.
 
 ∎
 
@@ -227,7 +227,7 @@ Al revés, un polo con parte real positiva hace crecer a $f$ sin cota; un polo i
 
 **Proposición 6.19** (transformada del escalón). Para $a\ge0$ y $s>0$, $\mathcal L\{u(t-a)\}=\dfrac{e^{-as}}s$.
 
-**Demostración · [Proposición 6.19](https://aaramirez.github.io/mate-ecuaciones-diferenciales/06-transformada-de-laplace.html#ed06-laplace-u).** $\int_0^\infty e^{-st}u(t-a)\,dt=\int_a^\infty e^{-st}dt=\dfrac{e^{-as}}s$. (También es [(6.4)](https://aaramirez.github.io/mate-ecuaciones-diferenciales/06-transformada-de-laplace.html#eq:ed06-tras-t) con $f=1$.) $\blacksquare$
+**Demostración · [Proposición 6.19](https://aaramirez.github.io/mate-ecuaciones-diferenciales/06-transformada-de-laplace.html#ed06-laplace-u).** $\int_0^\infty e^{-st}u(t-a)\,dt=\int_a^\infty e^{-st}dt=\dfrac{e^{-as}}s$. (También es [(6.4)](https://aaramirez.github.io/mate-ecuaciones-diferenciales/06-transformada-de-laplace.html#eq:ed06-tras-t) con $f=1$.)
 
 ∎
 
@@ -249,7 +249,7 @@ El método de este capítulo solo necesita dos efectos. El primero, su transform
 
 **Proposición 6.21** (propiedad de muestreo). Si $g$ es continua, $\displaystyle\int_0^\infty g(t)\,\delta_\varepsilon(t-a)\,dt\to g(a)$ cuando $\varepsilon\to0$. Por eso se escribe $\int g(t)\delta(t-a)\,dt=g(a)$.
 
-**Demostración · [Proposición 6.21](https://aaramirez.github.io/mate-ecuaciones-diferenciales/06-transformada-de-laplace.html#ed06-criba).** La integral es $\dfrac1\varepsilon\int_a^{a+\varepsilon}g(t)\,dt$, el promedio de $g$ en $[a,a+\varepsilon]$. Por continuidad, para $\varepsilon$ chico $g(t)$ está entre $g(a)-\eta$ y $g(a)+\eta$ en ese intervalo, así que el promedio también. Al ser $\eta$ arbitrario, el límite es $g(a)$. $\blacksquare$
+**Demostración · [Proposición 6.21](https://aaramirez.github.io/mate-ecuaciones-diferenciales/06-transformada-de-laplace.html#ed06-criba).** La integral es $\dfrac1\varepsilon\int_a^{a+\varepsilon}g(t)\,dt$, el promedio de $g$ en $[a,a+\varepsilon]$. Por continuidad, para $\varepsilon$ chico $g(t)$ está entre $g(a)-\eta$ y $g(a)+\eta$ en ese intervalo, así que el promedio también. Al ser $\eta$ arbitrario, el límite es $g(a)$.
 
 ∎
 
@@ -257,7 +257,7 @@ La respuesta a un golpe tiene una lectura cómoda: es lo mismo que soltar el sis
 
 **Proposición 6.22** (un golpe es una velocidad inicial). La solución (en el sentido de la transformada) de $my''+by'+ky=\delta(t-a)$, con $y(0)=y'(0)=0$, es $h(t-a)$ (con $h=0$ para tiempos negativos), donde $h$ resuelve $mh''+bh'+kh=0$ con $h(0)=0$ y $h'(0)=1/m$.
 
-**Demostración · [Proposición 6.22](https://aaramirez.github.io/mate-ecuaciones-diferenciales/06-transformada-de-laplace.html#ed06-golpe).** Transformando, $(ms^2+bs+k)Y=e^{-as}$, así que $Y=e^{-as}H$ con $H=1/(ms^2+bs+k)$. Para $h$, [(6.3)](https://aaramirez.github.io/mate-ecuaciones-diferenciales/06-transformada-de-laplace.html#eq:ed06-derivada-n) da $(ms^2+bs+k)\mathcal L\{h\}-m\,h'(0)=0$ con $h(0)=0$, o sea $\mathcal L\{h\}=\dfrac{m\,h'(0)}{ms^2+bs+k}=H$ si $h'(0)=1/m$. Por [(6.4)](https://aaramirez.github.io/mate-ecuaciones-diferenciales/06-transformada-de-laplace.html#eq:ed06-tras-t), $y(t)=u(t-a)\,h(t-a)$. $\blacksquare$
+**Demostración · [Proposición 6.22](https://aaramirez.github.io/mate-ecuaciones-diferenciales/06-transformada-de-laplace.html#ed06-golpe).** Transformando, $(ms^2+bs+k)Y=e^{-as}$, así que $Y=e^{-as}H$ con $H=1/(ms^2+bs+k)$. Para $h$, [(6.3)](https://aaramirez.github.io/mate-ecuaciones-diferenciales/06-transformada-de-laplace.html#eq:ed06-derivada-n) da $(ms^2+bs+k)\mathcal L\{h\}-m\,h'(0)=0$ con $h(0)=0$, o sea $\mathcal L\{h\}=\dfrac{m\,h'(0)}{ms^2+bs+k}=H$ si $h'(0)=1/m$. Por [(6.4)](https://aaramirez.github.io/mate-ecuaciones-diferenciales/06-transformada-de-laplace.html#eq:ed06-tras-t), $y(t)=u(t-a)\,h(t-a)$.
 
 ∎
 
@@ -300,7 +300,7 @@ $$
 En la integral interior, con $\tau$ fijo, se hace $t=\sigma+\tau$: queda $\int_\tau^\infty e^{-st}f(\tau)g(t-\tau)\,dt$. La región de integración es $\{0\le\tau\le t<\infty\}$. Como todo converge absolutamente, el teorema de Fubini permite cambiar el orden y integrar primero en $\tau$ de $0$ a $t$:
 
 $$
-F(s)G(s)=\int_0^\infty e^{-st}\Big[\int_0^tf(\tau)g(t-\tau)\,d\tau\Big]dt=\mathcal L\{f*g\}(s).\qquad\blacksquare
+F(s)G(s)=\int_0^\infty e^{-st}\Big[\int_0^tf(\tau)g(t-\tau)\,d\tau\Big]dt=\mathcal L\{f*g\}(s).
 $$
 
 ∎
@@ -323,7 +323,7 @@ El teorema da la pieza que faltaba. Un oscilador $ay''+by'+cy=g(t)$, con condici
 
 **Teorema 6.28** (la respuesta es una convolución). Sea $h=\mathcal L^{-1}\{H\}$ la **respuesta al impulso** (*impulse response*; por [Proposición 6.22](https://aaramirez.github.io/mate-ecuaciones-diferenciales/06-transformada-de-laplace.html#ed06-golpe), la respuesta a $\delta$). La solución con condiciones iniciales nulas es $y=h*g$.
 
-**Demostración · [Teorema 6.28](https://aaramirez.github.io/mate-ecuaciones-diferenciales/06-transformada-de-laplace.html#ed06-duhamel).** $Y=H\,G=\mathcal L\{h\}\,\mathcal L\{g\}=\mathcal L\{h*g\}$ por [(6.5)](https://aaramirez.github.io/mate-ecuaciones-diferenciales/06-transformada-de-laplace.html#eq:ed06-conv), y por la unicidad de [Teorema 6.14](https://aaramirez.github.io/mate-ecuaciones-diferenciales/06-transformada-de-laplace.html#ed06-lerch), $y=h*g$. $\blacksquare$
+**Demostración · [Teorema 6.28](https://aaramirez.github.io/mate-ecuaciones-diferenciales/06-transformada-de-laplace.html#ed06-duhamel).** $Y=H\,G=\mathcal L\{h\}\,\mathcal L\{g\}=\mathcal L\{h*g\}$ por [(6.5)](https://aaramirez.github.io/mate-ecuaciones-diferenciales/06-transformada-de-laplace.html#eq:ed06-conv), y por la unicidad de [Teorema 6.14](https://aaramirez.github.io/mate-ecuaciones-diferenciales/06-transformada-de-laplace.html#ed06-lerch), $y=h*g$.
 
 ∎
 
@@ -355,7 +355,7 @@ $$
 \sum_{j=0}^na_j\Big[s^jY-\sum_{k=0}^{j-1}s^{j-1-k}y^{(k)}(0)\Big]=G.
 $$
 
-Al pasar la suma de condiciones iniciales a la derecha queda $P(s)\,Y=G+Q$, que es [(6.6)](https://aaramirez.github.io/mate-ecuaciones-diferenciales/06-transformada-de-laplace.html#eq:ed06-solucion). Por la unicidad de [Teorema 6.14](https://aaramirez.github.io/mate-ecuaciones-diferenciales/06-transformada-de-laplace.html#ed06-lerch), $y=\mathcal L^{-1}\{Y\}$. $\blacksquare$
+Al pasar la suma de condiciones iniciales a la derecha queda $P(s)\,Y=G+Q$, que es [(6.6)](https://aaramirez.github.io/mate-ecuaciones-diferenciales/06-transformada-de-laplace.html#eq:ed06-solucion). Por la unicidad de [Teorema 6.14](https://aaramirez.github.io/mate-ecuaciones-diferenciales/06-transformada-de-laplace.html#ed06-lerch), $y=\mathcal L^{-1}\{Y\}$.
 
 ∎
 

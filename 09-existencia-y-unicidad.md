@@ -43,7 +43,7 @@ $$
 \varphi(x)=y_0+\int_{x_0}^{x}f\bigl(s,\varphi(s)\bigr)\,ds\qquad\text{para todo }x\in I.\tag{9.2}
 $$
 
-**Demostración · [Lema 9.2](https://aaramirez.github.io/mate-ecuaciones-diferenciales/09-existencia-y-unicidad.html#ed09-integral).** ($\Rightarrow$) Si $\varphi$ es derivable con $\varphi'(s)=f(s,\varphi(s))$, esa derivada es continua, por ser composición de continuas. El teorema fundamental del cálculo da $\varphi(x)-\varphi(x_0)=\int_{x_0}^x\varphi'(s)\,ds$, y $\varphi(x_0)=y_0$. ($\Leftarrow$) La función $s\mapsto f(s,\varphi(s))$ es continua, así que $x\mapsto\int_{x_0}^xf(s,\varphi(s))\,ds$ es derivable con derivada $f(x,\varphi(x))$ (teorema fundamental). Por [(9.2)](https://aaramirez.github.io/mate-ecuaciones-diferenciales/09-existencia-y-unicidad.html#eq:ed09-integral), $\varphi'(x)=f(x,\varphi(x))$, y en $x=x_0$ la integral es nula, luego $\varphi(x_0)=y_0$. $\blacksquare$
+**Demostración · [Lema 9.2](https://aaramirez.github.io/mate-ecuaciones-diferenciales/09-existencia-y-unicidad.html#ed09-integral).** ($\Rightarrow$) Si $\varphi$ es derivable con $\varphi'(s)=f(s,\varphi(s))$, esa derivada es continua, por ser composición de continuas. El teorema fundamental del cálculo da $\varphi(x)-\varphi(x_0)=\int_{x_0}^x\varphi'(s)\,ds$, y $\varphi(x_0)=y_0$. ($\Leftarrow$) La función $s\mapsto f(s,\varphi(s))$ es continua, así que $x\mapsto\int_{x_0}^xf(s,\varphi(s))\,ds$ es derivable con derivada $f(x,\varphi(x))$ (teorema fundamental). Por [(9.2)](https://aaramirez.github.io/mate-ecuaciones-diferenciales/09-existencia-y-unicidad.html#eq:ed09-integral), $\varphi'(x)=f(x,\varphi(x))$, y en $x=x_0$ la integral es nula, luego $\varphi(x_0)=y_0$.
 
 ∎
 
@@ -67,7 +67,7 @@ Solo se pide algo sobre $y$: en $x$ basta la continuidad. La condición se compr
 
 **Proposición 9.4** (derivada continua implica Lipschitz). Si $R$ es un rectángulo cerrado y $\partial f/\partial y$ existe y es continua en $R$, entonces $f$ es de Lipschitz en $y$ en $R$ con $L=\max_R\lvert\partial f/\partial y\rvert$.
 
-**Demostración · [Proposición 9.4](https://aaramirez.github.io/mate-ecuaciones-diferenciales/09-existencia-y-unicidad.html#ed09-lip-derivada).** Un máximo de una función continua en un conjunto cerrado y acotado (un **compacto**, *compact set*) existe, así que $L$ es finita. Dados $(x,y_1),(x,y_2)\in R$, el segmento que los une en la vertical está en $R$ y el teorema del valor medio en la variable $y$ da un $\xi$ entre $y_1$ e $y_2$ con $f(x,y_1)-f(x,y_2)=\frac{\partial f}{\partial y}(x,\xi)(y_1-y_2)$. Tomando valores absolutos, $\lvert\cdot\rvert\le L\lvert y_1-y_2\rvert$. $\blacksquare$
+**Demostración · [Proposición 9.4](https://aaramirez.github.io/mate-ecuaciones-diferenciales/09-existencia-y-unicidad.html#ed09-lip-derivada).** Un máximo de una función continua en un conjunto cerrado y acotado (un **compacto**, *compact set*) existe, así que $L$ es finita. Dados $(x,y_1),(x,y_2)\in R$, el segmento que los une en la vertical está en $R$ y el teorema del valor medio en la variable $y$ da un $\xi$ entre $y_1$ e $y_2$ con $f(x,y_1)-f(x,y_2)=\frac{\partial f}{\partial y}(x,\xi)(y_1-y_2)$. Tomando valores absolutos, $\lvert\cdot\rvert\le L\lvert y_1-y_2\rvert$.
 
 ∎
 
@@ -168,7 +168,7 @@ $$
 \lvert\varphi(x)-\psi(x)\rvert\le m\,\frac{\bigl(L(x-x_0)\bigr)^k}{k!}\qquad\text{para todo }k,
 $$
 
-pues si vale para $k$, integrando se obtiene la de $k+1$. Cuando $k\to\infty$ el lado derecho tiende a $0$ (es el término general de la serie de $e^{L(x-x_0)}$), luego $\varphi=\psi$. El lado izquierdo de $x_0$ es igual. $\blacksquare$
+pues si vale para $k$, integrando se obtiene la de $k+1$. Cuando $k\to\infty$ el lado derecho tiende a $0$ (es el término general de la serie de $e^{L(x-x_0)}$), luego $\varphi=\psi$. El lado izquierdo de $x_0$ es igual.
 
 ∎
 
@@ -182,7 +182,7 @@ Tres comentarios cierran la demostración.
 
 **Corolario 9.13** (el enunciado del capítulo 1). Si $f$ y $\partial f/\partial y$ son continuas en un abierto $D$ y $(x_0,y_0)\in D$, existe $h>0$ y una única solución del PVI en $(x_0-h,x_0+h)$.
 
-**Demostración · [Corolario 9.13](https://aaramirez.github.io/mate-ecuaciones-diferenciales/09-existencia-y-unicidad.html#ed09-cor-cap1).** Se toma un rectángulo $R\subset D$ centrado en $(x_0,y_0)$. Por la [Proposición 9.4](https://aaramirez.github.io/mate-ecuaciones-diferenciales/09-existencia-y-unicidad.html#ed09-lip-derivada), $f$ es de Lipschitz en $y$ en $R$. El [Teorema 9.9](https://aaramirez.github.io/mate-ecuaciones-diferenciales/09-existencia-y-unicidad.html#ed09-picard) da la solución en $[x_0-h,x_0+h]$, y su restricción al intervalo abierto es la del enunciado. $\blacksquare$
+**Demostración · [Corolario 9.13](https://aaramirez.github.io/mate-ecuaciones-diferenciales/09-existencia-y-unicidad.html#ed09-cor-cap1).** Se toma un rectángulo $R\subset D$ centrado en $(x_0,y_0)$. Por la [Proposición 9.4](https://aaramirez.github.io/mate-ecuaciones-diferenciales/09-existencia-y-unicidad.html#ed09-lip-derivada), $f$ es de Lipschitz en $y$ en $R$. El [Teorema 9.9](https://aaramirez.github.io/mate-ecuaciones-diferenciales/09-existencia-y-unicidad.html#ed09-picard) da la solución en $[x_0-h,x_0+h]$, y su restricción al intervalo abierto es la del enunciado.
 
 ∎
 
@@ -198,7 +198,7 @@ $$
 
 Entonces $u(x)\le A\,e^{L(x-x_0)}$ en $[x_0,x_1]$.
 
-**Demostración · [Lema 9.14](https://aaramirez.github.io/mate-ecuaciones-diferenciales/09-existencia-y-unicidad.html#ed09-gronwall).** Sea $U(x)=A+L\int_{x_0}^xu\,ds$, derivable con $U'=Lu$. La hipótesis dice $u\le U$, y como $L\ge0$, $U'=Lu\le LU$. Entonces $\bigl(e^{-L(x-x_0)}U\bigr)'=e^{-L(x-x_0)}(U'-LU)\le0$: la función es decreciente y vale $U(x_0)=A$ en $x_0$, así que $U(x)\le Ae^{L(x-x_0)}$. Por último, $u\le U$. $\blacksquare$
+**Demostración · [Lema 9.14](https://aaramirez.github.io/mate-ecuaciones-diferenciales/09-existencia-y-unicidad.html#ed09-gronwall).** Sea $U(x)=A+L\int_{x_0}^xu\,ds$, derivable con $U'=Lu$. La hipótesis dice $u\le U$, y como $L\ge0$, $U'=Lu\le LU$. Entonces $\bigl(e^{-L(x-x_0)}U\bigr)'=e^{-L(x-x_0)}(U'-LU)\le0$: la función es decreciente y vale $U(x_0)=A$ en $x_0$, así que $U(x)\le Ae^{L(x-x_0)}$. Por último, $u\le U$.
 
 ∎
 
@@ -210,7 +210,7 @@ $$
 
 En particular, con $g=f$ ($\varepsilon=0$): $\lvert\varphi-\psi\rvert\le\delta e^{L(x-x_0)}$.
 
-**Demostración · [Teorema 9.15](https://aaramirez.github.io/mate-ecuaciones-diferenciales/09-existencia-y-unicidad.html#ed09-dependencia).** Sea $u=\lvert\varphi-\psi\rvert$. Restando las formas integrales, $\varphi'-\psi'=f(x,\varphi)-g(x,\psi)=\bigl[f(x,\varphi)-f(x,\psi)\bigr]+\bigl[f(x,\psi)-g(x,\psi)\bigr]$, de modo que $u(x)\le\delta+\int_{x_0}^x(Lu+\varepsilon)\,ds$. Sea $U(x)=\delta+\varepsilon(x-x_0)+L\int_{x_0}^xu\,ds$; entonces $u\le U$ y $U'=\varepsilon+Lu\le\varepsilon+LU$. Luego $\bigl(e^{-L(x-x_0)}U\bigr)'\le\varepsilon e^{-L(x-x_0)}$, e integrando, $e^{-L(x-x_0)}U(x)\le\delta+\tfrac\varepsilon L\bigl(1-e^{-L(x-x_0)}\bigr)$. Multiplicando por $e^{L(x-x_0)}$ y recordando $u\le U$ se obtiene [(9.6)](https://aaramirez.github.io/mate-ecuaciones-diferenciales/09-existencia-y-unicidad.html#eq:ed09-cota). $\blacksquare$
+**Demostración · [Teorema 9.15](https://aaramirez.github.io/mate-ecuaciones-diferenciales/09-existencia-y-unicidad.html#ed09-dependencia).** Sea $u=\lvert\varphi-\psi\rvert$. Restando las formas integrales, $\varphi'-\psi'=f(x,\varphi)-g(x,\psi)=\bigl[f(x,\varphi)-f(x,\psi)\bigr]+\bigl[f(x,\psi)-g(x,\psi)\bigr]$, de modo que $u(x)\le\delta+\int_{x_0}^x(Lu+\varepsilon)\,ds$. Sea $U(x)=\delta+\varepsilon(x-x_0)+L\int_{x_0}^xu\,ds$; entonces $u\le U$ y $U'=\varepsilon+Lu\le\varepsilon+LU$. Luego $\bigl(e^{-L(x-x_0)}U\bigr)'\le\varepsilon e^{-L(x-x_0)}$, e integrando, $e^{-L(x-x_0)}U(x)\le\delta+\tfrac\varepsilon L\bigl(1-e^{-L(x-x_0)}\bigr)$. Multiplicando por $e^{L(x-x_0)}$ y recordando $u\le U$ se obtiene [(9.6)](https://aaramirez.github.io/mate-ecuaciones-diferenciales/09-existencia-y-unicidad.html#eq:ed09-cota).
 
 ∎
 
@@ -244,13 +244,13 @@ En esta sección $D\subset\mathbb R^2$ es abierto y $f$ es continua y localmente
 
 (b) Sea $(\alpha,\beta)$ la unión de los dominios de todas las soluciones del PVI (todos contienen a $x_0$, así que la unión es un intervalo). Por (a), las soluciones definen una sola función $\varphi$ en él, que es solución y máxima. El intervalo es abierto: si $\beta$ perteneciera al dominio, $(\beta,\varphi(\beta))\in D$ y el [Teorema 9.9](https://aaramirez.github.io/mate-ecuaciones-diferenciales/09-existencia-y-unicidad.html#ed09-picard) daría una solución por ese punto en $[\beta-\eta,\beta+\eta]$; por (a) coincide con $\varphi$ a la izquierda y la extiende, lo que contradice que $\varphi$ sea máxima.
 
-(c) Supón $\beta<\infty$ y que la gráfica sobre $[x_0,\beta)$ está en un compacto $K\subset D$. Con $M=\max_K\lvert f\rvert$, $\lvert\varphi'\rvert\le M$, así que $\varphi$ es lipschitziana y existe $y_\beta=\lim_{x\to\beta^-}\varphi(x)$. El punto $(\beta,y_\beta)$ es de $K\subset D$ ($K$ es cerrado). Con $\varphi(\beta):=y_\beta$, la forma integral vale hasta $\beta$ por continuidad, y $\varphi$ es solución en $[x_0,\beta]$: contradice (b). $\blacksquare$
+(c) Supón $\beta<\infty$ y que la gráfica sobre $[x_0,\beta)$ está en un compacto $K\subset D$. Con $M=\max_K\lvert f\rvert$, $\lvert\varphi'\rvert\le M$, así que $\varphi$ es lipschitziana y existe $y_\beta=\lim_{x\to\beta^-}\varphi(x)$. El punto $(\beta,y_\beta)$ es de $K\subset D$ ($K$ es cerrado). Con $\varphi(\beta):=y_\beta$, la forma integral vale hasta $\beta$ por continuidad, y $\varphi$ es solución en $[x_0,\beta]$: contradice (b).
 
 ∎
 
 **Corolario 9.17** (una solución acotada se prolonga). Sea $f$ continua y localmente de Lipschitz en $y$ en $I\times\mathbb R$, con $I$ un intervalo abierto, y $\varphi$ la solución máxima en $(\alpha,\beta)$. Si $\beta<\sup I$, entonces $\varphi$ no está acotada en $[x_0,\beta)$.
 
-**Demostración · [Corolario 9.17](https://aaramirez.github.io/mate-ecuaciones-diferenciales/09-existencia-y-unicidad.html#ed09-cor-acotada).** Si $\lvert\varphi\rvert\le B$ en $[x_0,\beta)$, la gráfica estaría en $[x_0,\beta]\times[-B,B]$, un compacto de $I\times\mathbb R$ porque $\beta<\sup I$. Es imposible por el inciso (c) del [Teorema 9.16](https://aaramirez.github.io/mate-ecuaciones-diferenciales/09-existencia-y-unicidad.html#ed09-prolongacion). $\blacksquare$
+**Demostración · [Corolario 9.17](https://aaramirez.github.io/mate-ecuaciones-diferenciales/09-existencia-y-unicidad.html#ed09-cor-acotada).** Si $\lvert\varphi\rvert\le B$ en $[x_0,\beta)$, la gráfica estaría en $[x_0,\beta]\times[-B,B]$, un compacto de $I\times\mathbb R$ porque $\beta<\sup I$. Es imposible por el inciso (c) del [Teorema 9.16](https://aaramirez.github.io/mate-ecuaciones-diferenciales/09-existencia-y-unicidad.html#ed09-prolongacion).
 
 ∎
 
@@ -258,7 +258,7 @@ Es el resultado que usó el [cap. 3](https://aaramirez.github.io/mate-ecuaciones
 
 **Corolario 9.18** (crecimiento a lo más lineal: solución global). Si además $\lvert f(x,y)\rvert\le A(x)\lvert y\rvert+B(x)$ con $A,B$ continuas en $I$, toda solución máxima está definida en todo $I$.
 
-**Demostración · [Corolario 9.18](https://aaramirez.github.io/mate-ecuaciones-diferenciales/09-existencia-y-unicidad.html#ed09-cor-lineal).** Supón $\beta<\sup I$. En el compacto $[x_0,\beta]\subset I$ se tiene $A\le A_0$ y $B\le B_0$. De la forma integral, $\lvert\varphi(x)\rvert\le\lvert y_0\rvert+\int_{x_0}^x(A_0\lvert\varphi\rvert+B_0)\,ds\le C+A_0\int_{x_0}^x\lvert\varphi\rvert\,ds$, con $C=\lvert y_0\rvert+B_0(\beta-x_0)$. Por Gronwall ([Lema 9.14](https://aaramirez.github.io/mate-ecuaciones-diferenciales/09-existencia-y-unicidad.html#ed09-gronwall)), $\lvert\varphi\rvert\le Ce^{A_0(\beta-x_0)}$ en $[x_0,\beta)$: acotada, lo que contradice el [Corolario 9.17](https://aaramirez.github.io/mate-ecuaciones-diferenciales/09-existencia-y-unicidad.html#ed09-cor-acotada). Con $\alpha$ se razona igual. $\blacksquare$
+**Demostración · [Corolario 9.18](https://aaramirez.github.io/mate-ecuaciones-diferenciales/09-existencia-y-unicidad.html#ed09-cor-lineal).** Supón $\beta<\sup I$. En el compacto $[x_0,\beta]\subset I$ se tiene $A\le A_0$ y $B\le B_0$. De la forma integral, $\lvert\varphi(x)\rvert\le\lvert y_0\rvert+\int_{x_0}^x(A_0\lvert\varphi\rvert+B_0)\,ds\le C+A_0\int_{x_0}^x\lvert\varphi\rvert\,ds$, con $C=\lvert y_0\rvert+B_0(\beta-x_0)$. Por Gronwall ([Lema 9.14](https://aaramirez.github.io/mate-ecuaciones-diferenciales/09-existencia-y-unicidad.html#ed09-gronwall)), $\lvert\varphi\rvert\le Ce^{A_0(\beta-x_0)}$ en $[x_0,\beta)$: acotada, lo que contradice el [Corolario 9.17](https://aaramirez.github.io/mate-ecuaciones-diferenciales/09-existencia-y-unicidad.html#ed09-cor-acotada). Con $\alpha$ se razona igual.
 
 ∎
 
@@ -266,7 +266,7 @@ Con esto se demuestra el teorema que el [cap. 4](https://aaramirez.github.io/mat
 
 **Teorema 9.19** (existencia y unicidad para las lineales de orden n). Sean $p_1,\dots,p_n$ y $g$ continuas en un intervalo $I$, $x_0\in I$ y $b_0,\dots,b_{n-1}$ números cualesquiera. El PVI $y^{(n)}+p_1y^{(n-1)}+\dots+p_ny=g$, $y^{(j)}(x_0)=b_j$, tiene una única solución, y está definida en **todo** $I$.
 
-**Demostración · [Teorema 9.19](https://aaramirez.github.io/mate-ecuaciones-diferenciales/09-existencia-y-unicidad.html#ed09-lineales).** El sistema asociado tiene $\mathbf f(x,\mathbf y)=A(x)\mathbf y+\mathbf g(x)$ con $A$ y $\mathbf g$ continuas, así que $\mathbf f$ es continua y, por ser lineal en $\mathbf y$, de Lipschitz en $\mathbf y$ en cada compacto, con $L=\max\lVert A(x)\rVert$. Cumple la cota del [Corolario 9.18](https://aaramirez.github.io/mate-ecuaciones-diferenciales/09-existencia-y-unicidad.html#ed09-cor-lineal) con $A(x)=\lVert A(x)\rVert$ y $B=\lvert\mathbf g\rvert$. Las demostraciones del [Teorema 9.16](https://aaramirez.github.io/mate-ecuaciones-diferenciales/09-existencia-y-unicidad.html#ed09-prolongacion) y de sus corolarios valen para vectores por la misma razón que la del teorema ([Observación 9.12](https://aaramirez.github.io/mate-ecuaciones-diferenciales/09-existencia-y-unicidad.html#ed09-sistemas)). Por el [Teorema 9.16](https://aaramirez.github.io/mate-ecuaciones-diferenciales/09-existencia-y-unicidad.html#ed09-prolongacion) hay una única solución máxima, y por el corolario su dominio es $I$. $\blacksquare$
+**Demostración · [Teorema 9.19](https://aaramirez.github.io/mate-ecuaciones-diferenciales/09-existencia-y-unicidad.html#ed09-lineales).** El sistema asociado tiene $\mathbf f(x,\mathbf y)=A(x)\mathbf y+\mathbf g(x)$ con $A$ y $\mathbf g$ continuas, así que $\mathbf f$ es continua y, por ser lineal en $\mathbf y$, de Lipschitz en $\mathbf y$ en cada compacto, con $L=\max\lVert A(x)\rVert$. Cumple la cota del [Corolario 9.18](https://aaramirez.github.io/mate-ecuaciones-diferenciales/09-existencia-y-unicidad.html#ed09-cor-lineal) con $A(x)=\lVert A(x)\rVert$ y $B=\lvert\mathbf g\rvert$. Las demostraciones del [Teorema 9.16](https://aaramirez.github.io/mate-ecuaciones-diferenciales/09-existencia-y-unicidad.html#ed09-prolongacion) y de sus corolarios valen para vectores por la misma razón que la del teorema ([Observación 9.12](https://aaramirez.github.io/mate-ecuaciones-diferenciales/09-existencia-y-unicidad.html#ed09-sistemas)). Por el [Teorema 9.16](https://aaramirez.github.io/mate-ecuaciones-diferenciales/09-existencia-y-unicidad.html#ed09-prolongacion) hay una única solución máxima, y por el corolario su dominio es $I$.
 
 ∎
 
@@ -274,7 +274,7 @@ Con esto se demuestra el teorema que el [cap. 4](https://aaramirez.github.io/mat
 
 **Proposición 9.20** (criterio de explosión para y' = f(y)). Sea $f$ continua y localmente de Lipschitz en $\mathbb R$, con $f>0$ en $[y_0,\infty)$. La solución máxima de $y'=f(y)$, $y(0)=y_0$, explota hacia la derecha en un tiempo finito si y solo si $\int_{y_0}^\infty\frac{dy}{f(y)}<\infty$, y entonces explota exactamente en $x=\int_{y_0}^\infty\frac{dy}{f(y)}$.
 
-**Demostración · [Proposición 9.20](https://aaramirez.github.io/mate-ecuaciones-diferenciales/09-existencia-y-unicidad.html#ed09-explosion).** Como $\varphi'=f(\varphi)>0$ mientras $\varphi\ge y_0$, la solución es creciente. Sea $G(y)=\int_{y_0}^y ds/f(s)$, con $G'=1/f>0$. Entonces $\frac d{dx}G(\varphi(x))=\varphi'/f(\varphi)=1$ y $G(\varphi(x))=x$ en $[0,\beta)$. Si $\beta=\infty$, $\varphi$ crece y tiene un límite $\ell$, finito o infinito. Si $\ell<\infty$, $x=G(\varphi(x))\le G(\ell)<\infty$ para todo $x$, absurdo; luego $\varphi\to\infty$ y $x=G(\varphi(x))\to G(\infty)$, es decir, $G(\infty)=\infty$. Así, si $G(\infty)<\infty$, necesariamente $\beta<\infty$. Si $\beta<\infty$, por el [Corolario 9.17](https://aaramirez.github.io/mate-ecuaciones-diferenciales/09-existencia-y-unicidad.html#ed09-cor-acotada) $\varphi$ no está acotada, y creciente, $\varphi\to\infty$ cuando $x\to\beta$; entonces $\beta=\lim G(\varphi(x))=G(\infty)$, que es finito. Ambas implicaciones dan el enunciado. $\blacksquare$
+**Demostración · [Proposición 9.20](https://aaramirez.github.io/mate-ecuaciones-diferenciales/09-existencia-y-unicidad.html#ed09-explosion).** Como $\varphi'=f(\varphi)>0$ mientras $\varphi\ge y_0$, la solución es creciente. Sea $G(y)=\int_{y_0}^y ds/f(s)$, con $G'=1/f>0$. Entonces $\frac d{dx}G(\varphi(x))=\varphi'/f(\varphi)=1$ y $G(\varphi(x))=x$ en $[0,\beta)$. Si $\beta=\infty$, $\varphi$ crece y tiene un límite $\ell$, finito o infinito. Si $\ell<\infty$, $x=G(\varphi(x))\le G(\ell)<\infty$ para todo $x$, absurdo; luego $\varphi\to\infty$ y $x=G(\varphi(x))\to G(\infty)$, es decir, $G(\infty)=\infty$. Así, si $G(\infty)<\infty$, necesariamente $\beta<\infty$. Si $\beta<\infty$, por el [Corolario 9.17](https://aaramirez.github.io/mate-ecuaciones-diferenciales/09-existencia-y-unicidad.html#ed09-cor-acotada) $\varphi$ no está acotada, y creciente, $\varphi\to\infty$ cuando $x\to\beta$; entonces $\beta=\lim G(\varphi(x))=G(\infty)$, que es finito. Ambas implicaciones dan el enunciado.
 
 ∎
 
@@ -312,7 +312,7 @@ es solución de $y'=\sqrt{\lvert y\rvert}$, $y(0)=0$ en todo $\mathbb R$, y no h
 
 **Demostración · [Teorema 9.21](https://aaramirez.github.io/mate-ecuaciones-diferenciales/09-existencia-y-unicidad.html#ed09-no-unicidad).** *Son soluciones.* Para $x>b$, $\varphi=\tfrac14(x-b)^2$, $\varphi'=\tfrac12(x-b)=\sqrt\varphi$. Para $x<a$, $\varphi=-\tfrac14(x-a)^2$, $\varphi'=-\tfrac12(x-a)=\tfrac12\lvert x-a\rvert=\sqrt{\lvert\varphi\rvert}$. En $[a,b]$ es $0=\sqrt0$. En $x=b$ las dos derivadas laterales valen $0$, y lo mismo en $x=a$: $\varphi$ es derivable.
 
-*No hay otras.* Sea $\varphi$ una solución con $\varphi(0)=0$. Si $\varphi(x_1)>0$, sea $(c,d)$ la componente de $\{\varphi>0\}$ que contiene a $x_1$. Ahí $\varphi'=\sqrt\varphi>0$ y $\frac d{dx}\bigl(2\sqrt\varphi\bigr)=\varphi'/\sqrt\varphi=1$, luego $2\sqrt\varphi=x-c'$ y $\varphi=\tfrac14(x-c')^2$ con $c'$ constante; como $\varphi(c)=0$, $c'=c$. El extremo $c$ es finito (si no, $2\sqrt\varphi\ge0$ no podría igualar a $x-c'$ cuando $x\to-\infty$) y $\varphi(c)=0$. Como $\varphi$ crece en $(c,d)$ no vuelve a $0$: $d=\infty$. Así $\{\varphi>0\}$ es de la forma $(b,\infty)$ con $b\ge0$ (porque $\varphi(0)=0$). Simétricamente, $\{\varphi<0\}=(-\infty,a)$ con $a\le0$. En el resto, $\varphi=0$. Es $\varphi_{a,b}$. $\blacksquare$
+*No hay otras.* Sea $\varphi$ una solución con $\varphi(0)=0$. Si $\varphi(x_1)>0$, sea $(c,d)$ la componente de $\{\varphi>0\}$ que contiene a $x_1$. Ahí $\varphi'=\sqrt\varphi>0$ y $\frac d{dx}\bigl(2\sqrt\varphi\bigr)=\varphi'/\sqrt\varphi=1$, luego $2\sqrt\varphi=x-c'$ y $\varphi=\tfrac14(x-c')^2$ con $c'$ constante; como $\varphi(c)=0$, $c'=c$. El extremo $c$ es finito (si no, $2\sqrt\varphi\ge0$ no podría igualar a $x-c'$ cuando $x\to-\infty$) y $\varphi(c)=0$. Como $\varphi$ crece en $(c,d)$ no vuelve a $0$: $d=\infty$. Así $\{\varphi>0\}$ es de la forma $(b,\infty)$ con $b\ge0$ (porque $\varphi(0)=0$). Simétricamente, $\{\varphi<0\}=(-\infty,a)$ con $a\le0$. En el resto, $\varphi=0$. Es $\varphi_{a,b}$.
 
 ∎
 

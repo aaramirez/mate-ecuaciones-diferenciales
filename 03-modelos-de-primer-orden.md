@@ -53,7 +53,7 @@ $$
 
 Si $b>0$, todas las soluciones tienden a $a/b$ y lo hacen con **constante de tiempo** (*time constant*) $\tau=1/b$: en cada intervalo de longitud $\tau$, lo que falta para llegar se multiplica por $e^{-1}\approx0{,}368$.
 
-**Demostración · [Proposición 3.3](https://aaramirez.github.io/mate-ecuaciones-diferenciales/03-modelos-de-primer-orden.html#ed03-lineal-cte).** *Idea:* trasladar la meta al origen. Sea $u=y-a/b$. Como $a/b$ es constante, $u'=y'=a-by=-b\,(y-a/b)=-bu$. Por el [cap. 1](https://aaramirez.github.io/mate-ecuaciones-diferenciales/01-que-es-una-ecuacion-diferencial.html), las soluciones de $u'=-bu$ son exactamente $u=Ce^{-bt}$, y $u(0)=y_0-a/b$ fija $C$. Deshaciendo el cambio, $y=a/b+u$. Si $b>0$, $e^{-bt}\to0$ y $y\to a/b$; y $u(t+\tau)=e^{-b\tau}u(t)=e^{-1}u(t)$. $\blacksquare$
+**Demostración · [Proposición 3.3](https://aaramirez.github.io/mate-ecuaciones-diferenciales/03-modelos-de-primer-orden.html#ed03-lineal-cte).** *Idea:* trasladar la meta al origen. Sea $u=y-a/b$. Como $a/b$ es constante, $u'=y'=a-by=-b\,(y-a/b)=-bu$. Por el [cap. 1](https://aaramirez.github.io/mate-ecuaciones-diferenciales/01-que-es-una-ecuacion-diferencial.html), las soluciones de $u'=-bu$ son exactamente $u=Ce^{-bt}$, y $u(0)=y_0-a/b$ fija $C$. Deshaciendo el cambio, $y=a/b+u$. Si $b>0$, $e^{-bt}\to0$ y $y\to a/b$; y $u(t+\tau)=e^{-b\tau}u(t)=e^{-1}u(t)$.
 
 ∎
 
@@ -93,7 +93,7 @@ $$
 
 (fracciones parciales, repasadas en [Cálculo](https://aaramirez.github.io/mate-calculo/10-tecnicas-de-integracion.html)). Despejando, $\dfrac{P}{K-P}=A\,e^{rt}$ con $A=\dfrac{P_0}{K-P_0}$, y de ahí $P=\dfrac{K}{1+(K/P_0-1)e^{-rt}}$. El cálculo vale también si $P_0>K$: entonces $A<0$, el denominador $1+(K/P_0-1)e^{-rt}$ queda entre $0$ y $1$ (porque $K/P_0-1\in(-1,0)$) y $P>K$. Como $e^{-rt}\to0$, $P\to K$.
 
-Para el signo de $P'$: es el de $P(1-P/K)$, positivo si $0<P<K$ y negativo si $P>K$. Para la inflexión, derivar $P'=rP(1-P/K)$ da $P''=r(1-2P/K)P'$; con $0<P<K$, $P'>0$, así que $P''$ cambia de signo solo en $P=K/2$, de positivo a negativo. Si $P>K$, $P'<0$ y $1-2P/K<0$, de modo que $P''>0$ siempre. El crecimiento $P'=rP(1-P/K)$ es una parábola en $P$ con máximo en $K/2$, de valor $rK/4$. $\blacksquare$
+Para el signo de $P'$: es el de $P(1-P/K)$, positivo si $0<P<K$ y negativo si $P>K$. Para la inflexión, derivar $P'=rP(1-P/K)$ da $P''=r(1-2P/K)P'$; con $0<P<K$, $P'>0$, así que $P''$ cambia de signo solo en $P=K/2$, de positivo a negativo. Si $P>K$, $P'<0$ y $1-2P/K<0$, de modo que $P''>0$ siempre. El crecimiento $P'=rP(1-P/K)$ es una parábola en $P$ con máximo en $K/2$, de valor $rK/4$.
 
 ∎
 
@@ -304,7 +304,7 @@ $$
 \int\frac{dv}{1-v^2/v_t^2}=v_t\operatorname{artanh}\frac v{v_t}=gt+C.
 $$
 
-Con $v(0)=0$, $C=0$ y $v=v_t\tanh(gt/v_t)$. La solución nunca llega a $v_t$ (la tangente hiperbólica es menor que $1$), de acuerdo con la unicidad: no puede cruzar la solución constante $v_t$. Despejando $\tanh(gt/v_t)=0{,}95$ sale $t_{95}$. $\blacksquare$
+Con $v(0)=0$, $C=0$ y $v=v_t\tanh(gt/v_t)$. La solución nunca llega a $v_t$ (la tangente hiperbólica es menor que $1$), de acuerdo con la unicidad: no puede cruzar la solución constante $v_t$. Despejando $\tanh(gt/v_t)=0{,}95$ sale $t_{95}$.
 
 ∎
 
@@ -324,7 +324,7 @@ Dos rectas con pendientes $m_1$ y $m_2$ son perpendiculares si y solo si $m_1m_2
 
 **Proposición 3.13** (cómo se hallan). Si la familia cumple una ecuación diferencial $y'=m(x,y)$ (se obtiene derivando $F(x,y,c)=0$ y eliminando $c$), sus trayectorias ortogonales son las soluciones de $y'=-1/m(x,y)$.
 
-**Demostración · [Proposición 3.13](https://aaramirez.github.io/mate-ecuaciones-diferenciales/03-modelos-de-primer-orden.html#ed03-metodo-ortogonal).** Por $(x_0,y_0)$ pasa una curva de la familia con pendiente $m(x_0,y_0)$; una que la corta ahí en ángulo recto tiene pendiente $-1/m(x_0,y_0)$. Una curva con esa pendiente en cada punto es una solución de $y'=-1/m(x,y)$. $\blacksquare$
+**Demostración · [Proposición 3.13](https://aaramirez.github.io/mate-ecuaciones-diferenciales/03-modelos-de-primer-orden.html#ed03-metodo-ortogonal).** Por $(x_0,y_0)$ pasa una curva de la familia con pendiente $m(x_0,y_0)$; una que la corta ahí en ángulo recto tiene pendiente $-1/m(x_0,y_0)$. Una curva con esa pendiente en cada punto es una solución de $y'=-1/m(x,y)$.
 
 ∎
 
@@ -370,7 +370,7 @@ La razón de que la línea de fase funcione la da el siguiente teorema.
 
 (a) Si $y$ no es constante, por (b) $f(y(t))\ne0$ para todo $t$. Como $f\circ y$ es continua y no se anula, tiene signo constante, y $y'$ también: $y$ es estrictamente monótona.
 
-(c) Por (a), $y$ es monótona y acotada, así que tiene límite $L$. Si $f(L)\neq0$, digamos $f(L)>0$, por continuidad $f>\varepsilon>0$ en un entorno de $L$, y como $y(t)\to L$ hay $T$ tal que $y'(t)>\varepsilon$ para $t>T$: entonces $y(t)\ge y(T)+\varepsilon(t-T)\to\infty$, contra que $y$ es acotada. Igual si $f(L)<0$. Luego $f(L)=0$. $\blacksquare$
+(c) Por (a), $y$ es monótona y acotada, así que tiene límite $L$. Si $f(L)\neq0$, digamos $f(L)>0$, por continuidad $f>\varepsilon>0$ en un entorno de $L$, y como $y(t)\to L$ hay $T$ tal que $y'(t)>\varepsilon$ para $t>T$: entonces $y(t)\ge y(T)+\varepsilon(t-T)\to\infty$, contra que $y$ es acotada. Igual si $f(L)<0$. Luego $f(L)=0$.
 
 ∎
 
@@ -392,7 +392,7 @@ El criterio de la derivada para $f$ regular completa la imagen.
 
 **Teorema 3.16** (estabilidad por el signo de f′). Sea $f\in C^1$ y $f(y^*)=0$. Si $f'(y^*)<0$, $y^*$ es estable: hay $\delta>0$ tal que toda solución con $|y(0)-y^*|<\delta$ tiende a $y^*$. Si $f'(y^*)>0$, es inestable: toda solución que arranca en $0<|y(0)-y^*|<\delta$ sale de $(y^*-\delta,y^*+\delta)$. Si $f'(y^*)=0$, la derivada no decide.
 
-**Demostración · [Teorema 3.16](https://aaramirez.github.io/mate-ecuaciones-diferenciales/03-modelos-de-primer-orden.html#ed03-estabilidad-f).** Sea $f'(y^*)<0$. Por continuidad de $f'$ hay $\delta>0$ con $f'<0$ en $[y^*-\delta,y^*+\delta]$, así que $f$ es estrictamente decreciente ahí y, como $f(y^*)=0$, $f>0$ a la izquierda de $y^*$ y $f<0$ a la derecha. Una solución con $y(0)\in(y^*,y^*+\delta)$ tiene $y'<0$ mientras esté en ese tramo: decrece, no puede cruzar $y^*$ (teorema anterior, (b)) y no puede salir por arriba. Queda acotada, y una solución acotada se prolonga a todo $t\ge0$ ([cap. 9](https://aaramirez.github.io/mate-ecuaciones-diferenciales/09-existencia-y-unicidad.html)), así que por (c) tiene límite, que es un equilibrio en $[y^*,y(0)]$; el único es $y^*$. El lado izquierdo es simétrico. Si $f'(y^*)>0$, el argumento invertido da $f<0$ a la izquierda y $f>0$ a la derecha en $[y^*-\delta,y^*+\delta]$. Una solución que arranca a la derecha crece mientras esté en el tramo; si no saliera de él quedaría acotada y su límite sería un equilibrio en $(y^*,y^*+\delta]$, donde no hay ninguno ($f>0$). Luego sale. Si $f'(y^*)=0$ hay tres comportamientos posibles: $y'=-y^3$ es estable (la solución es $y_0/\sqrt{1+2y_0^2t}\to0$), $y'=y^3$ es inestable ($y_0/\sqrt{1-2y_0^2t}$ explota) e $y'=y^2$ es semiestable. $\blacksquare$
+**Demostración · [Teorema 3.16](https://aaramirez.github.io/mate-ecuaciones-diferenciales/03-modelos-de-primer-orden.html#ed03-estabilidad-f).** Sea $f'(y^*)<0$. Por continuidad de $f'$ hay $\delta>0$ con $f'<0$ en $[y^*-\delta,y^*+\delta]$, así que $f$ es estrictamente decreciente ahí y, como $f(y^*)=0$, $f>0$ a la izquierda de $y^*$ y $f<0$ a la derecha. Una solución con $y(0)\in(y^*,y^*+\delta)$ tiene $y'<0$ mientras esté en ese tramo: decrece, no puede cruzar $y^*$ (teorema anterior, (b)) y no puede salir por arriba. Queda acotada, y una solución acotada se prolonga a todo $t\ge0$ ([cap. 9](https://aaramirez.github.io/mate-ecuaciones-diferenciales/09-existencia-y-unicidad.html)), así que por (c) tiene límite, que es un equilibrio en $[y^*,y(0)]$; el único es $y^*$. El lado izquierdo es simétrico. Si $f'(y^*)>0$, el argumento invertido da $f<0$ a la izquierda y $f>0$ a la derecha en $[y^*-\delta,y^*+\delta]$. Una solución que arranca a la derecha crece mientras esté en el tramo; si no saliera de él quedaría acotada y su límite sería un equilibrio en $(y^*,y^*+\delta]$, donde no hay ninguno ($f>0$). Luego sale. Si $f'(y^*)=0$ hay tres comportamientos posibles: $y'=-y^3$ es estable (la solución es $y_0/\sqrt{1+2y_0^2t}\to0$), $y'=y^3$ es inestable ($y_0/\sqrt{1-2y_0^2t}$ explota) e $y'=y^2$ es semiestable.
 
 ∎
 
@@ -420,7 +420,7 @@ $$
 
 **Proposición 3.18** (la cuota crítica). Para $0<h<\tfrac14$, [(3.11)](https://aaramirez.github.io/mate-ecuaciones-diferenciales/03-modelos-de-primer-orden.html#eq:ed03-cosecha) tiene dos equilibrios, $P_\pm=\tfrac12\pm\tfrac12\sqrt{1-4h}$, con $P_-$ inestable y $P_+$ estable. Para $h=\tfrac14$ tiene uno solo, $P^*=\tfrac12$, semiestable. Para $h>\tfrac14$ no tiene ninguno y toda población se extingue en tiempo finito.
 
-**Demostración · [Proposición 3.18](https://aaramirez.github.io/mate-ecuaciones-diferenciales/03-modelos-de-primer-orden.html#ed03-cuota-critica).** Los equilibrios son las raíces de $P^2-P+h=0$ (cambiando el signo de $f$): $P=\tfrac12\pm\tfrac12\sqrt{1-4h}$, dos reales distintas si $h<\tfrac14$, una doble si $h=\tfrac14$ y ninguna real si $h>\tfrac14$. Como $f'(P)=1-2P$, $f'(P_\pm)=\mp\sqrt{1-4h}$: $P_+$ es estable y $P_-$ inestable por el [Teorema 3.16](https://aaramirez.github.io/mate-ecuaciones-diferenciales/03-modelos-de-primer-orden.html#ed03-estabilidad-f). Con $h=\tfrac14$, $f(P)=-(P-\tfrac12)^2\le0$ tiene el mismo signo a los dos lados, y el equilibrio es semiestable. Si $h>\tfrac14$, $P(1-P)\le\tfrac14$ para todo $P$ (máximo de la parábola), luego $P'\le-(h-\tfrac14)<0$: $P(t)\le P_0-(h-\tfrac14)t$, que llega a $0$ en a lo más $P_0/(h-\tfrac14)$. $\blacksquare$
+**Demostración · [Proposición 3.18](https://aaramirez.github.io/mate-ecuaciones-diferenciales/03-modelos-de-primer-orden.html#ed03-cuota-critica).** Los equilibrios son las raíces de $P^2-P+h=0$ (cambiando el signo de $f$): $P=\tfrac12\pm\tfrac12\sqrt{1-4h}$, dos reales distintas si $h<\tfrac14$, una doble si $h=\tfrac14$ y ninguna real si $h>\tfrac14$. Como $f'(P)=1-2P$, $f'(P_\pm)=\mp\sqrt{1-4h}$: $P_+$ es estable y $P_-$ inestable por el [Teorema 3.16](https://aaramirez.github.io/mate-ecuaciones-diferenciales/03-modelos-de-primer-orden.html#ed03-estabilidad-f). Con $h=\tfrac14$, $f(P)=-(P-\tfrac12)^2\le0$ tiene el mismo signo a los dos lados, y el equilibrio es semiestable. Si $h>\tfrac14$, $P(1-P)\le\tfrac14$ para todo $P$ (máximo de la parábola), luego $P'\le-(h-\tfrac14)<0$: $P(t)\le P_0-(h-\tfrac14)t$, que llega a $0$ en a lo más $P_0/(h-\tfrac14)$.
 
 ∎
 

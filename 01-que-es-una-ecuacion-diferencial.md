@@ -59,7 +59,7 @@ $$
 z'(t)=y'(t)e^{-kt}-k\,y(t)e^{-kt}=\bigl(y'(t)-k\,y(t)\bigr)e^{-kt}=0 .
 $$
 
-Una función derivable con derivada nula en un intervalo es constante (teorema del valor medio, *mean value theorem*): $z\equiv C$. Entonces $y(t)=z(t)e^{kt}=Ce^{kt}$. $\blacksquare$
+Una función derivable con derivada nula en un intervalo es constante (teorema del valor medio, *mean value theorem*): $z\equiv C$. Entonces $y(t)=z(t)e^{kt}=Ce^{kt}$.
 
 ∎
 
@@ -79,7 +79,7 @@ Dos cafés con temperaturas iniciales distintas jamás se encuentran. Eso no es 
 
 **Demostración · [Proposición 1.4](https://aaramirez.github.io/mate-ecuaciones-diferenciales/01-que-es-una-ecuacion-diferencial.html#ed01-no-cruzan).** Sea $u=T_1-T_2$. Restando las dos ecuaciones, $u'=-k(T_1-T_a)+k(T_2-T_a)=-ku$. Por el [Teorema 1.2](https://aaramirez.github.io/mate-ecuaciones-diferenciales/01-que-es-una-ecuacion-diferencial.html#ed01-exp), $u(t)=Ce^{-kt}$. Si $u(t^*)=0$ entonces $Ce^{-kt^*}=0$, y como la exponencial nunca es cero, $C=0$ y $u\equiv0$.
 
-Además, la función constante $T\equiv T_a$ es solución ($T'=0=-k\cdot0$). Una solución distinta de ella no puede tocarla: si parte por encima, queda por encima. Por último, por la fórmula [(1.2)](https://aaramirez.github.io/mate-ecuaciones-diferenciales/01-que-es-una-ecuacion-diferencial.html#eq:ed01-cafe), $T(t)-T_a=(T_0-T_a)e^{-kt}\to0$ porque $k>0$. $\blacksquare$
+Además, la función constante $T\equiv T_a$ es solución ($T'=0=-k\cdot0$). Una solución distinta de ella no puede tocarla: si parte por encima, queda por encima. Por último, por la fórmula [(1.2)](https://aaramirez.github.io/mate-ecuaciones-diferenciales/01-que-es-una-ecuacion-diferencial.html#eq:ed01-cafe), $T(t)-T_a=(T_0-T_a)e^{-kt}\to0$ porque $k>0$.
 
 ∎
 
@@ -109,7 +109,7 @@ Dos fenómenos sin relación, un mismo molde: $y'=ky$. Con $k<0$, la cantidad de
 
 **Definición 1.6** (ecuación diferencial ordinaria, orden). Una **ecuación diferencial ordinaria** (*ordinary differential equation*, EDO; en inglés, ODE) es una ecuación que relaciona una variable independiente $x$, una función desconocida $y(x)$ y algunas de sus derivadas: $F\bigl(x,y,y',\dots,y^{(n)}\bigr)=0$. Su **orden** (*order*) es el de la derivada más alta que aparece. Si la incógnita depende de varias variables y aparecen derivadas parciales, la ecuación es **en derivadas parciales** (*partial differential equation*, EDP).
 
-La palabra «ordinaria» solo dice que hay una variable independiente. Las ecuaciones en derivadas parciales, como las del calor o de la membrana de un tambor, se estudian en [Ecuaciones en derivadas parciales](https://aaramirez.github.io/mate-ecuaciones-en-derivadas-parciales/temario.html). Casi siempre se puede **despejar** la derivada de mayor orden y escribir la ecuación en **forma normal** (*normal form*), $y^{(n)}=f\bigl(x,y,\dots,y^{(n-1)}\bigr)$, que es la que se estudia y la que usan los programas.
+La palabra «ordinaria» solo dice que hay una variable independiente. Las ecuaciones en derivadas parciales, como las del calor o de la membrana de un tambor, se estudian en [Ecuaciones en derivadas parciales](https://aaramirez.github.io/mate-ecuaciones-en-derivadas-parciales/). Casi siempre se puede **despejar** la derivada de mayor orden y escribir la ecuación en **forma normal** (*normal form*), $y^{(n)}=f\bigl(x,y,\dots,y^{(n-1)}\bigr)$, que es la que se estudia y la que usan los programas.
 
 **Definición 1.7** (ecuación lineal, homogénea y autónoma). Una EDO es **lineal** (*linear*) si puede escribirse
 
@@ -164,7 +164,7 @@ La demostración, con la desigualdad de Lipschitz y las iteraciones de Picard, e
 
 **Corolario 1.13** (las soluciones no se cruzan). Si $f$ y $\partial f/\partial y$ son continuas en una región, dos soluciones de $y'=f(x,y)$ cuyas gráficas se tocan en un punto de la región coinciden en un entorno de ese punto.
 
-**Demostración · [Corolario 1.13](https://aaramirez.github.io/mate-ecuaciones-diferenciales/01-que-es-una-ecuacion-diferencial.html#ed01-corolario-cruces).** Si las gráficas de $\varphi_1$ y $\varphi_2$ pasan por $(x^*,y^*)$, las dos son soluciones del PVI con dato $y(x^*)=y^*$. Por la unicidad del [Teorema 1.12](https://aaramirez.github.io/mate-ecuaciones-diferenciales/01-que-es-una-ecuacion-diferencial.html#ed01-eu), coinciden cerca de $x^*$. $\blacksquare$
+**Demostración · [Corolario 1.13](https://aaramirez.github.io/mate-ecuaciones-diferenciales/01-que-es-una-ecuacion-diferencial.html#ed01-corolario-cruces).** Si las gráficas de $\varphi_1$ y $\varphi_2$ pasan por $(x^*,y^*)$, las dos son soluciones del PVI con dato $y(x^*)=y^*$. Por la unicidad del [Teorema 1.12](https://aaramirez.github.io/mate-ecuaciones-diferenciales/01-que-es-una-ecuacion-diferencial.html#ed01-eu), coinciden cerca de $x^*$.
 
 ∎
 
@@ -325,7 +325,7 @@ Las ecuaciones autónomas tienen una simetría que se lee en el campo: las isocl
 
 **Proposición 1.18** (traslaciones de una autónoma). Si $y=\varphi(x)$ es solución de $y'=f(y)$ en un intervalo $I$, entonces, para cada constante $c$, la función $x\mapsto\varphi(x-c)$ es solución en $I+c$.
 
-**Demostración · [Proposición 1.18](https://aaramirez.github.io/mate-ecuaciones-diferenciales/01-que-es-una-ecuacion-diferencial.html#ed01-autonoma).** Sea $\psi(x)=\varphi(x-c)$. Por la regla de la cadena, $\psi'(x)=\varphi'(x-c)=f\bigl(\varphi(x-c)\bigr)=f\bigl(\psi(x)\bigr)$, porque $f$ no depende de $x$. $\blacksquare$
+**Demostración · [Proposición 1.18](https://aaramirez.github.io/mate-ecuaciones-diferenciales/01-que-es-una-ecuacion-diferencial.html#ed01-autonoma).** Sea $\psi(x)=\varphi(x-c)$. Por la regla de la cadena, $\psi'(x)=\varphi'(x-c)=f\bigl(\varphi(x-c)\bigr)=f\bigl(\psi(x)\bigr)$, porque $f$ no depende de $x$.
 
 ∎
 
@@ -351,7 +351,7 @@ $$
 
 en los puntos donde $G_y\neq0$.
 
-**Demostración · [Proposición 1.19](https://aaramirez.github.io/mate-ecuaciones-diferenciales/01-que-es-una-ecuacion-diferencial.html#ed01-eliminar).** Por el **teorema de la función implícita** (*implicit function theorem*, de Cálculo en varias variables), $\partial G/\partial c\neq0$ permite despejar $c=g(x,y)$ localmente. Para una curva con $c$ fijo, $G\bigl(x,y(x),c\bigr)=0$ para todo $x$; derivando respecto de $x$ con la regla de la cadena, $G_x+G_y\,y'=0$, y de ahí $y'=-G_x/G_y$. Como en cada punto de la curva $c=g(x,y)$, se puede escribir sin $c$. $\blacksquare$
+**Demostración · [Proposición 1.19](https://aaramirez.github.io/mate-ecuaciones-diferenciales/01-que-es-una-ecuacion-diferencial.html#ed01-eliminar).** Por el **teorema de la función implícita** (*implicit function theorem*, de Cálculo en varias variables), $\partial G/\partial c\neq0$ permite despejar $c=g(x,y)$ localmente. Para una curva con $c$ fijo, $G\bigl(x,y(x),c\bigr)=0$ para todo $x$; derivando respecto de $x$ con la regla de la cadena, $G_x+G_y\,y'=0$, y de ahí $y'=-G_x/G_y$. Como en cada punto de la curva $c=g(x,y)$, se puede escribir sin $c$.
 
 ∎
 
@@ -406,7 +406,7 @@ Con el café se puede hacer a mano. Como $f(t,T)=-0{,}1(T-20)$ vale cero en $T=2
 
 **Proposición 1.23** (Euler en y′ = ky). Para $y'=ky$, $y(0)=y_0$, el método de Euler con paso $h$ da $y_n=y_0(1+kh)^n$. Si $t>0$ está fijo y $h=t/n$, entonces $y_n\to y_0e^{kt}$ cuando $n\to\infty$.
 
-**Demostración · [Proposición 1.23](https://aaramirez.github.io/mate-ecuaciones-diferenciales/01-que-es-una-ecuacion-diferencial.html#ed01-euler-exp).** Por [(1.5)](https://aaramirez.github.io/mate-ecuaciones-diferenciales/01-que-es-una-ecuacion-diferencial.html#eq:ed01-euler), $y_{n+1}=y_n+hky_n=(1+kh)y_n$, y por inducción $y_n=y_0(1+kh)^n$. Con $h=t/n$, $\ln\bigl(1+kt/n\bigr)^n=n\ln(1+kt/n)=kt\cdot\dfrac{\ln(1+u)}{u}\Big|_{u=kt/n}\to kt$, porque $\ln(1+u)/u\to1$ cuando $u\to0$. Por la continuidad de la exponencial, $(1+kt/n)^n\to e^{kt}$. $\blacksquare$
+**Demostración · [Proposición 1.23](https://aaramirez.github.io/mate-ecuaciones-diferenciales/01-que-es-una-ecuacion-diferencial.html#ed01-euler-exp).** Por [(1.5)](https://aaramirez.github.io/mate-ecuaciones-diferenciales/01-que-es-una-ecuacion-diferencial.html#eq:ed01-euler), $y_{n+1}=y_n+hky_n=(1+kh)y_n$, y por inducción $y_n=y_0(1+kh)^n$. Con $h=t/n$, $\ln\bigl(1+kt/n\bigr)^n=n\ln(1+kt/n)=kt\cdot\dfrac{\ln(1+u)}{u}\Big|_{u=kt/n}\to kt$, porque $\ln(1+u)/u\to1$ cuando $u\to0$. Por la continuidad de la exponencial, $(1+kt/n)^n\to e^{kt}$.
 
 ∎
 

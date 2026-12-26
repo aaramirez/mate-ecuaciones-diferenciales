@@ -63,7 +63,7 @@ Sea $\mathbf x'=A\mathbf x$ con $A$ real constante. El origen es siempre un equi
 
 *(a), «solo si»; (c).* Sea $\lambda=\alpha+i\beta$ con $\alpha\ge0$ y $\mathbf v\ne0$ un vector propio complejo. Como $A$ es real, $\mathbf u=\operatorname{Re}(e^{\lambda t}\mathbf v)$ y $\mathbf w=\operatorname{Im}(e^{\lambda t}\mathbf v)$ son soluciones reales, y $|\mathbf u|^2+|\mathbf w|^2=|e^{\lambda t}\mathbf v|^2=e^{2\alpha t}|\mathbf v|^2\ge|\mathbf v|^2>0$. Una de las dos no tiende a $0$: no hay estabilidad asintótica. Si $\alpha>0$, la suma crece como $e^{2\alpha t}$: alguna de las dos es no acotada, y al multiplicar el dato inicial por un número pequeño (linealidad) sigue siéndolo. No hay $\delta$ para ningún $\varepsilon$.
 
-*(b).* Si $\operatorname{Re}\lambda\le0$ y los de parte real nula son semisimples, solo quedan términos acotados ($k=0$) o que decaen, así que $\|e^{tA}\|\le C$ y el origen es estable. Recíprocamente, si hay un $\operatorname{Re}\lambda>0$, es inestable por (c); y si hay $\operatorname{Re}\lambda=0$ con un bloque de tamaño $m\ge2$, $\|e^{tA}\|\ge ct^{m-1}\to\infty$: una solución no acotada, y por linealidad no hay $\delta$. $\blacksquare$
+*(b).* Si $\operatorname{Re}\lambda\le0$ y los de parte real nula son semisimples, solo quedan términos acotados ($k=0$) o que decaen, así que $\|e^{tA}\|\le C$ y el origen es estable. Recíprocamente, si hay un $\operatorname{Re}\lambda>0$, es inestable por (c); y si hay $\operatorname{Re}\lambda=0$ con un bloque de tamaño $m\ge2$, $\|e^{tA}\|\ge ct^{m-1}\to\infty$: una solución no acotada, y por linealidad no hay $\delta$.
 
 ∎
 
@@ -83,7 +83,7 @@ Un polinomio real con todas sus raíces en $\operatorname{Re}\lambda<0$ se llama
 
 **Lema 12.7** (coeficientes positivos). Si todas las raíces de $p(\lambda)=\lambda^n+c_1\lambda^{n-1}+\dots+c_n$ (coeficientes reales) tienen $\operatorname{Re}\lambda<0$, todos los $c_k$ son positivos.
 
-**Demostración · [Lema 12.7](https://aaramirez.github.io/mate-ecuaciones-diferenciales/12-estabilidad.html#ed12-coef).** Las raíces reales son $-r_j$ con $r_j>0$ y las complejas vienen en pares $-\alpha_k\pm i\beta_k$ con $\alpha_k>0$. Entonces $p=\prod(\lambda+r_j)\prod\big(\lambda^2+2\alpha_k\lambda+\alpha_k^2+\beta_k^2\big)$, un producto de polinomios mónicos con coeficientes positivos, y al multiplicar polinomios con coeficientes positivos todos los coeficientes del resultado siguen siendo positivos. $\blacksquare$
+**Demostración · [Lema 12.7](https://aaramirez.github.io/mate-ecuaciones-diferenciales/12-estabilidad.html#ed12-coef).** Las raíces reales son $-r_j$ con $r_j>0$ y las complejas vienen en pares $-\alpha_k\pm i\beta_k$ con $\alpha_k>0$. Entonces $p=\prod(\lambda+r_j)\prod\big(\lambda^2+2\alpha_k\lambda+\alpha_k^2+\beta_k^2\big)$, un producto de polinomios mónicos con coeficientes positivos, y al multiplicar polinomios con coeficientes positivos todos los coeficientes del resultado siguen siendo positivos.
 
 ∎
 
@@ -91,7 +91,7 @@ Para grado 2 la condición es completa, y la cuenta es una línea.
 
 **Teorema 12.8** (Routh-Hurwitz de grado 2). Las dos raíces de $\lambda^2+a_1\lambda+a_0$ tienen $\operatorname{Re}\lambda<0$ si y solo si $a_1>0$ y $a_0>0$.
 
-**Demostración · [Teorema 12.8](https://aaramirez.github.io/mate-ecuaciones-diferenciales/12-estabilidad.html#ed12-rh2).** Si $a_1^2<4a_0$ las raíces son complejas con parte real $-a_1/2$, y entonces $a_0>a_1^2/4\ge0$: la parte real es negativa si y solo si $a_1>0$, y en ese caso $a_0>0$ ya se cumple. Si $a_1^2\ge4a_0$ son reales, con suma $-a_1$ y producto $a_0$; ambas son negativas si y solo si el producto es positivo (mismo signo) y la suma, negativa. $\blacksquare$
+**Demostración · [Teorema 12.8](https://aaramirez.github.io/mate-ecuaciones-diferenciales/12-estabilidad.html#ed12-rh2).** Si $a_1^2<4a_0$ las raíces son complejas con parte real $-a_1/2$, y entonces $a_0>a_1^2/4\ge0$: la parte real es negativa si y solo si $a_1>0$, y en ese caso $a_0>0$ ya se cumple. Si $a_1^2\ge4a_0$ son reales, con suma $-a_1$ y producto $a_0$; ambas son negativas si y solo si el producto es positivo (mismo signo) y la suma, negativa.
 
 ∎
 
@@ -121,7 +121,7 @@ $$
 
 *Dos regiones conexas.* Sean $U=\{a_2a_1>a_0\}\cap\Omega$ y $W=\{a_2a_1<a_0\}\cap\Omega$. Cada una es conexa: para cada $(a_2,a_1)$ positivo, $a_0$ recorre un intervalo ($(0,a_2a_1)$ o $(a_2a_1,\infty)$). Como las raíces de un polinomio mónico dependen continuamente de sus coeficientes (consecuencia del teorema de Rouché), el número $n_+$ de raíces con $\operatorname{Re}\lambda>0$ (con multiplicidad) es localmente constante donde ninguna raíz toca el eje, es decir, en $U$ y en $W$; por conexidad, es constante en cada una.
 
-*Los dos valores.* En $(3,3,1)\in U$, $p=(\lambda+1)^3$ y $n_+=0$: toda $U$ es estable. En $(1,1,2)\in W$, $p'=3\lambda^2+2\lambda+1>0$, de modo que $p$ tiene una sola raíz real $\rho$, y como $p(-1)=1>0>-4=p(-2)$, $\rho\in(-2,-1)$. Las otras dos son complejas con suma $-1-\rho>0$, parte real positiva: $n_+=2$ en toda $W$. Con la frontera (raíces sobre el eje) y el exterior de $\Omega$ (el lema), queda que solo $U$ es estable, que es la [(12.2)](https://aaramirez.github.io/mate-ecuaciones-diferenciales/12-estabilidad.html#eq:ed12-rh3). $\blacksquare$
+*Los dos valores.* En $(3,3,1)\in U$, $p=(\lambda+1)^3$ y $n_+=0$: toda $U$ es estable. En $(1,1,2)\in W$, $p'=3\lambda^2+2\lambda+1>0$, de modo que $p$ tiene una sola raíz real $\rho$, y como $p(-1)=1>0>-4=p(-2)$, $\rho\in(-2,-1)$. Las otras dos son complejas con suma $-1-\rho>0$, parte real positiva: $n_+=2$ en toda $W$. Con la frontera (raíces sobre el eje) y el exterior de $\Omega$ (el lema), queda que solo $U$ es estable, que es la [(12.2)](https://aaramirez.github.io/mate-ecuaciones-diferenciales/12-estabilidad.html#eq:ed12-rh3).
 
 ∎
 
@@ -255,7 +255,7 @@ $$
 
 Si $a<0$, $\rho\to0$ y el origen es asintóticamente estable; si $a=0$, $\rho$ es constante y el origen es estable sin ser asintótico (un centro); si $a>0$, $\rho\to\infty$ en el tiempo finito $t^*=1/(2a\rho_0^2)$ y el origen es inestable.
 
-**Demostración · [Proposición 12.16](https://aaramirez.github.io/mate-ecuaciones-diferenciales/12-estabilidad.html#ed12-cd).** Con $r^2=x^2+y^2$, $2\rho\rho'=2xx'+2yy'=2\big(x(-y+axr^2)+y(x+ayr^2)\big)=2a\rho^4$, así que $\rho'=a\rho^3$. Para el ángulo, $\theta'=(xy'-yx')/\rho^2=\big(x(x+ay\rho^2)-y(-y+ax\rho^2)\big)/\rho^2=1$. Como $\big(\rho^{-2}\big)'=-2\rho^{-3}\rho'=-2a$, se tiene $\rho^{-2}=\rho_0^{-2}-2at$, que es la [(12.3)](https://aaramirez.github.io/mate-ecuaciones-diferenciales/12-estabilidad.html#eq:ed12-cd). Si $a<0$ el denominador crece sin cota y $\rho\to0$; $\rho(t)\le\rho_0$ da la estabilidad. Si $a=0$, $\rho=\rho_0$. Si $a>0$ el denominador se anula en $t^*$ y $\rho\to\infty$, para cualquier $\rho_0>0$ por pequeño que sea: no hay $\delta$. $\blacksquare$
+**Demostración · [Proposición 12.16](https://aaramirez.github.io/mate-ecuaciones-diferenciales/12-estabilidad.html#ed12-cd).** Con $r^2=x^2+y^2$, $2\rho\rho'=2xx'+2yy'=2\big(x(-y+axr^2)+y(x+ayr^2)\big)=2a\rho^4$, así que $\rho'=a\rho^3$. Para el ángulo, $\theta'=(xy'-yx')/\rho^2=\big(x(x+ay\rho^2)-y(-y+ax\rho^2)\big)/\rho^2=1$. Como $\big(\rho^{-2}\big)'=-2\rho^{-3}\rho'=-2a$, se tiene $\rho^{-2}=\rho_0^{-2}-2at$, que es la [(12.3)](https://aaramirez.github.io/mate-ecuaciones-diferenciales/12-estabilidad.html#eq:ed12-cd). Si $a<0$ el denominador crece sin cota y $\rho\to0$; $\rho(t)\le\rho_0$ da la estabilidad. Si $a=0$, $\rho=\rho_0$. Si $a>0$ el denominador se anula en $t^*$ y $\rho\to\infty$, para cualquier $\rho_0>0$ por pequeño que sea: no hay $\delta$.
 
 ∎
 
@@ -283,7 +283,7 @@ por la regla de la cadena, y se calcula **sin resolver la ecuación**.
 
 *(a).* Dado $\varepsilon>0$ se reduce hasta que la bola cerrada $\bar B_\varepsilon$ esté en $U$. La esfera $|\mathbf x-\mathbf x^*|=\varepsilon$ es compacta y $V>0$ en ella; sea $m$ su mínimo, $m>0$. Por continuidad de $V$ en $\mathbf x^*$ existe $\delta\in(0,\varepsilon)$ con $V<m$ en $B_\delta$. Si $|\mathbf x_0-\mathbf x^*|<\delta$, mientras la solución esté en $\bar B_\varepsilon$, $V(\mathbf x(t))\le V(\mathbf x_0)<m$ porque $\dot V\le0$; no toca la esfera, así que no sale de $B_\varepsilon$, existe para todo $t\ge0$ (queda en un compacto, [capítulo 9](https://aaramirez.github.io/mate-ecuaciones-diferenciales/09-existencia-y-unicidad.html)) y cumple $|\mathbf x(t)-\mathbf x^*|<\varepsilon$.
 
-*(b).* Es estable por (a). Sea $\mathbf x_0\in B_\delta$: $V(\mathbf x(t))$ decrece y es $\ge0$, así que tiene límite $L\ge0$. Si $L>0$, existe $\eta>0$ con $V<L$ en $B_\eta$ y por tanto $|\mathbf x(t)-\mathbf x^*|\ge\eta$ siempre: la órbita vive en la corona compacta $\eta\le|\mathbf x-\mathbf x^*|\le\varepsilon$, donde $\dot V$ es continua y negativa, con máximo $-c<0$. Entonces $V(\mathbf x(t))\le V(\mathbf x_0)-ct\to-\infty$, absurdo. Luego $L=0$. Para cualquier $\eta>0$, $V$ tiene mínimo positivo en la corona y $V(\mathbf x(t))\to0$ obliga a que $\mathbf x(t)$ entre en $B_\eta$ y se quede: $\mathbf x(t)\to\mathbf x^*$. $\blacksquare$
+*(b).* Es estable por (a). Sea $\mathbf x_0\in B_\delta$: $V(\mathbf x(t))$ decrece y es $\ge0$, así que tiene límite $L\ge0$. Si $L>0$, existe $\eta>0$ con $V<L$ en $B_\eta$ y por tanto $|\mathbf x(t)-\mathbf x^*|\ge\eta$ siempre: la órbita vive en la corona compacta $\eta\le|\mathbf x-\mathbf x^*|\le\varepsilon$, donde $\dot V$ es continua y negativa, con máximo $-c<0$. Entonces $V(\mathbf x(t))\le V(\mathbf x_0)-ct\to-\infty$, absurdo. Luego $L=0$. Para cualquier $\eta>0$, $V$ tiene mínimo positivo en la corona y $V(\mathbf x(t))\to0$ obliga a que $\mathbf x(t)$ entre en $B_\eta$ y se quede: $\mathbf x(t)\to\mathbf x^*$.
 
 ∎
 
@@ -315,7 +315,7 @@ Queda cumplir la promesa de la sección anterior: probar que los valores propios
 
 **Lema 12.20** (la ecuación de Lyapunov). Si todos los valores propios de $A$ tienen $\operatorname{Re}\lambda<0$, existe una matriz simétrica definida positiva $P$ con $A^{\mathsf T}P+PA=-I$.
 
-**Demostración · [Lema 12.20](https://aaramirez.github.io/mate-ecuaciones-diferenciales/12-estabilidad.html#ed12-lyap-eq).** Por el [Teorema 12.4](https://aaramirez.github.io/mate-ecuaciones-diferenciales/12-estabilidad.html#ed12-lineal), $\|e^{tA}\|\le Ce^{-\mu t}$, y $P=\int_0^\infty e^{tA^{\mathsf T}}e^{tA}\,dt$ converge. Es simétrica y $\mathbf x^{\mathsf T}P\mathbf x=\int_0^\infty|e^{tA}\mathbf x|^2dt>0$ si $\mathbf x\ne0$. Además $A^{\mathsf T}P+PA=\int_0^\infty\frac{d}{dt}\big(e^{tA^{\mathsf T}}e^{tA}\big)dt=\big[e^{tA^{\mathsf T}}e^{tA}\big]_0^\infty=-I$. $\blacksquare$
+**Demostración · [Lema 12.20](https://aaramirez.github.io/mate-ecuaciones-diferenciales/12-estabilidad.html#ed12-lyap-eq).** Por el [Teorema 12.4](https://aaramirez.github.io/mate-ecuaciones-diferenciales/12-estabilidad.html#ed12-lineal), $\|e^{tA}\|\le Ce^{-\mu t}$, y $P=\int_0^\infty e^{tA^{\mathsf T}}e^{tA}\,dt$ converge. Es simétrica y $\mathbf x^{\mathsf T}P\mathbf x=\int_0^\infty|e^{tA}\mathbf x|^2dt>0$ si $\mathbf x\ne0$. Además $A^{\mathsf T}P+PA=\int_0^\infty\frac{d}{dt}\big(e^{tA^{\mathsf T}}e^{tA}\big)dt=\big[e^{tA^{\mathsf T}}e^{tA}\big]_0^\infty=-I$.
 
 ∎
 
@@ -325,7 +325,7 @@ $$
 \dot V=\mathbf u^{\mathsf T}(J^{\mathsf T}P+PJ)\mathbf u+2\mathbf u^{\mathsf T}P\mathbf r(\mathbf u)=-|\mathbf u|^2+2\mathbf u^{\mathsf T}P\mathbf r(\mathbf u).
 $$
 
-Como $|\mathbf r(\mathbf u)|\le\epsilon|\mathbf u|$ para $|\mathbf u|$ pequeño, se elige $\epsilon=1/(4\|P\|)$ y queda $\dot V\le-|\mathbf u|^2+2\|P\|\epsilon|\mathbf u|^2=-\tfrac12|\mathbf u|^2<0$ cerca del origen. Por el [Teorema 12.17](https://aaramirez.github.io/mate-ecuaciones-diferenciales/12-estabilidad.html#ed12-lyapunov)(b), el equilibrio es asintóticamente estable. $\blacksquare$
+Como $|\mathbf r(\mathbf u)|\le\epsilon|\mathbf u|$ para $|\mathbf u|$ pequeño, se elige $\epsilon=1/(4\|P\|)$ y queda $\dot V\le-|\mathbf u|^2+2\|P\|\epsilon|\mathbf u|^2=-\tfrac12|\mathbf u|^2<0$ cerca del origen. Por el [Teorema 12.17](https://aaramirez.github.io/mate-ecuaciones-diferenciales/12-estabilidad.html#ed12-lyapunov)(b), el equilibrio es asintóticamente estable.
 
 ∎
 
@@ -379,7 +379,7 @@ Un infectado contagia a ritmo $\beta$ durante $1/\gamma$ días: $R_0=\beta/\gamm
 
 **Demostración · [Teorema 12.24](https://aaramirez.github.io/mate-ecuaciones-diferenciales/12-estabilidad.html#ed12-umbral).** *Idea:* $I'/I=\gamma(R_0S-1)$ solo depende de $S$, y $S$ solo baja.
 
-De las ecuaciones, $I'=\gamma I\,(R_0S-1)$ y $S'=-\beta SI\le0$, así que $S$ decrece. *(a)* Si $R_0S_0\le1$, para $t>0$ es $R_0S<1$ y $I'<0$; $I$ decrece, así que tiene límite $L\ge0$. Si $L>0$, $S'\le-\beta LS$ lleva $S$ a $0$, y entonces $I'\le-\tfrac12\gamma I$ para $t$ grande, contra $I\to L>0$: luego $I\to0$. Si $R_0<1$ y $S\le1$, $I'\le\gamma(R_0-1)I$ y $I(t)\le I_0e^{-\gamma(1-R_0)t}$: es la linealización de $I$ en $(1,0)$, de valor propio $\beta-\gamma=\gamma(R_0-1)<0$. *(b)* Si $R_0S_0>1$ al principio $I'>0$ y crece, mientras $S$ baja hasta cruzar $1/R_0$, donde $I'$ cambia de signo; después, $I'<0$. *(c)* De $dI/dS=-1+1/(R_0S)$ se obtiene la cantidad conservada $I+S-\tfrac1{R_0}\ln S=\text{constante}$. Si $S_0\to1$ e $I_0\to0$, en el máximo $S=1/R_0$ y $I_{\max}=1-\tfrac1{R_0}+\tfrac1{R_0}\ln\tfrac1{R_0}=1-\frac{1+\ln R_0}{R_0}>0$, que no tiende a $0$: arbitrariamente cerca de $(1,0)$ hay órbitas que llegan lejos. No hay $\delta$. $\blacksquare$
+De las ecuaciones, $I'=\gamma I\,(R_0S-1)$ y $S'=-\beta SI\le0$, así que $S$ decrece. *(a)* Si $R_0S_0\le1$, para $t>0$ es $R_0S<1$ y $I'<0$; $I$ decrece, así que tiene límite $L\ge0$. Si $L>0$, $S'\le-\beta LS$ lleva $S$ a $0$, y entonces $I'\le-\tfrac12\gamma I$ para $t$ grande, contra $I\to L>0$: luego $I\to0$. Si $R_0<1$ y $S\le1$, $I'\le\gamma(R_0-1)I$ y $I(t)\le I_0e^{-\gamma(1-R_0)t}$: es la linealización de $I$ en $(1,0)$, de valor propio $\beta-\gamma=\gamma(R_0-1)<0$. *(b)* Si $R_0S_0>1$ al principio $I'>0$ y crece, mientras $S$ baja hasta cruzar $1/R_0$, donde $I'$ cambia de signo; después, $I'<0$. *(c)* De $dI/dS=-1+1/(R_0S)$ se obtiene la cantidad conservada $I+S-\tfrac1{R_0}\ln S=\text{constante}$. Si $S_0\to1$ e $I_0\to0$, en el máximo $S=1/R_0$ y $I_{\max}=1-\tfrac1{R_0}+\tfrac1{R_0}\ln\tfrac1{R_0}=1-\frac{1+\ln R_0}{R_0}>0$, que no tiende a $0$: arbitrariamente cerca de $(1,0)$ hay órbitas que llegan lejos. No hay $\delta$.
 
 ∎
 

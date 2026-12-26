@@ -390,7 +390,7 @@ $$
 z'(t)=y'(t)e^{-kt}-k\,y(t)e^{-kt}=\bigl(y'(t)-k\,y(t)\bigr)e^{-kt}=0 .
 $$
 
-Una función derivable con derivada nula en un intervalo es constante (teorema del valor medio, *mean value theorem*): $z\equiv C$. Entonces $y(t)=z(t)e^{kt}=Ce^{kt}$. $\blacksquare$
+Una función derivable con derivada nula en un intervalo es constante (teorema del valor medio, *mean value theorem*): $z\equiv C$. Entonces $y(t)=z(t)e^{kt}=Ce^{kt}$.
 
 ∎
 
@@ -410,7 +410,7 @@ Dos cafés con temperaturas iniciales distintas jamás se encuentran. Eso no es 
 
 **Demostración · [Proposición 1.4](https://aaramirez.github.io/mate-ecuaciones-diferenciales/01-que-es-una-ecuacion-diferencial.html#ed01-no-cruzan).** Sea $u=T_1-T_2$. Restando las dos ecuaciones, $u'=-k(T_1-T_a)+k(T_2-T_a)=-ku$. Por el [Teorema 1.2](https://aaramirez.github.io/mate-ecuaciones-diferenciales/01-que-es-una-ecuacion-diferencial.html#ed01-exp), $u(t)=Ce^{-kt}$. Si $u(t^*)=0$ entonces $Ce^{-kt^*}=0$, y como la exponencial nunca es cero, $C=0$ y $u\equiv0$.
 
-Además, la función constante $T\equiv T_a$ es solución ($T'=0=-k\cdot0$). Una solución distinta de ella no puede tocarla: si parte por encima, queda por encima. Por último, por la fórmula [(1.2)](https://aaramirez.github.io/mate-ecuaciones-diferenciales/01-que-es-una-ecuacion-diferencial.html#eq:ed01-cafe), $T(t)-T_a=(T_0-T_a)e^{-kt}\to0$ porque $k>0$. $\blacksquare$
+Además, la función constante $T\equiv T_a$ es solución ($T'=0=-k\cdot0$). Una solución distinta de ella no puede tocarla: si parte por encima, queda por encima. Por último, por la fórmula [(1.2)](https://aaramirez.github.io/mate-ecuaciones-diferenciales/01-que-es-una-ecuacion-diferencial.html#eq:ed01-cafe), $T(t)-T_a=(T_0-T_a)e^{-kt}\to0$ porque $k>0$.
 
 ∎
 
@@ -440,7 +440,7 @@ Dos fenómenos sin relación, un mismo molde: $y'=ky$. Con $k<0$, la cantidad de
 
 **Definición 1.6** (ecuación diferencial ordinaria, orden). Una **ecuación diferencial ordinaria** (*ordinary differential equation*, EDO; en inglés, ODE) es una ecuación que relaciona una variable independiente $x$, una función desconocida $y(x)$ y algunas de sus derivadas: $F\bigl(x,y,y',\dots,y^{(n)}\bigr)=0$. Su **orden** (*order*) es el de la derivada más alta que aparece. Si la incógnita depende de varias variables y aparecen derivadas parciales, la ecuación es **en derivadas parciales** (*partial differential equation*, EDP).
 
-La palabra «ordinaria» solo dice que hay una variable independiente. Las ecuaciones en derivadas parciales, como las del calor o de la membrana de un tambor, se estudian en [Ecuaciones en derivadas parciales](https://aaramirez.github.io/mate-ecuaciones-en-derivadas-parciales/temario.html). Casi siempre se puede **despejar** la derivada de mayor orden y escribir la ecuación en **forma normal** (*normal form*), $y^{(n)}=f\bigl(x,y,\dots,y^{(n-1)}\bigr)$, que es la que se estudia y la que usan los programas.
+La palabra «ordinaria» solo dice que hay una variable independiente. Las ecuaciones en derivadas parciales, como las del calor o de la membrana de un tambor, se estudian en [Ecuaciones en derivadas parciales](https://aaramirez.github.io/mate-ecuaciones-en-derivadas-parciales/). Casi siempre se puede **despejar** la derivada de mayor orden y escribir la ecuación en **forma normal** (*normal form*), $y^{(n)}=f\bigl(x,y,\dots,y^{(n-1)}\bigr)$, que es la que se estudia y la que usan los programas.
 
 **Definición 1.7** (ecuación lineal, homogénea y autónoma). Una EDO es **lineal** (*linear*) si puede escribirse
 
@@ -495,7 +495,7 @@ La demostración, con la desigualdad de Lipschitz y las iteraciones de Picard, e
 
 **Corolario 1.13** (las soluciones no se cruzan). Si $f$ y $\partial f/\partial y$ son continuas en una región, dos soluciones de $y'=f(x,y)$ cuyas gráficas se tocan en un punto de la región coinciden en un entorno de ese punto.
 
-**Demostración · [Corolario 1.13](https://aaramirez.github.io/mate-ecuaciones-diferenciales/01-que-es-una-ecuacion-diferencial.html#ed01-corolario-cruces).** Si las gráficas de $\varphi_1$ y $\varphi_2$ pasan por $(x^*,y^*)$, las dos son soluciones del PVI con dato $y(x^*)=y^*$. Por la unicidad del [Teorema 1.12](https://aaramirez.github.io/mate-ecuaciones-diferenciales/01-que-es-una-ecuacion-diferencial.html#ed01-eu), coinciden cerca de $x^*$. $\blacksquare$
+**Demostración · [Corolario 1.13](https://aaramirez.github.io/mate-ecuaciones-diferenciales/01-que-es-una-ecuacion-diferencial.html#ed01-corolario-cruces).** Si las gráficas de $\varphi_1$ y $\varphi_2$ pasan por $(x^*,y^*)$, las dos son soluciones del PVI con dato $y(x^*)=y^*$. Por la unicidad del [Teorema 1.12](https://aaramirez.github.io/mate-ecuaciones-diferenciales/01-que-es-una-ecuacion-diferencial.html#ed01-eu), coinciden cerca de $x^*$.
 
 ∎
 
@@ -656,7 +656,7 @@ Las ecuaciones autónomas tienen una simetría que se lee en el campo: las isocl
 
 **Proposición 1.18** (traslaciones de una autónoma). Si $y=\varphi(x)$ es solución de $y'=f(y)$ en un intervalo $I$, entonces, para cada constante $c$, la función $x\mapsto\varphi(x-c)$ es solución en $I+c$.
 
-**Demostración · [Proposición 1.18](https://aaramirez.github.io/mate-ecuaciones-diferenciales/01-que-es-una-ecuacion-diferencial.html#ed01-autonoma).** Sea $\psi(x)=\varphi(x-c)$. Por la regla de la cadena, $\psi'(x)=\varphi'(x-c)=f\bigl(\varphi(x-c)\bigr)=f\bigl(\psi(x)\bigr)$, porque $f$ no depende de $x$. $\blacksquare$
+**Demostración · [Proposición 1.18](https://aaramirez.github.io/mate-ecuaciones-diferenciales/01-que-es-una-ecuacion-diferencial.html#ed01-autonoma).** Sea $\psi(x)=\varphi(x-c)$. Por la regla de la cadena, $\psi'(x)=\varphi'(x-c)=f\bigl(\varphi(x-c)\bigr)=f\bigl(\psi(x)\bigr)$, porque $f$ no depende de $x$.
 
 ∎
 
@@ -682,7 +682,7 @@ $$
 
 en los puntos donde $G_y\neq0$.
 
-**Demostración · [Proposición 1.19](https://aaramirez.github.io/mate-ecuaciones-diferenciales/01-que-es-una-ecuacion-diferencial.html#ed01-eliminar).** Por el **teorema de la función implícita** (*implicit function theorem*, de Cálculo en varias variables), $\partial G/\partial c\neq0$ permite despejar $c=g(x,y)$ localmente. Para una curva con $c$ fijo, $G\bigl(x,y(x),c\bigr)=0$ para todo $x$; derivando respecto de $x$ con la regla de la cadena, $G_x+G_y\,y'=0$, y de ahí $y'=-G_x/G_y$. Como en cada punto de la curva $c=g(x,y)$, se puede escribir sin $c$. $\blacksquare$
+**Demostración · [Proposición 1.19](https://aaramirez.github.io/mate-ecuaciones-diferenciales/01-que-es-una-ecuacion-diferencial.html#ed01-eliminar).** Por el **teorema de la función implícita** (*implicit function theorem*, de Cálculo en varias variables), $\partial G/\partial c\neq0$ permite despejar $c=g(x,y)$ localmente. Para una curva con $c$ fijo, $G\bigl(x,y(x),c\bigr)=0$ para todo $x$; derivando respecto de $x$ con la regla de la cadena, $G_x+G_y\,y'=0$, y de ahí $y'=-G_x/G_y$. Como en cada punto de la curva $c=g(x,y)$, se puede escribir sin $c$.
 
 ∎
 
@@ -737,7 +737,7 @@ Con el café se puede hacer a mano. Como $f(t,T)=-0{,}1(T-20)$ vale cero en $T=2
 
 **Proposición 1.23** (Euler en y′ = ky). Para $y'=ky$, $y(0)=y_0$, el método de Euler con paso $h$ da $y_n=y_0(1+kh)^n$. Si $t>0$ está fijo y $h=t/n$, entonces $y_n\to y_0e^{kt}$ cuando $n\to\infty$.
 
-**Demostración · [Proposición 1.23](https://aaramirez.github.io/mate-ecuaciones-diferenciales/01-que-es-una-ecuacion-diferencial.html#ed01-euler-exp).** Por [(1.5)](https://aaramirez.github.io/mate-ecuaciones-diferenciales/01-que-es-una-ecuacion-diferencial.html#eq:ed01-euler), $y_{n+1}=y_n+hky_n=(1+kh)y_n$, y por inducción $y_n=y_0(1+kh)^n$. Con $h=t/n$, $\ln\bigl(1+kt/n\bigr)^n=n\ln(1+kt/n)=kt\cdot\dfrac{\ln(1+u)}{u}\Big|_{u=kt/n}\to kt$, porque $\ln(1+u)/u\to1$ cuando $u\to0$. Por la continuidad de la exponencial, $(1+kt/n)^n\to e^{kt}$. $\blacksquare$
+**Demostración · [Proposición 1.23](https://aaramirez.github.io/mate-ecuaciones-diferenciales/01-que-es-una-ecuacion-diferencial.html#ed01-euler-exp).** Por [(1.5)](https://aaramirez.github.io/mate-ecuaciones-diferenciales/01-que-es-una-ecuacion-diferencial.html#eq:ed01-euler), $y_{n+1}=y_n+hky_n=(1+kh)y_n$, y por inducción $y_n=y_0(1+kh)^n$. Con $h=t/n$, $\ln\bigl(1+kt/n\bigr)^n=n\ln(1+kt/n)=kt\cdot\dfrac{\ln(1+u)}{u}\Big|_{u=kt/n}\to kt$, porque $\ln(1+u)/u\to1$ cuando $u\to0$. Por la continuidad de la exponencial, $(1+kt/n)^n\to e^{kt}$.
 
 ∎
 
@@ -1418,7 +1418,7 @@ $$
 
 Si $b>0$, todas las soluciones tienden a $a/b$ y lo hacen con **constante de tiempo** (*time constant*) $\tau=1/b$: en cada intervalo de longitud $\tau$, lo que falta para llegar se multiplica por $e^{-1}\approx0{,}368$.
 
-**Demostración · [Proposición 3.3](https://aaramirez.github.io/mate-ecuaciones-diferenciales/03-modelos-de-primer-orden.html#ed03-lineal-cte).** *Idea:* trasladar la meta al origen. Sea $u=y-a/b$. Como $a/b$ es constante, $u'=y'=a-by=-b\,(y-a/b)=-bu$. Por el [cap. 1](https://aaramirez.github.io/mate-ecuaciones-diferenciales/01-que-es-una-ecuacion-diferencial.html), las soluciones de $u'=-bu$ son exactamente $u=Ce^{-bt}$, y $u(0)=y_0-a/b$ fija $C$. Deshaciendo el cambio, $y=a/b+u$. Si $b>0$, $e^{-bt}\to0$ y $y\to a/b$; y $u(t+\tau)=e^{-b\tau}u(t)=e^{-1}u(t)$. $\blacksquare$
+**Demostración · [Proposición 3.3](https://aaramirez.github.io/mate-ecuaciones-diferenciales/03-modelos-de-primer-orden.html#ed03-lineal-cte).** *Idea:* trasladar la meta al origen. Sea $u=y-a/b$. Como $a/b$ es constante, $u'=y'=a-by=-b\,(y-a/b)=-bu$. Por el [cap. 1](https://aaramirez.github.io/mate-ecuaciones-diferenciales/01-que-es-una-ecuacion-diferencial.html), las soluciones de $u'=-bu$ son exactamente $u=Ce^{-bt}$, y $u(0)=y_0-a/b$ fija $C$. Deshaciendo el cambio, $y=a/b+u$. Si $b>0$, $e^{-bt}\to0$ y $y\to a/b$; y $u(t+\tau)=e^{-b\tau}u(t)=e^{-1}u(t)$.
 
 ∎
 
@@ -1458,7 +1458,7 @@ $$
 
 (fracciones parciales, repasadas en [Cálculo](https://aaramirez.github.io/mate-calculo/10-tecnicas-de-integracion.html)). Despejando, $\dfrac{P}{K-P}=A\,e^{rt}$ con $A=\dfrac{P_0}{K-P_0}$, y de ahí $P=\dfrac{K}{1+(K/P_0-1)e^{-rt}}$. El cálculo vale también si $P_0>K$: entonces $A<0$, el denominador $1+(K/P_0-1)e^{-rt}$ queda entre $0$ y $1$ (porque $K/P_0-1\in(-1,0)$) y $P>K$. Como $e^{-rt}\to0$, $P\to K$.
 
-Para el signo de $P'$: es el de $P(1-P/K)$, positivo si $0<P<K$ y negativo si $P>K$. Para la inflexión, derivar $P'=rP(1-P/K)$ da $P''=r(1-2P/K)P'$; con $0<P<K$, $P'>0$, así que $P''$ cambia de signo solo en $P=K/2$, de positivo a negativo. Si $P>K$, $P'<0$ y $1-2P/K<0$, de modo que $P''>0$ siempre. El crecimiento $P'=rP(1-P/K)$ es una parábola en $P$ con máximo en $K/2$, de valor $rK/4$. $\blacksquare$
+Para el signo de $P'$: es el de $P(1-P/K)$, positivo si $0<P<K$ y negativo si $P>K$. Para la inflexión, derivar $P'=rP(1-P/K)$ da $P''=r(1-2P/K)P'$; con $0<P<K$, $P'>0$, así que $P''$ cambia de signo solo en $P=K/2$, de positivo a negativo. Si $P>K$, $P'<0$ y $1-2P/K<0$, de modo que $P''>0$ siempre. El crecimiento $P'=rP(1-P/K)$ es una parábola en $P$ con máximo en $K/2$, de valor $rK/4$.
 
 ∎
 
@@ -1669,7 +1669,7 @@ $$
 \int\frac{dv}{1-v^2/v_t^2}=v_t\operatorname{artanh}\frac v{v_t}=gt+C.
 $$
 
-Con $v(0)=0$, $C=0$ y $v=v_t\tanh(gt/v_t)$. La solución nunca llega a $v_t$ (la tangente hiperbólica es menor que $1$), de acuerdo con la unicidad: no puede cruzar la solución constante $v_t$. Despejando $\tanh(gt/v_t)=0{,}95$ sale $t_{95}$. $\blacksquare$
+Con $v(0)=0$, $C=0$ y $v=v_t\tanh(gt/v_t)$. La solución nunca llega a $v_t$ (la tangente hiperbólica es menor que $1$), de acuerdo con la unicidad: no puede cruzar la solución constante $v_t$. Despejando $\tanh(gt/v_t)=0{,}95$ sale $t_{95}$.
 
 ∎
 
@@ -1689,7 +1689,7 @@ Dos rectas con pendientes $m_1$ y $m_2$ son perpendiculares si y solo si $m_1m_2
 
 **Proposición 3.13** (cómo se hallan). Si la familia cumple una ecuación diferencial $y'=m(x,y)$ (se obtiene derivando $F(x,y,c)=0$ y eliminando $c$), sus trayectorias ortogonales son las soluciones de $y'=-1/m(x,y)$.
 
-**Demostración · [Proposición 3.13](https://aaramirez.github.io/mate-ecuaciones-diferenciales/03-modelos-de-primer-orden.html#ed03-metodo-ortogonal).** Por $(x_0,y_0)$ pasa una curva de la familia con pendiente $m(x_0,y_0)$; una que la corta ahí en ángulo recto tiene pendiente $-1/m(x_0,y_0)$. Una curva con esa pendiente en cada punto es una solución de $y'=-1/m(x,y)$. $\blacksquare$
+**Demostración · [Proposición 3.13](https://aaramirez.github.io/mate-ecuaciones-diferenciales/03-modelos-de-primer-orden.html#ed03-metodo-ortogonal).** Por $(x_0,y_0)$ pasa una curva de la familia con pendiente $m(x_0,y_0)$; una que la corta ahí en ángulo recto tiene pendiente $-1/m(x_0,y_0)$. Una curva con esa pendiente en cada punto es una solución de $y'=-1/m(x,y)$.
 
 ∎
 
@@ -1735,7 +1735,7 @@ La razón de que la línea de fase funcione la da el siguiente teorema.
 
 (a) Si $y$ no es constante, por (b) $f(y(t))\ne0$ para todo $t$. Como $f\circ y$ es continua y no se anula, tiene signo constante, y $y'$ también: $y$ es estrictamente monótona.
 
-(c) Por (a), $y$ es monótona y acotada, así que tiene límite $L$. Si $f(L)\neq0$, digamos $f(L)>0$, por continuidad $f>\varepsilon>0$ en un entorno de $L$, y como $y(t)\to L$ hay $T$ tal que $y'(t)>\varepsilon$ para $t>T$: entonces $y(t)\ge y(T)+\varepsilon(t-T)\to\infty$, contra que $y$ es acotada. Igual si $f(L)<0$. Luego $f(L)=0$. $\blacksquare$
+(c) Por (a), $y$ es monótona y acotada, así que tiene límite $L$. Si $f(L)\neq0$, digamos $f(L)>0$, por continuidad $f>\varepsilon>0$ en un entorno de $L$, y como $y(t)\to L$ hay $T$ tal que $y'(t)>\varepsilon$ para $t>T$: entonces $y(t)\ge y(T)+\varepsilon(t-T)\to\infty$, contra que $y$ es acotada. Igual si $f(L)<0$. Luego $f(L)=0$.
 
 ∎
 
@@ -1757,7 +1757,7 @@ El criterio de la derivada para $f$ regular completa la imagen.
 
 **Teorema 3.16** (estabilidad por el signo de f′). Sea $f\in C^1$ y $f(y^*)=0$. Si $f'(y^*)<0$, $y^*$ es estable: hay $\delta>0$ tal que toda solución con $|y(0)-y^*|<\delta$ tiende a $y^*$. Si $f'(y^*)>0$, es inestable: toda solución que arranca en $0<|y(0)-y^*|<\delta$ sale de $(y^*-\delta,y^*+\delta)$. Si $f'(y^*)=0$, la derivada no decide.
 
-**Demostración · [Teorema 3.16](https://aaramirez.github.io/mate-ecuaciones-diferenciales/03-modelos-de-primer-orden.html#ed03-estabilidad-f).** Sea $f'(y^*)<0$. Por continuidad de $f'$ hay $\delta>0$ con $f'<0$ en $[y^*-\delta,y^*+\delta]$, así que $f$ es estrictamente decreciente ahí y, como $f(y^*)=0$, $f>0$ a la izquierda de $y^*$ y $f<0$ a la derecha. Una solución con $y(0)\in(y^*,y^*+\delta)$ tiene $y'<0$ mientras esté en ese tramo: decrece, no puede cruzar $y^*$ (teorema anterior, (b)) y no puede salir por arriba. Queda acotada, y una solución acotada se prolonga a todo $t\ge0$ ([cap. 9](https://aaramirez.github.io/mate-ecuaciones-diferenciales/09-existencia-y-unicidad.html)), así que por (c) tiene límite, que es un equilibrio en $[y^*,y(0)]$; el único es $y^*$. El lado izquierdo es simétrico. Si $f'(y^*)>0$, el argumento invertido da $f<0$ a la izquierda y $f>0$ a la derecha en $[y^*-\delta,y^*+\delta]$. Una solución que arranca a la derecha crece mientras esté en el tramo; si no saliera de él quedaría acotada y su límite sería un equilibrio en $(y^*,y^*+\delta]$, donde no hay ninguno ($f>0$). Luego sale. Si $f'(y^*)=0$ hay tres comportamientos posibles: $y'=-y^3$ es estable (la solución es $y_0/\sqrt{1+2y_0^2t}\to0$), $y'=y^3$ es inestable ($y_0/\sqrt{1-2y_0^2t}$ explota) e $y'=y^2$ es semiestable. $\blacksquare$
+**Demostración · [Teorema 3.16](https://aaramirez.github.io/mate-ecuaciones-diferenciales/03-modelos-de-primer-orden.html#ed03-estabilidad-f).** Sea $f'(y^*)<0$. Por continuidad de $f'$ hay $\delta>0$ con $f'<0$ en $[y^*-\delta,y^*+\delta]$, así que $f$ es estrictamente decreciente ahí y, como $f(y^*)=0$, $f>0$ a la izquierda de $y^*$ y $f<0$ a la derecha. Una solución con $y(0)\in(y^*,y^*+\delta)$ tiene $y'<0$ mientras esté en ese tramo: decrece, no puede cruzar $y^*$ (teorema anterior, (b)) y no puede salir por arriba. Queda acotada, y una solución acotada se prolonga a todo $t\ge0$ ([cap. 9](https://aaramirez.github.io/mate-ecuaciones-diferenciales/09-existencia-y-unicidad.html)), así que por (c) tiene límite, que es un equilibrio en $[y^*,y(0)]$; el único es $y^*$. El lado izquierdo es simétrico. Si $f'(y^*)>0$, el argumento invertido da $f<0$ a la izquierda y $f>0$ a la derecha en $[y^*-\delta,y^*+\delta]$. Una solución que arranca a la derecha crece mientras esté en el tramo; si no saliera de él quedaría acotada y su límite sería un equilibrio en $(y^*,y^*+\delta]$, donde no hay ninguno ($f>0$). Luego sale. Si $f'(y^*)=0$ hay tres comportamientos posibles: $y'=-y^3$ es estable (la solución es $y_0/\sqrt{1+2y_0^2t}\to0$), $y'=y^3$ es inestable ($y_0/\sqrt{1-2y_0^2t}$ explota) e $y'=y^2$ es semiestable.
 
 ∎
 
@@ -1785,7 +1785,7 @@ $$
 
 **Proposición 3.18** (la cuota crítica). Para $0<h<\tfrac14$, [(3.11)](https://aaramirez.github.io/mate-ecuaciones-diferenciales/03-modelos-de-primer-orden.html#eq:ed03-cosecha) tiene dos equilibrios, $P_\pm=\tfrac12\pm\tfrac12\sqrt{1-4h}$, con $P_-$ inestable y $P_+$ estable. Para $h=\tfrac14$ tiene uno solo, $P^*=\tfrac12$, semiestable. Para $h>\tfrac14$ no tiene ninguno y toda población se extingue en tiempo finito.
 
-**Demostración · [Proposición 3.18](https://aaramirez.github.io/mate-ecuaciones-diferenciales/03-modelos-de-primer-orden.html#ed03-cuota-critica).** Los equilibrios son las raíces de $P^2-P+h=0$ (cambiando el signo de $f$): $P=\tfrac12\pm\tfrac12\sqrt{1-4h}$, dos reales distintas si $h<\tfrac14$, una doble si $h=\tfrac14$ y ninguna real si $h>\tfrac14$. Como $f'(P)=1-2P$, $f'(P_\pm)=\mp\sqrt{1-4h}$: $P_+$ es estable y $P_-$ inestable por el [Teorema 3.16](https://aaramirez.github.io/mate-ecuaciones-diferenciales/03-modelos-de-primer-orden.html#ed03-estabilidad-f). Con $h=\tfrac14$, $f(P)=-(P-\tfrac12)^2\le0$ tiene el mismo signo a los dos lados, y el equilibrio es semiestable. Si $h>\tfrac14$, $P(1-P)\le\tfrac14$ para todo $P$ (máximo de la parábola), luego $P'\le-(h-\tfrac14)<0$: $P(t)\le P_0-(h-\tfrac14)t$, que llega a $0$ en a lo más $P_0/(h-\tfrac14)$. $\blacksquare$
+**Demostración · [Proposición 3.18](https://aaramirez.github.io/mate-ecuaciones-diferenciales/03-modelos-de-primer-orden.html#ed03-cuota-critica).** Los equilibrios son las raíces de $P^2-P+h=0$ (cambiando el signo de $f$): $P=\tfrac12\pm\tfrac12\sqrt{1-4h}$, dos reales distintas si $h<\tfrac14$, una doble si $h=\tfrac14$ y ninguna real si $h>\tfrac14$. Como $f'(P)=1-2P$, $f'(P_\pm)=\mp\sqrt{1-4h}$: $P_+$ es estable y $P_-$ inestable por el [Teorema 3.16](https://aaramirez.github.io/mate-ecuaciones-diferenciales/03-modelos-de-primer-orden.html#ed03-estabilidad-f). Con $h=\tfrac14$, $f(P)=-(P-\tfrac12)^2\le0$ tiene el mismo signo a los dos lados, y el equilibrio es semiestable. Si $h>\tfrac14$, $P(1-P)\le\tfrac14$ para todo $P$ (máximo de la parábola), luego $P'\le-(h-\tfrac14)<0$: $P(t)\le P_0-(h-\tfrac14)t$, que llega a $0$ en a lo más $P_0/(h-\tfrac14)$.
 
 ∎
 
@@ -1963,7 +1963,7 @@ Si la ecuación viene con un coeficiente $a_0(x)$ delante de $y^{(n)}$, se divid
 
 **Proposición 4.4** (el operador L es lineal). Si $y$ y $z$ tienen $n$ derivadas en $I$ y $\alpha,\beta$ son constantes, entonces $L[\alpha y+\beta z]=\alpha L[y]+\beta L[z]$.
 
-**Demostración · [Proposición 4.4](https://aaramirez.github.io/mate-ecuaciones-diferenciales/04-teoria-de-las-lineales.html#ed04-operador).** La derivada de orden $k$ es lineal: $(\alpha y+\beta z)^{(k)}=\alpha y^{(k)}+\beta z^{(k)}$. Multiplicar por $p_k(x)$ también respeta sumas y múltiplos. Sumando los $n+1$ términos de $L$ (con $p_0=1$) queda $\alpha L[y]+\beta L[z]$. $\blacksquare$
+**Demostración · [Proposición 4.4](https://aaramirez.github.io/mate-ecuaciones-diferenciales/04-teoria-de-las-lineales.html#ed04-operador).** La derivada de orden $k$ es lineal: $(\alpha y+\beta z)^{(k)}=\alpha y^{(k)}+\beta z^{(k)}$. Multiplicar por $p_k(x)$ también respeta sumas y múltiplos. Sumando los $n+1$ términos de $L$ (con $p_0=1$) queda $\alpha L[y]+\beta L[z]$.
 
 ∎
 
@@ -1973,7 +1973,7 @@ La función $y\equiv0$ siempre resuelve la homogénea, así que el conjunto de s
 
 **Teorema 4.5** (principio de superposición). El **principio de superposición** (*superposition principle*) dice: (a) Si $y_1,\dots,y_m$ resuelven la homogénea $L[y]=0$ en $I$ y $c_1,\dots,c_m$ son constantes, la combinación $c_1y_1+\dots+c_my_m$ también la resuelve. (b) Si $L[u]=g_1$ y $L[v]=g_2$, entonces $L[\alpha u+\beta v]=\alpha g_1+\beta g_2$. (c) En particular, la diferencia de dos soluciones de $L[y]=g$ resuelve la homogénea $L[y]=0$.
 
-**Demostración · [Teorema 4.5](https://aaramirez.github.io/mate-ecuaciones-diferenciales/04-teoria-de-las-lineales.html#ed04-superposicion).** (b) es la [Proposición 4.4](https://aaramirez.github.io/mate-ecuaciones-diferenciales/04-teoria-de-las-lineales.html#ed04-operador) con $L[u]=g_1$ y $L[v]=g_2$. (a) es (b) con $g_1=\dots=0$, aplicada de a dos funciones y repetida. (c) es (b) con $g_1=g_2=g$, $\alpha=1$, $\beta=-1$: $L[u-v]=g-g=0$. $\blacksquare$
+**Demostración · [Teorema 4.5](https://aaramirez.github.io/mate-ecuaciones-diferenciales/04-teoria-de-las-lineales.html#ed04-superposicion).** (b) es la [Proposición 4.4](https://aaramirez.github.io/mate-ecuaciones-diferenciales/04-teoria-de-las-lineales.html#ed04-operador) con $L[u]=g_1$ y $L[v]=g_2$. (a) es (b) con $g_1=\dots=0$, aplicada de a dos funciones y repetida. (c) es (b) con $g_1=g_2=g$, $\alpha=1$, $\beta=-1$: $L[u-v]=g-g=0$.
 
 ∎
 
@@ -2023,7 +2023,7 @@ La prueba de independencia con un punto es el siguiente teorema.
 
 **Demostración · [Teorema 4.8](https://aaramirez.github.io/mate-ecuaciones-diferenciales/04-teoria-de-las-lineales.html#ed04-w-indep).** *Idea:* una combinación que vale cero en todo $I$ también la tienen sus derivadas, y en $x_0$ eso es un sistema lineal cuya matriz es la del wronskiano.
 
-Supón $c_1f_1+\dots+c_nf_n\equiv0$ en $I$. Derivando $k$ veces, $c_1f_1^{(k)}+\dots+c_nf_n^{(k)}\equiv0$ para $k=0,\dots,n-1$. Evaluadas en $x_0$, esas $n$ igualdades son $M\,\mathbf c=\mathbf 0$, donde $M$ es la matriz del [Definición 4.7](https://aaramirez.github.io/mate-ecuaciones-diferenciales/04-teoria-de-las-lineales.html#ed04-wronskiano) en $x_0$ y $\mathbf c=(c_1,\dots,c_n)$. Como $\det M=W(x_0)\neq0$, $M$ es invertible y $\mathbf c=\mathbf0$. $\blacksquare$
+Supón $c_1f_1+\dots+c_nf_n\equiv0$ en $I$. Derivando $k$ veces, $c_1f_1^{(k)}+\dots+c_nf_n^{(k)}\equiv0$ para $k=0,\dots,n-1$. Evaluadas en $x_0$, esas $n$ igualdades son $M\,\mathbf c=\mathbf 0$, donde $M$ es la matriz del [Definición 4.7](https://aaramirez.github.io/mate-ecuaciones-diferenciales/04-teoria-de-las-lineales.html#ed04-wronskiano) en $x_0$ y $\mathbf c=(c_1,\dots,c_n)$. Como $\det M=W(x_0)\neq0$, $M$ es invertible y $\mathbf c=\mathbf0$.
 
 ∎
 
@@ -2124,7 +2124,7 @@ La demostración está en el [cap. 9](https://aaramirez.github.io/mate-ecuacione
 
 **Demostración · [Teorema 4.10](https://aaramirez.github.io/mate-ecuaciones-diferenciales/04-teoria-de-las-lineales.html#ed04-dimension).** *Idea:* a cada solución se le asocia su «dato inicial», un vector de $\mathbb R^n$, y se prueba que esa correspondencia no pierde ni inventa nada.
 
-Fija $x_0\in I$ y define $T:S\to\mathbb R^n$ por $T(y)=\big(y(x_0),y'(x_0),\dots,y^{(n-1)}(x_0)\big)$. Es lineal, porque derivar y evaluar respetan sumas y múltiplos. Es **inyectiva** (*injective*, no manda dos soluciones distintas al mismo dato): si $T(y)=\mathbf 0$, tanto $y$ como la función cero resuelven el problema de valor inicial con datos todos nulos, y por la unicidad del [Teorema 4.9](https://aaramirez.github.io/mate-ecuaciones-diferenciales/04-teoria-de-las-lineales.html#ed04-eyu), $y\equiv0$. Es **sobreyectiva** (*surjective*, todo dato es alcanzado): dado $(b_0,\dots,b_{n-1})$, la existencia del [Teorema 4.9](https://aaramirez.github.io/mate-ecuaciones-diferenciales/04-teoria-de-las-lineales.html#ed04-eyu) da una solución $y$ con $T(y)=(b_0,\dots,b_{n-1})$. Una transformación lineal inyectiva y sobreyectiva es un **isomorfismo** (*isomorphism*, una correspondencia lineal uno a uno), así que $\dim S=\dim\mathbb R^n=n$. $\blacksquare$
+Fija $x_0\in I$ y define $T:S\to\mathbb R^n$ por $T(y)=\big(y(x_0),y'(x_0),\dots,y^{(n-1)}(x_0)\big)$. Es lineal, porque derivar y evaluar respetan sumas y múltiplos. Es **inyectiva** (*injective*, no manda dos soluciones distintas al mismo dato): si $T(y)=\mathbf 0$, tanto $y$ como la función cero resuelven el problema de valor inicial con datos todos nulos, y por la unicidad del [Teorema 4.9](https://aaramirez.github.io/mate-ecuaciones-diferenciales/04-teoria-de-las-lineales.html#ed04-eyu), $y\equiv0$. Es **sobreyectiva** (*surjective*, todo dato es alcanzado): dado $(b_0,\dots,b_{n-1})$, la existencia del [Teorema 4.9](https://aaramirez.github.io/mate-ecuaciones-diferenciales/04-teoria-de-las-lineales.html#ed04-eyu) da una solución $y$ con $T(y)=(b_0,\dots,b_{n-1})$. Una transformación lineal inyectiva y sobreyectiva es un **isomorfismo** (*isomorphism*, una correspondencia lineal uno a uno), así que $\dim S=\dim\mathbb R^n=n$.
 
 ∎
 
@@ -2136,7 +2136,7 @@ El teorema de arriba habla de cualquier lista de $n$ soluciones. Aquí se decide
 
 **Corolario 4.11** (el wronskiano de n soluciones). Sean $y_1,\dots,y_n$ soluciones de $L[y]=0$ en $I$ (con $p_k$ continuas). Son equivalentes: (a) son linealmente independientes en $I$; (b) $W(y_1,\dots,y_n)(x_0)\neq0$ en algún $x_0\in I$; (c) $W(y_1,\dots,y_n)(x)\neq0$ en **todo** $x\in I$; (d) forman una base de $S$.
 
-**Demostración · [Corolario 4.11](https://aaramirez.github.io/mate-ecuaciones-diferenciales/04-teoria-de-las-lineales.html#ed04-w-soluciones).** (c)⇒(b) es evidente, y (b)⇒(a) es el [Teorema 4.8](https://aaramirez.github.io/mate-ecuaciones-diferenciales/04-teoria-de-las-lineales.html#ed04-w-indep). (a)⇒(c): si fuera $W(x_1)=0$ en algún $x_1\in I$, las columnas de la matriz del wronskiano serían dependientes, y habría $c_1,\dots,c_n$ no todos nulos con $\sum_jc_jy_j^{(k)}(x_1)=0$ para $k=0,\dots,n-1$. La función $y=\sum_jc_jy_j$ resuelve $L[y]=0$ (superposición) con datos iniciales nulos en $x_1$; por la unicidad, $y\equiv0$ en $I$, y eso contradice la independencia. (a)⇔(d): $n$ vectores independientes en un espacio de dimensión $n$ son una base. $\blacksquare$
+**Demostración · [Corolario 4.11](https://aaramirez.github.io/mate-ecuaciones-diferenciales/04-teoria-de-las-lineales.html#ed04-w-soluciones).** (c)⇒(b) es evidente, y (b)⇒(a) es el [Teorema 4.8](https://aaramirez.github.io/mate-ecuaciones-diferenciales/04-teoria-de-las-lineales.html#ed04-w-indep). (a)⇒(c): si fuera $W(x_1)=0$ en algún $x_1\in I$, las columnas de la matriz del wronskiano serían dependientes, y habría $c_1,\dots,c_n$ no todos nulos con $\sum_jc_jy_j^{(k)}(x_1)=0$ para $k=0,\dots,n-1$. La función $y=\sum_jc_jy_j$ resuelve $L[y]=0$ (superposición) con datos iniciales nulos en $x_1$; por la unicidad, $y\equiv0$ en $I$, y eso contradice la independencia. (a)⇔(d): $n$ vectores independientes en un espacio de dimensión $n$ son una base.
 
 ∎
 
@@ -2162,7 +2162,7 @@ Primero, $n=2$. $W=y_1y_2'-y_1'y_2$, luego $W'=y_1y_2''-y_1''y_2$. Como $y_i''=-
 
 En general, la derivada de un determinante es la suma de $n$ determinantes, en cada uno de los cuales se deriva **una** fila. Derivar la fila $k$ (con $k<n$) da la fila $k+1$, y el determinante tiene dos filas iguales: vale $0$. Solo sobrevive el que deriva la última fila, que pasa a ser $(y_1^{(n)},\dots,y_n^{(n)})$. Por la ecuación, $y_j^{(n)}=-p_1y_j^{(n-1)}-p_2y_j^{(n-2)}-\dots-p_ny_j$. Restando a la última fila los múltiplos $p_2,\dots,p_n$ de las demás (que no cambia el determinante) queda $-p_1$ por la última fila original: $W'=-p_1W$.
 
-La ecuación $W'=-p_1W$ es de primer orden y separable. Con $P(x)=\int_{x_0}^xp_1$, $\big(We^{P}\big)'=W'e^P+Wp_1e^P=0$, de modo que $We^{P}$ es constante, igual a $W(x_0)$. $\blacksquare$
+La ecuación $W'=-p_1W$ es de primer orden y separable. Con $P(x)=\int_{x_0}^xp_1$, $\big(We^{P}\big)'=W'e^P+Wp_1e^P=0$, de modo que $We^{P}$ es constante, igual a $W(x_0)$.
 
 ∎
 
@@ -2252,7 +2252,7 @@ $$
 y''+py'+qy=v\underbrace{\big(y_1''+py_1'+qy_1\big)}_{=0}+y_1v''+\big(2y_1'+py_1\big)v'.
 $$
 
-Los términos con $v$ sin derivar suman cero porque $y_1$ es solución. Queda $y_1v''+(2y_1'+py_1)v'=0$. Con $w=v'$ y dividiendo entre $y_1w$, $\dfrac{w'}{w}=-2\dfrac{y_1'}{y_1}-p$, y al integrar, $\ln\lvert w\rvert=-2\ln\lvert y_1\rvert-\int p+\text{cte}$, es decir $w=C\,e^{-\int p}/y_1^2$. Tomando $C=1$ y $v=\int w$ resulta [(4.5)](https://aaramirez.github.io/mate-ecuaciones-diferenciales/04-teoria-de-las-lineales.html#eq:ed04-reduccion). El wronskiano: $W(y_1,vy_1)=y_1(v'y_1+vy_1')-y_1'vy_1=y_1^2\,v'=y_1^2w=e^{-\int p}$, que no se anula; por el [Corolario 4.11](https://aaramirez.github.io/mate-ecuaciones-diferenciales/04-teoria-de-las-lineales.html#ed04-w-soluciones), son base. $\blacksquare$
+Los términos con $v$ sin derivar suman cero porque $y_1$ es solución. Queda $y_1v''+(2y_1'+py_1)v'=0$. Con $w=v'$ y dividiendo entre $y_1w$, $\dfrac{w'}{w}=-2\dfrac{y_1'}{y_1}-p$, y al integrar, $\ln\lvert w\rvert=-2\ln\lvert y_1\rvert-\int p+\text{cte}$, es decir $w=C\,e^{-\int p}/y_1^2$. Tomando $C=1$ y $v=\int w$ resulta [(4.5)](https://aaramirez.github.io/mate-ecuaciones-diferenciales/04-teoria-de-las-lineales.html#eq:ed04-reduccion). El wronskiano: $W(y_1,vy_1)=y_1(v'y_1+vy_1')-y_1'vy_1=y_1^2\,v'=y_1^2w=e^{-\int p}$, que no se anula; por el [Corolario 4.11](https://aaramirez.github.io/mate-ecuaciones-diferenciales/04-teoria-de-las-lineales.html#ed04-w-soluciones), son base.
 
 ∎
 
@@ -2290,7 +2290,7 @@ $$
 
 con constantes $c_1,\dots,c_n$ únicas, y toda función de esa forma es solución.
 
-**Demostración · [Teorema 4.18](https://aaramirez.github.io/mate-ecuaciones-diferenciales/04-teoria-de-las-lineales.html#ed04-general).** Si $y$ resuelve $L[y]=g$, entonces $y-y_p$ resuelve la homogénea por el inciso (c) de la [Teorema 4.5](https://aaramirez.github.io/mate-ecuaciones-diferenciales/04-teoria-de-las-lineales.html#ed04-superposicion), así que es una combinación de la base; las constantes son únicas por la independencia. Recíprocamente, $L[y_p+\sum c_jy_j]=g+0=g$ por el inciso (b). $\blacksquare$
+**Demostración · [Teorema 4.18](https://aaramirez.github.io/mate-ecuaciones-diferenciales/04-teoria-de-las-lineales.html#ed04-general).** Si $y$ resuelve $L[y]=g$, entonces $y-y_p$ resuelve la homogénea por el inciso (c) de la [Teorema 4.5](https://aaramirez.github.io/mate-ecuaciones-diferenciales/04-teoria-de-las-lineales.html#ed04-superposicion), así que es una combinación de la base; las constantes son únicas por la independencia. Recíprocamente, $L[y_p+\sum c_jy_j]=g+0=g$ por el inciso (b).
 
 ∎
 
@@ -2474,7 +2474,7 @@ Así, $e^{rx}$ resuelve $P(D)y=0$ exactamente cuando $P(r)=0$. Falta ver qué pa
 
 **Lema 5.3** (el desplazamiento). Para todo polinomio $P$, número $r$ y función $u$ derivable las veces necesarias, $P(D)\big(e^{rx}u\big)=e^{rx}\,P(D+r)\,u$, y $P(D+r)=\sum_{j\ge0}\dfrac{P^{(j)}(r)}{j!}D^j$.
 
-**Demostración · [Lema 5.3](https://aaramirez.github.io/mate-ecuaciones-diferenciales/05-coeficientes-constantes.html#ed05-desplazo).** Por la regla del producto, $D(e^{rx}u)=e^{rx}(u'+ru)=e^{rx}(D+r)u$. Repitiendo, $D^j(e^{rx}u)=e^{rx}(D+r)^ju$, y por linealidad se obtiene la primera fórmula. La segunda es la fórmula de Taylor del polinomio $P(r+s)=\sum_jP^{(j)}(r)s^j/j!$ evaluada en $s=D$ (los términos son potencias de $D$, que conmutan con los números). $\blacksquare$
+**Demostración · [Lema 5.3](https://aaramirez.github.io/mate-ecuaciones-diferenciales/05-coeficientes-constantes.html#ed05-desplazo).** Por la regla del producto, $D(e^{rx}u)=e^{rx}(u'+ru)=e^{rx}(D+r)u$. Repitiendo, $D^j(e^{rx}u)=e^{rx}(D+r)^ju$, y por linealidad se obtiene la primera fórmula. La segunda es la fórmula de Taylor del polinomio $P(r+s)=\sum_jP^{(j)}(r)s^j/j!$ evaluada en $s=D$ (los términos son potencias de $D$, que conmutan con los números).
 
 ∎
 
@@ -2484,7 +2484,7 @@ Así, $e^{rx}$ resuelve $P(D)y=0$ exactamente cuando $P(r)=0$. Falta ver qué pa
 
 *Soluciones.* Si $r$ tiene multiplicidad $m$, $P^{(k)}(r)=0$ para $k<m$. Por el [Lema 5.3](https://aaramirez.github.io/mate-ecuaciones-diferenciales/05-coeficientes-constantes.html#ed05-desplazo), $P(D)(x^je^{rx})=e^{rx}\sum_{k\ge m}\frac{P^{(k)}(r)}{k!}D^kx^j$, y para $j<m$ cada $D^kx^j$ con $k\ge m$ es cero: es solución (esto vale también para $r$ complejo, con funciones de valores complejos). Si $z=u+iv$ resuelve la ecuación, como $P(D)$ tiene coeficientes reales, $0=P(D)u+i\,P(D)v$ con ambos términos reales, y por eso $u$ y $v$ son soluciones. Con la fórmula de Euler $e^{i\theta}=\cos\theta+i\operatorname{sen}\theta$ (de la serie de Taylor, en [Sucesiones y series](https://aaramirez.github.io/mate-sucesiones-y-series/10-series-de-taylor.html)), la parte real e imaginaria de $x^je^{(\alpha+i\beta)x}$ son las funciones del enunciado.
 
-*Independencia.* Primero, las funciones complejas $x^je^{r_kx}$ (una por raíz y vuelta, conjugadas incluidas) son independientes: si $\sum_kQ_k(x)e^{r_kx}=0$ con $Q_k$ polinomios y $r_k$ distintos, se divide por $e^{r_1x}$ y se deriva $\operatorname{grado}(Q_1)+1$ veces; $Q_1$ desaparece, y como $(Qe^{sx})'=(Q'+sQ)e^{sx}$ conserva el grado cuando $s\ne0$, ningún otro $Q_k$ pasa a cero sin serlo. Por inducción en el número de raíces, todos los $Q_k$ son nulos. Las funciones reales salen de las complejas por sumas y diferencias de pares conjugados (una transformación invertible), así que también son independientes. Son $n$ (el teorema fundamental del álgebra da $n$ raíces contadas con multiplicidad) y el espacio de soluciones tiene dimensión $n$ por el [capítulo 4](https://aaramirez.github.io/mate-ecuaciones-diferenciales/04-teoria-de-las-lineales.html). $\blacksquare$
+*Independencia.* Primero, las funciones complejas $x^je^{r_kx}$ (una por raíz y vuelta, conjugadas incluidas) son independientes: si $\sum_kQ_k(x)e^{r_kx}=0$ con $Q_k$ polinomios y $r_k$ distintos, se divide por $e^{r_1x}$ y se deriva $\operatorname{grado}(Q_1)+1$ veces; $Q_1$ desaparece, y como $(Qe^{sx})'=(Q'+sQ)e^{sx}$ conserva el grado cuando $s\ne0$, ningún otro $Q_k$ pasa a cero sin serlo. Por inducción en el número de raíces, todos los $Q_k$ son nulos. Las funciones reales salen de las complejas por sumas y diferencias de pares conjugados (una transformación invertible), así que también son independientes. Son $n$ (el teorema fundamental del álgebra da $n$ raíces contadas con multiplicidad) y el espacio de soluciones tiene dimensión $n$ por el [capítulo 4](https://aaramirez.github.io/mate-ecuaciones-diferenciales/04-teoria-de-las-lineales.html).
 
 ∎
 
@@ -2522,7 +2522,7 @@ La regla que el laboratorio descubre, la de los **coeficientes indeterminados** 
 
 Sea $V_k$ el espacio de polinomios complejos de grado $\le k$ y $T=P(D+\lambda)=\sum_{j\ge s}c_jD^j$ con $c_s=P^{(s)}(\lambda)/s!\ne0$ (el [Lema 5.3](https://aaramirez.github.io/mate-ecuaciones-diferenciales/05-coeficientes-constantes.html#ed05-desplazo); los $c_j$ con $j<s$ son nulos). Se puede escribir $T=D^sU$ con $U=c_s+c_{s+1}D+\cdots$, que es $c_s$ por la identidad más un operador nilpotente: $U$ es invertible y conserva el grado. $T$ lleva $V_{m+s}$ en $V_m$ (cada $D^j$ con $j\ge s$ baja el grado en $j$ y $m+s-j\le m$). Su núcleo es $\{w:Uw\in\ker D^s=V_{s-1}\}=V_{s-1}$, de dimensión $s$. Por rango y nulidad, la imagen tiene dimensión $(m+s+1)-s=m+1=\dim V_m$: $T$ es sobreyectivo. Dado $S=G-iH\in V_m$, hay $w\in V_{m+s}$ con $Tw=S$, y como se pueden restar los términos de $V_{s-1}$ (están en el núcleo), $w=x^sW$ con $W\in V_m$.
 
-Por el [Lema 5.3](https://aaramirez.github.io/mate-ecuaciones-diferenciales/05-coeficientes-constantes.html#ed05-desplazo), $z=e^{\lambda x}x^sW$ cumple $P(D)z=e^{\lambda x}\,T(x^sW)=(G-iH)e^{\lambda x}$. Tomando parte real, y como $P(D)$ es real, $P(D)\operatorname{Re}z=\operatorname{Re}\big[(G-iH)e^{\lambda x}\big]=e^{ax}(G\cos bx+H\operatorname{sen}bx)=g$. Con $W=Q-iR$, $\operatorname{Re}z=x^se^{ax}(Q\cos bx+R\operatorname{sen}bx)$. $\blacksquare$
+Por el [Lema 5.3](https://aaramirez.github.io/mate-ecuaciones-diferenciales/05-coeficientes-constantes.html#ed05-desplazo), $z=e^{\lambda x}x^sW$ cumple $P(D)z=e^{\lambda x}\,T(x^sW)=(G-iH)e^{\lambda x}$. Tomando parte real, y como $P(D)$ es real, $P(D)\operatorname{Re}z=\operatorname{Re}\big[(G-iH)e^{\lambda x}\big]=e^{ax}(G\cos bx+H\operatorname{sen}bx)=g$. Con $W=Q-iR$, $\operatorname{Re}z=x^se^{ax}(Q\cos bx+R\operatorname{sen}bx)$.
 
 ∎
 
@@ -2552,7 +2552,7 @@ $$
 u_1'y_1+u_2'y_2=0,\qquad u_1'y_1'+u_2'y_2'=g.
 $$
 
-El determinante de este sistema es $W\ne0$, así que por Cramer $u_1'=-y_2g/W$ y $u_2'=y_1g/W$ (funciones continuas). Se integran, y con esas $u_i$ las dos igualdades valen, de modo que $y_p''+py_p'+qy_p=g$. $\blacksquare$
+El determinante de este sistema es $W\ne0$, así que por Cramer $u_1'=-y_2g/W$ y $u_2'=y_1g/W$ (funciones continuas). Se integran, y con esas $u_i$ las dos igualdades valen, de modo que $y_p''+py_p'+qy_p=g$.
 
 ∎
 
@@ -2570,7 +2570,7 @@ Dentro de una sola integral, $y_p(x)=\int_{x_0}^{x}\frac{y_1(s)y_2(x)-y_1(x)y_2(
 
 **Teorema 5.11** (Cauchy-Euler se vuelve de coeficientes constantes). Con $x=e^t$ y $u(t)=y(e^t)$, la ecuación equivale a $u''+(a-1)u'+bu=0$. Si las raíces del polinomio indicial son $r_1\ne r_2$ reales, $y=C_1x^{r_1}+C_2x^{r_2}$; si hay raíz doble $r$, $y=(C_1+C_2\ln x)x^r$; si son $\alpha\pm i\beta$, $y=x^\alpha\big(C_1\cos(\beta\ln x)+C_2\operatorname{sen}(\beta\ln x)\big)$.
 
-**Demostración · [Teorema 5.11](https://aaramirez.github.io/mate-ecuaciones-diferenciales/05-coeficientes-constantes.html#ed05-ce-sol).** Por la regla de la cadena, $u'(t)=y'(e^t)\,e^t=xy'$ y $u''(t)=xy'+x^2y''$, es decir, $xy'=u'$ y $x^2y''=u''-u'$. Sustituyendo, $x^2y''+axy'+by=u''+(a-1)u'+bu$. Como $t\mapsto e^t$ es una biyección de $\mathbb R$ en $(0,\infty)$, las soluciones de una ecuación corresponden una a una con las de la otra. Las de coeficientes constantes son las del [Teorema 5.4](https://aaramirez.github.io/mate-ecuaciones-diferenciales/05-coeficientes-constantes.html#ed05-raices) en $t$, y se regresa con $e^{rt}=x^r$ y $t=\ln x$. $\blacksquare$
+**Demostración · [Teorema 5.11](https://aaramirez.github.io/mate-ecuaciones-diferenciales/05-coeficientes-constantes.html#ed05-ce-sol).** Por la regla de la cadena, $u'(t)=y'(e^t)\,e^t=xy'$ y $u''(t)=xy'+x^2y''$, es decir, $xy'=u'$ y $x^2y''=u''-u'$. Sustituyendo, $x^2y''+axy'+by=u''+(a-1)u'+bu$. Como $t\mapsto e^t$ es una biyección de $\mathbb R$ en $(0,\infty)$, las soluciones de una ecuación corresponden una a una con las de la otra. Las de coeficientes constantes son las del [Teorema 5.4](https://aaramirez.github.io/mate-ecuaciones-diferenciales/05-coeficientes-constantes.html#ed05-raices) en $t$, y se regresa con $e^{rt}=x^r$ y $t=\ln x$.
 
 ∎
 
@@ -2590,7 +2590,7 @@ Sin amortiguamiento ni fuerza, $my''+ky=0$ se escribe $y''+\omega_0^2y=0$ con $\
 
 **Proposición 5.12** (la energía del oscilador). Para $my''+cy'+ky=0$, la energía $E=\tfrac12my'^2+\tfrac12ky^2$ (cinética más elástica, en J) cumple $E'=-c\,y'^2\le0$. Si $c=0$, $E$ es constante.
 
-**Demostración · [Proposición 5.12](https://aaramirez.github.io/mate-ecuaciones-diferenciales/05-coeficientes-constantes.html#ed05-energia).** $E'=my'y''+kyy'=y'(my''+ky)=y'(-cy')=-cy'^2$. $\blacksquare$
+**Demostración · [Proposición 5.12](https://aaramirez.github.io/mate-ecuaciones-diferenciales/05-coeficientes-constantes.html#ed05-energia).** $E'=my'y''+kyy'=y'(my''+ky)=y'(-cy')=-cy'^2$.
 
 ∎
 
@@ -2625,7 +2625,7 @@ En el caso **subamortiguado** (*underdamped*, $c<2\sqrt{mk}$), $y=e^{-ct/2m}\big
 
 **Proposición 5.14** (qué hace el amortiguamiento). Sea $m,k>0$ y $c>0$. (a) Toda solución de $my''+cy'+ky=0$ tiende a 0. (b) En los casos crítico y sobreamortiguado, una solución no trivial se anula como máximo una vez: no oscila. (c) La rapidez de decaimiento, $\min(-\operatorname{Re}r)$, vale $c/2m$ si $c\le2\sqrt{mk}$ y es menor que $\omega_0=\sqrt{k/m}$ si $c>2\sqrt{mk}$: **el amortiguamiento crítico es el que apaga más rápido**.
 
-**Demostración · [Proposición 5.14](https://aaramirez.github.io/mate-ecuaciones-diferenciales/05-coeficientes-constantes.html#ed05-amort).** (a) Si $c^2<4mk$ las raíces tienen parte real $-c/2m<0$. Si $c^2\ge4mk$, $\sqrt{c^2-4mk}<c$, así que ambas raíces son negativas. Como $x^je^{rx}\to0$ cuando $\operatorname{Re}r<0$, toda combinación tiende a 0. (b) $C_1e^{r_1t}+C_2e^{r_2t}=0$ equivale a $e^{(r_1-r_2)t}=-C_2/C_1$, y la exponencial es inyectiva: a lo sumo una solución. Igual con $C_1+C_2t=0$. (c) Con $c\le2\sqrt{mk}$ la parte real es $-c/2m$. Con $c>2\sqrt{mk}$ el decaimiento lento es $\frac{c-\sqrt{D}}{2m}$, $D=c^2-4mk$, y como $(c-\sqrt D)(c+\sqrt D)=4mk$ queda $\frac{2k}{c+\sqrt D}<\frac{2k}{c}<\frac{2k}{2\sqrt{mk}}=\omega_0$. En $c=2\sqrt{mk}$ vale justo $\omega_0$. $\blacksquare$
+**Demostración · [Proposición 5.14](https://aaramirez.github.io/mate-ecuaciones-diferenciales/05-coeficientes-constantes.html#ed05-amort).** (a) Si $c^2<4mk$ las raíces tienen parte real $-c/2m<0$. Si $c^2\ge4mk$, $\sqrt{c^2-4mk}<c$, así que ambas raíces son negativas. Como $x^je^{rx}\to0$ cuando $\operatorname{Re}r<0$, toda combinación tiende a 0. (b) $C_1e^{r_1t}+C_2e^{r_2t}=0$ equivale a $e^{(r_1-r_2)t}=-C_2/C_1$, y la exponencial es inyectiva: a lo sumo una solución. Igual con $C_1+C_2t=0$. (c) Con $c\le2\sqrt{mk}$ la parte real es $-c/2m$. Con $c>2\sqrt{mk}$ el decaimiento lento es $\frac{c-\sqrt{D}}{2m}$, $D=c^2-4mk$, y como $(c-\sqrt D)(c+\sqrt D)=4mk$ queda $\frac{2k}{c+\sqrt D}<\frac{2k}{c}<\frac{2k}{2\sqrt{mk}}=\omega_0$. En $c=2\sqrt{mk}$ vale justo $\omega_0$.
 
 ∎
 
@@ -2653,7 +2653,7 @@ $$
 
 (b) Toda solución se acerca a $y_p$ cuando $t\to\infty$. (c) $A$ tiene un máximo en $\omega>0$ exactamente si $c^2<2mk$, en $\omega_r=\sqrt{\omega_0^2-c^2/2m^2}$, con $A_{\max}=\dfrac{F_0}{c\,\omega_d}$, $\omega_d=\sqrt{\omega_0^2-c^2/4m^2}$.
 
-**Demostración · [Teorema 5.15](https://aaramirez.github.io/mate-ecuaciones-diferenciales/05-coeficientes-constantes.html#ed05-estacionaria).** (a) $F_0\cos\omega t=\operatorname{Re}(F_0e^{i\omega t})$. Por la [(5.2)](https://aaramirez.github.io/mate-ecuaciones-diferenciales/05-coeficientes-constantes.html#eq:ed05-exp), $z=\dfrac{F_0}{P(i\omega)}e^{i\omega t}$ cumple $P(D)z=F_0e^{i\omega t}$, y $P(i\omega)=k-m\omega^2+ic\omega\ne0$ porque $c>0$. Con $P(i\omega)=\rho e^{i\delta}$, $\rho=\sqrt{(k-m\omega^2)^2+c^2\omega^2}$, resulta $y_p=\operatorname{Re}z=\frac{F_0}{\rho}\cos(\omega t-\delta)$, como $P(D)$ es real. (b) La diferencia entre dos soluciones resuelve la homogénea y tiende a 0 por la [Proposición 5.14](https://aaramirez.github.io/mate-ecuaciones-diferenciales/05-coeficientes-constantes.html#ed05-amort). (c) $A$ es máxima donde $D(u)=(k-mu)^2+c^2u$ es mínimo, con $u=\omega^2\ge0$. $D'(u)=-2m(k-mu)+c^2=0$ da $u=\frac km-\frac{c^2}{2m^2}$, y $D''=2m^2>0$ confirma un mínimo; es admisible ($u>0$) justo cuando $c^2<2mk$. Si $c^2\ge2mk$, $D'>0$ para $u\ge0$ y $A$ solo baja. En $u=\omega_r^2$, $k-m\omega_r^2=c^2/2m$ y $D=c^2\big(\tfrac km-\tfrac{c^2}{4m^2}\big)=c^2\omega_d^2$, de modo que $A_{\max}=F_0/(c\,\omega_d)$. $\blacksquare$
+**Demostración · [Teorema 5.15](https://aaramirez.github.io/mate-ecuaciones-diferenciales/05-coeficientes-constantes.html#ed05-estacionaria).** (a) $F_0\cos\omega t=\operatorname{Re}(F_0e^{i\omega t})$. Por la [(5.2)](https://aaramirez.github.io/mate-ecuaciones-diferenciales/05-coeficientes-constantes.html#eq:ed05-exp), $z=\dfrac{F_0}{P(i\omega)}e^{i\omega t}$ cumple $P(D)z=F_0e^{i\omega t}$, y $P(i\omega)=k-m\omega^2+ic\omega\ne0$ porque $c>0$. Con $P(i\omega)=\rho e^{i\delta}$, $\rho=\sqrt{(k-m\omega^2)^2+c^2\omega^2}$, resulta $y_p=\operatorname{Re}z=\frac{F_0}{\rho}\cos(\omega t-\delta)$, como $P(D)$ es real. (b) La diferencia entre dos soluciones resuelve la homogénea y tiende a 0 por la [Proposición 5.14](https://aaramirez.github.io/mate-ecuaciones-diferenciales/05-coeficientes-constantes.html#ed05-amort). (c) $A$ es máxima donde $D(u)=(k-mu)^2+c^2u$ es mínimo, con $u=\omega^2\ge0$. $D'(u)=-2m(k-mu)+c^2=0$ da $u=\frac km-\frac{c^2}{2m^2}$, y $D''=2m^2>0$ confirma un mínimo; es admisible ($u>0$) justo cuando $c^2<2mk$. Si $c^2\ge2mk$, $D'>0$ para $u\ge0$ y $A$ solo baja. En $u=\omega_r^2$, $k-m\omega_r^2=c^2/2m$ y $D=c^2\big(\tfrac km-\tfrac{c^2}{4m^2}\big)=c^2\omega_d^2$, de modo que $A_{\max}=F_0/(c\,\omega_d)$.
 
 ∎
 
@@ -2675,7 +2675,7 @@ $$
 y=\frac{F_0}{\omega_0^2-\omega^2}\big(\cos\omega t-\cos\omega_0t\big)=\frac{2F_0}{\omega_0^2-\omega^2}\operatorname{sen}\frac{(\omega_0-\omega)t}{2}\,\operatorname{sen}\frac{(\omega_0+\omega)t}{2}.
 $$
 
-**Demostración · [Proposición 5.16](https://aaramirez.github.io/mate-ecuaciones-diferenciales/05-coeficientes-constantes.html#ed05-batidos).** Como $i\omega$ no es raíz de $r^2+\omega_0^2$, el [Teorema 5.6](https://aaramirez.github.io/mate-ecuaciones-diferenciales/05-coeficientes-constantes.html#ed05-indeterminados) da $y_p=\frac{F_0}{\omega_0^2-\omega^2}\cos\omega t$. Se le suma $-\frac{F_0}{\omega_0^2-\omega^2}\cos\omega_0t$, que es solución de la homogénea, para que $y(0)=0$; también $y'(0)=0$ porque ambas derivadas se anulan en $0$. La segunda forma es $\cos\alpha-\cos\beta=-2\operatorname{sen}\frac{\alpha+\beta}2\operatorname{sen}\frac{\alpha-\beta}2$. $\blacksquare$
+**Demostración · [Proposición 5.16](https://aaramirez.github.io/mate-ecuaciones-diferenciales/05-coeficientes-constantes.html#ed05-batidos).** Como $i\omega$ no es raíz de $r^2+\omega_0^2$, el [Teorema 5.6](https://aaramirez.github.io/mate-ecuaciones-diferenciales/05-coeficientes-constantes.html#ed05-indeterminados) da $y_p=\frac{F_0}{\omega_0^2-\omega^2}\cos\omega t$. Se le suma $-\frac{F_0}{\omega_0^2-\omega^2}\cos\omega_0t$, que es solución de la homogénea, para que $y(0)=0$; también $y'(0)=0$ porque ambas derivadas se anulan en $0$. La segunda forma es $\cos\alpha-\cos\beta=-2\operatorname{sen}\frac{\alpha+\beta}2\operatorname{sen}\frac{\alpha-\beta}2$.
 
 ∎
 
@@ -2691,7 +2691,7 @@ Con $\omega_0=2$, $\omega=1{,}8$, $F_0=1$: $y=\frac{2}{0{,}76}\operatorname{sen}
 
 **Proposición 5.17** (resonancia pura). La solución de $y''+\omega_0^2y=F_0\cos\omega_0t$, $y(0)=y'(0)=0$ es $y=\dfrac{F_0}{2\omega_0}\,t\operatorname{sen}\omega_0t$: oscila con amplitud que crece linealmente.
 
-**Demostración · [Proposición 5.17](https://aaramirez.github.io/mate-ecuaciones-diferenciales/05-coeficientes-constantes.html#ed05-resonancia-pura).** Aquí $i\omega_0$ es raíz simple de $r^2+\omega_0^2$, y el [Teorema 5.6](https://aaramirez.github.io/mate-ecuaciones-diferenciales/05-coeficientes-constantes.html#ed05-indeterminados) pide $s=1$. Directo: $(t\operatorname{sen}\omega_0t)''=2\omega_0\cos\omega_0t-\omega_0^2t\operatorname{sen}\omega_0t$, así que $y''+\omega_0^2y=\frac{F_0}{2\omega_0}\,2\omega_0\cos\omega_0t=F_0\cos\omega_0t$, y $y(0)=0$, $y'(0)=\frac{F_0}{2\omega_0}\big(\operatorname{sen}0+\omega_0\cdot0\big)=0$. (También es el límite de los batidos cuando $\omega\to\omega_0$, por L'Hôpital en $\omega$.) $\blacksquare$
+**Demostración · [Proposición 5.17](https://aaramirez.github.io/mate-ecuaciones-diferenciales/05-coeficientes-constantes.html#ed05-resonancia-pura).** Aquí $i\omega_0$ es raíz simple de $r^2+\omega_0^2$, y el [Teorema 5.6](https://aaramirez.github.io/mate-ecuaciones-diferenciales/05-coeficientes-constantes.html#ed05-indeterminados) pide $s=1$. Directo: $(t\operatorname{sen}\omega_0t)''=2\omega_0\cos\omega_0t-\omega_0^2t\operatorname{sen}\omega_0t$, así que $y''+\omega_0^2y=\frac{F_0}{2\omega_0}\,2\omega_0\cos\omega_0t=F_0\cos\omega_0t$, y $y(0)=0$, $y'(0)=\frac{F_0}{2\omega_0}\big(\operatorname{sen}0+\omega_0\cdot0\big)=0$. (También es el límite de los batidos cuando $\omega\to\omega_0$, por L'Hôpital en $\omega$.)
 
 ∎
 
@@ -2966,7 +2966,7 @@ $$
 \int_0^T\lvert e^{-st}f(t)\rvert\,dt\le M\int_0^Te^{-(s-c)t}\,dt\le\frac M{s-c}\qquad\text{para todo }T.
 $$
 
-Una integral impropia de una función cuyo valor absoluto tiene integrales acotadas converge (absolutamente), y su valor satisface la misma cota. Como $M/(s-c)\to0$ al crecer $s$, $F(s)\to0$. $\blacksquare$
+Una integral impropia de una función cuyo valor absoluto tiene integrales acotadas converge (absolutamente), y su valor satisface la misma cota. Como $M/(s-c)\to0$ al crecer $s$, $F(s)\to0$.
 
 ∎
 
@@ -2990,7 +2990,7 @@ $$
 
 válidas para $s>a$ en la segunda y $s>0$ en las demás.
 
-**Demostración · [Proposición 6.6](https://aaramirez.github.io/mate-ecuaciones-diferenciales/06-transformada-de-laplace.html#ed06-elementales).** Para $e^{at}$: $\int_0^\infty e^{-(s-a)t}dt=\dfrac1{s-a}$ si $s>a$; con $a=0$ queda $\mathcal L\{1\}$. Para $t^n$, integrando por partes (el término $-t^ne^{-st}/s$ vale $0$ en $0$ y en $\infty$), $\mathcal L\{t^n\}=\dfrac ns\mathcal L\{t^{n-1}\}$, y por inducción $\mathcal L\{t^n\}=\dfrac{n!}{s^{n+1}}$. Para el seno y el coseno, el mismo cálculo de la exponencial con $a=i\omega$ (es válido porque $\lvert e^{i\omega t}\rvert=1$) da $\mathcal L\{e^{i\omega t}\}=\dfrac1{s-i\omega}=\dfrac{s+i\omega}{s^2+\omega^2}$; la parte real es la del coseno y la imaginaria, la del seno. $\blacksquare$
+**Demostración · [Proposición 6.6](https://aaramirez.github.io/mate-ecuaciones-diferenciales/06-transformada-de-laplace.html#ed06-elementales).** Para $e^{at}$: $\int_0^\infty e^{-(s-a)t}dt=\dfrac1{s-a}$ si $s>a$; con $a=0$ queda $\mathcal L\{1\}$. Para $t^n$, integrando por partes (el término $-t^ne^{-st}/s$ vale $0$ en $0$ y en $\infty$), $\mathcal L\{t^n\}=\dfrac ns\mathcal L\{t^{n-1}\}$, y por inducción $\mathcal L\{t^n\}=\dfrac{n!}{s^{n+1}}$. Para el seno y el coseno, el mismo cálculo de la exponencial con $a=i\omega$ (es válido porque $\lvert e^{i\omega t}\rvert=1$) da $\mathcal L\{e^{i\omega t}\}=\dfrac1{s-i\omega}=\dfrac{s+i\omega}{s^2+\omega^2}$; la parte real es la del coseno y la imaginaria, la del seno.
 
 ∎
 
@@ -3006,7 +3006,7 @@ Es la linealidad de la integral. Sigue la **primera traslación** (*first shifti
 
 **Teorema 6.8** (traslación en s). Si $\mathcal L\{f\}(s)=F(s)$ para $s>c$, entonces $\mathcal L\{e^{at}f(t)\}(s)=F(s-a)$ para $s>c+a$.
 
-**Demostración · [Teorema 6.8](https://aaramirez.github.io/mate-ecuaciones-diferenciales/06-transformada-de-laplace.html#ed06-tras-s).** $\int_0^\infty e^{-st}e^{at}f(t)\,dt=\int_0^\infty e^{-(s-a)t}f(t)\,dt=F(s-a)$. $\blacksquare$
+**Demostración · [Teorema 6.8](https://aaramirez.github.io/mate-ecuaciones-diferenciales/06-transformada-de-laplace.html#ed06-tras-s).** $\int_0^\infty e^{-st}e^{at}f(t)\,dt=\int_0^\infty e^{-(s-a)t}f(t)\,dt=F(s-a)$.
 
 ∎
 
@@ -3026,7 +3026,7 @@ $$
 \int_0^Te^{-st}f'(t)\,dt=e^{-sT}f(T)-f(0)+s\int_0^Te^{-st}f(t)\,dt.
 $$
 
-Pero $\lvert e^{-sT}f(T)\rvert\le Me^{-(s-c)T}\to0$ cuando $T\to\infty$. Al pasar al límite, $\mathcal L\{f'\}=-f(0)+sF(s)$. $\blacksquare$
+Pero $\lvert e^{-sT}f(T)\rvert\le Me^{-(s-c)T}\to0$ cuando $T\to\infty$. Al pasar al límite, $\mathcal L\{f'\}=-f(0)+sF(s)$.
 
 ∎
 
@@ -3040,13 +3040,13 @@ $$
 
 En particular, $\mathcal L\{f''\}=s^2F-sf(0)-f'(0)$.
 
-**Demostración · [Corolario 6.10](https://aaramirez.github.io/mate-ecuaciones-diferenciales/06-transformada-de-laplace.html#ed06-derivada-n).** Se aplica [(6.2)](https://aaramirez.github.io/mate-ecuaciones-diferenciales/06-transformada-de-laplace.html#eq:ed06-derivada) a $f^{(n-1)}$: $\mathcal L\{f^{(n)}\}=s\,\mathcal L\{f^{(n-1)}\}-f^{(n-1)}(0)$. Por inducción, $\mathcal L\{f^{(n-1)}\}=s^{n-1}F-\dots-f^{(n-2)}(0)$, y multiplicar por $s$ y restar $f^{(n-1)}(0)$ da la fórmula. $\blacksquare$
+**Demostración · [Corolario 6.10](https://aaramirez.github.io/mate-ecuaciones-diferenciales/06-transformada-de-laplace.html#ed06-derivada-n).** Se aplica [(6.2)](https://aaramirez.github.io/mate-ecuaciones-diferenciales/06-transformada-de-laplace.html#eq:ed06-derivada) a $f^{(n-1)}$: $\mathcal L\{f^{(n)}\}=s\,\mathcal L\{f^{(n-1)}\}-f^{(n-1)}(0)$. Por inducción, $\mathcal L\{f^{(n-1)}\}=s^{n-1}F-\dots-f^{(n-2)}(0)$, y multiplicar por $s$ y restar $f^{(n-1)}(0)$ da la fórmula.
 
 ∎
 
 **Proposición 6.11** (transformada de la integral). Si $f$ es seccionalmente continua y de orden exponencial, $\mathcal L\Big\{\displaystyle\int_0^tf(\tau)\,d\tau\Big\}=\dfrac{F(s)}s$ para $s>\max(c,0)$.
 
-**Demostración · [Proposición 6.11](https://aaramirez.github.io/mate-ecuaciones-diferenciales/06-transformada-de-laplace.html#ed06-integral).** Sea $g(t)=\int_0^tf$. Es continua, $g(0)=0$, $g'=f$ salvo en los saltos de $f$, y es de orden exponencial (si $c>0$, $\lvert g\rvert\le(M/c)e^{ct}$; si $c\le0$, está acotada por $Mt$ y esa función es de orden exponencial). Por [(6.2)](https://aaramirez.github.io/mate-ecuaciones-diferenciales/06-transformada-de-laplace.html#eq:ed06-derivada), $F=\mathcal L\{g'\}=sG-0$. $\blacksquare$
+**Demostración · [Proposición 6.11](https://aaramirez.github.io/mate-ecuaciones-diferenciales/06-transformada-de-laplace.html#ed06-integral).** Sea $g(t)=\int_0^tf$. Es continua, $g(0)=0$, $g'=f$ salvo en los saltos de $f$, y es de orden exponencial (si $c>0$, $\lvert g\rvert\le(M/c)e^{ct}$; si $c\le0$, está acotada por $Mt$ y esa función es de orden exponencial). Por [(6.2)](https://aaramirez.github.io/mate-ecuaciones-diferenciales/06-transformada-de-laplace.html#eq:ed06-derivada), $F=\mathcal L\{g'\}=sG-0$.
 
 ∎
 
@@ -3060,7 +3060,7 @@ $$
 \mathcal L\{u(t-a)\,f(t-a)\}(s)=e^{-as}F(s).\tag{6.4}
 $$
 
-**Demostración · [Teorema 6.12](https://aaramirez.github.io/mate-ecuaciones-diferenciales/06-transformada-de-laplace.html#ed06-tras-t).** La función vale $0$ para $t<a$, así que $\int_0^\infty e^{-st}u(t-a)f(t-a)\,dt=\int_a^\infty e^{-st}f(t-a)\,dt$. Con $\tau=t-a$ queda $\int_0^\infty e^{-s(\tau+a)}f(\tau)\,d\tau=e^{-as}F(s)$. $\blacksquare$
+**Demostración · [Teorema 6.12](https://aaramirez.github.io/mate-ecuaciones-diferenciales/06-transformada-de-laplace.html#ed06-tras-t).** La función vale $0$ para $t<a$, así que $\int_0^\infty e^{-st}u(t-a)f(t-a)\,dt=\int_a^\infty e^{-st}f(t-a)\,dt$. Con $\tau=t-a$ queda $\int_0^\infty e^{-s(\tau+a)}f(\tau)\,d\tau=e^{-as}F(s)$.
 
 ∎
 
@@ -3116,7 +3116,7 @@ Los polos de $F$ dicen cómo se comporta $f$ sin invertir nada.
 
 **Proposición 6.17** (los polos mandan). Sea $F=P/Q$ como antes. Si todos los polos (raíces de $Q$) tienen parte real negativa, entonces $f(t)\to0$, y lo hace como una exponencial.
 
-**Demostración · [Proposición 6.17](https://aaramirez.github.io/mate-ecuaciones-diferenciales/06-transformada-de-laplace.html#ed06-polos).** Por [Teorema 6.15](https://aaramirez.github.io/mate-ecuaciones-diferenciales/06-transformada-de-laplace.html#ed06-parciales), $f$ es una suma finita de términos $t^{k-1}e^{rt}$ (con $r$ un polo real) y $t^{k-1}e^{-\alpha t}\cos\beta t$ o $t^{k-1}e^{-\alpha t}\operatorname{sen}\beta t$ (con polos $-\alpha\pm i\beta$). Cada uno mide a lo sumo $t^{k-1}e^{(\operatorname{Re}p)t}$, con $p$ el polo. Si $\operatorname{Re}p<0$, ese producto tiende a $0$ para cualquier $k$, porque la exponencial gana a la potencia. Una suma finita de términos que tienden a $0$ tiende a $0$. $\blacksquare$
+**Demostración · [Proposición 6.17](https://aaramirez.github.io/mate-ecuaciones-diferenciales/06-transformada-de-laplace.html#ed06-polos).** Por [Teorema 6.15](https://aaramirez.github.io/mate-ecuaciones-diferenciales/06-transformada-de-laplace.html#ed06-parciales), $f$ es una suma finita de términos $t^{k-1}e^{rt}$ (con $r$ un polo real) y $t^{k-1}e^{-\alpha t}\cos\beta t$ o $t^{k-1}e^{-\alpha t}\operatorname{sen}\beta t$ (con polos $-\alpha\pm i\beta$). Cada uno mide a lo sumo $t^{k-1}e^{(\operatorname{Re}p)t}$, con $p$ el polo. Si $\operatorname{Re}p<0$, ese producto tiende a $0$ para cualquier $k$, porque la exponencial gana a la potencia. Una suma finita de términos que tienden a $0$ tiende a $0$.
 
 ∎
 
@@ -3130,7 +3130,7 @@ Al revés, un polo con parte real positiva hace crecer a $f$ sin cota; un polo i
 
 **Proposición 6.19** (transformada del escalón). Para $a\ge0$ y $s>0$, $\mathcal L\{u(t-a)\}=\dfrac{e^{-as}}s$.
 
-**Demostración · [Proposición 6.19](https://aaramirez.github.io/mate-ecuaciones-diferenciales/06-transformada-de-laplace.html#ed06-laplace-u).** $\int_0^\infty e^{-st}u(t-a)\,dt=\int_a^\infty e^{-st}dt=\dfrac{e^{-as}}s$. (También es [(6.4)](https://aaramirez.github.io/mate-ecuaciones-diferenciales/06-transformada-de-laplace.html#eq:ed06-tras-t) con $f=1$.) $\blacksquare$
+**Demostración · [Proposición 6.19](https://aaramirez.github.io/mate-ecuaciones-diferenciales/06-transformada-de-laplace.html#ed06-laplace-u).** $\int_0^\infty e^{-st}u(t-a)\,dt=\int_a^\infty e^{-st}dt=\dfrac{e^{-as}}s$. (También es [(6.4)](https://aaramirez.github.io/mate-ecuaciones-diferenciales/06-transformada-de-laplace.html#eq:ed06-tras-t) con $f=1$.)
 
 ∎
 
@@ -3152,7 +3152,7 @@ El método de este capítulo solo necesita dos efectos. El primero, su transform
 
 **Proposición 6.21** (propiedad de muestreo). Si $g$ es continua, $\displaystyle\int_0^\infty g(t)\,\delta_\varepsilon(t-a)\,dt\to g(a)$ cuando $\varepsilon\to0$. Por eso se escribe $\int g(t)\delta(t-a)\,dt=g(a)$.
 
-**Demostración · [Proposición 6.21](https://aaramirez.github.io/mate-ecuaciones-diferenciales/06-transformada-de-laplace.html#ed06-criba).** La integral es $\dfrac1\varepsilon\int_a^{a+\varepsilon}g(t)\,dt$, el promedio de $g$ en $[a,a+\varepsilon]$. Por continuidad, para $\varepsilon$ chico $g(t)$ está entre $g(a)-\eta$ y $g(a)+\eta$ en ese intervalo, así que el promedio también. Al ser $\eta$ arbitrario, el límite es $g(a)$. $\blacksquare$
+**Demostración · [Proposición 6.21](https://aaramirez.github.io/mate-ecuaciones-diferenciales/06-transformada-de-laplace.html#ed06-criba).** La integral es $\dfrac1\varepsilon\int_a^{a+\varepsilon}g(t)\,dt$, el promedio de $g$ en $[a,a+\varepsilon]$. Por continuidad, para $\varepsilon$ chico $g(t)$ está entre $g(a)-\eta$ y $g(a)+\eta$ en ese intervalo, así que el promedio también. Al ser $\eta$ arbitrario, el límite es $g(a)$.
 
 ∎
 
@@ -3160,7 +3160,7 @@ La respuesta a un golpe tiene una lectura cómoda: es lo mismo que soltar el sis
 
 **Proposición 6.22** (un golpe es una velocidad inicial). La solución (en el sentido de la transformada) de $my''+by'+ky=\delta(t-a)$, con $y(0)=y'(0)=0$, es $h(t-a)$ (con $h=0$ para tiempos negativos), donde $h$ resuelve $mh''+bh'+kh=0$ con $h(0)=0$ y $h'(0)=1/m$.
 
-**Demostración · [Proposición 6.22](https://aaramirez.github.io/mate-ecuaciones-diferenciales/06-transformada-de-laplace.html#ed06-golpe).** Transformando, $(ms^2+bs+k)Y=e^{-as}$, así que $Y=e^{-as}H$ con $H=1/(ms^2+bs+k)$. Para $h$, [(6.3)](https://aaramirez.github.io/mate-ecuaciones-diferenciales/06-transformada-de-laplace.html#eq:ed06-derivada-n) da $(ms^2+bs+k)\mathcal L\{h\}-m\,h'(0)=0$ con $h(0)=0$, o sea $\mathcal L\{h\}=\dfrac{m\,h'(0)}{ms^2+bs+k}=H$ si $h'(0)=1/m$. Por [(6.4)](https://aaramirez.github.io/mate-ecuaciones-diferenciales/06-transformada-de-laplace.html#eq:ed06-tras-t), $y(t)=u(t-a)\,h(t-a)$. $\blacksquare$
+**Demostración · [Proposición 6.22](https://aaramirez.github.io/mate-ecuaciones-diferenciales/06-transformada-de-laplace.html#ed06-golpe).** Transformando, $(ms^2+bs+k)Y=e^{-as}$, así que $Y=e^{-as}H$ con $H=1/(ms^2+bs+k)$. Para $h$, [(6.3)](https://aaramirez.github.io/mate-ecuaciones-diferenciales/06-transformada-de-laplace.html#eq:ed06-derivada-n) da $(ms^2+bs+k)\mathcal L\{h\}-m\,h'(0)=0$ con $h(0)=0$, o sea $\mathcal L\{h\}=\dfrac{m\,h'(0)}{ms^2+bs+k}=H$ si $h'(0)=1/m$. Por [(6.4)](https://aaramirez.github.io/mate-ecuaciones-diferenciales/06-transformada-de-laplace.html#eq:ed06-tras-t), $y(t)=u(t-a)\,h(t-a)$.
 
 ∎
 
@@ -3203,7 +3203,7 @@ $$
 En la integral interior, con $\tau$ fijo, se hace $t=\sigma+\tau$: queda $\int_\tau^\infty e^{-st}f(\tau)g(t-\tau)\,dt$. La región de integración es $\{0\le\tau\le t<\infty\}$. Como todo converge absolutamente, el teorema de Fubini permite cambiar el orden y integrar primero en $\tau$ de $0$ a $t$:
 
 $$
-F(s)G(s)=\int_0^\infty e^{-st}\Big[\int_0^tf(\tau)g(t-\tau)\,d\tau\Big]dt=\mathcal L\{f*g\}(s).\qquad\blacksquare
+F(s)G(s)=\int_0^\infty e^{-st}\Big[\int_0^tf(\tau)g(t-\tau)\,d\tau\Big]dt=\mathcal L\{f*g\}(s).
 $$
 
 ∎
@@ -3226,7 +3226,7 @@ El teorema da la pieza que faltaba. Un oscilador $ay''+by'+cy=g(t)$, con condici
 
 **Teorema 6.28** (la respuesta es una convolución). Sea $h=\mathcal L^{-1}\{H\}$ la **respuesta al impulso** (*impulse response*; por [Proposición 6.22](https://aaramirez.github.io/mate-ecuaciones-diferenciales/06-transformada-de-laplace.html#ed06-golpe), la respuesta a $\delta$). La solución con condiciones iniciales nulas es $y=h*g$.
 
-**Demostración · [Teorema 6.28](https://aaramirez.github.io/mate-ecuaciones-diferenciales/06-transformada-de-laplace.html#ed06-duhamel).** $Y=H\,G=\mathcal L\{h\}\,\mathcal L\{g\}=\mathcal L\{h*g\}$ por [(6.5)](https://aaramirez.github.io/mate-ecuaciones-diferenciales/06-transformada-de-laplace.html#eq:ed06-conv), y por la unicidad de [Teorema 6.14](https://aaramirez.github.io/mate-ecuaciones-diferenciales/06-transformada-de-laplace.html#ed06-lerch), $y=h*g$. $\blacksquare$
+**Demostración · [Teorema 6.28](https://aaramirez.github.io/mate-ecuaciones-diferenciales/06-transformada-de-laplace.html#ed06-duhamel).** $Y=H\,G=\mathcal L\{h\}\,\mathcal L\{g\}=\mathcal L\{h*g\}$ por [(6.5)](https://aaramirez.github.io/mate-ecuaciones-diferenciales/06-transformada-de-laplace.html#eq:ed06-conv), y por la unicidad de [Teorema 6.14](https://aaramirez.github.io/mate-ecuaciones-diferenciales/06-transformada-de-laplace.html#ed06-lerch), $y=h*g$.
 
 ∎
 
@@ -3258,7 +3258,7 @@ $$
 \sum_{j=0}^na_j\Big[s^jY-\sum_{k=0}^{j-1}s^{j-1-k}y^{(k)}(0)\Big]=G.
 $$
 
-Al pasar la suma de condiciones iniciales a la derecha queda $P(s)\,Y=G+Q$, que es [(6.6)](https://aaramirez.github.io/mate-ecuaciones-diferenciales/06-transformada-de-laplace.html#eq:ed06-solucion). Por la unicidad de [Teorema 6.14](https://aaramirez.github.io/mate-ecuaciones-diferenciales/06-transformada-de-laplace.html#ed06-lerch), $y=\mathcal L^{-1}\{Y\}$. $\blacksquare$
+Al pasar la suma de condiciones iniciales a la derecha queda $P(s)\,Y=G+Q$, que es [(6.6)](https://aaramirez.github.io/mate-ecuaciones-diferenciales/06-transformada-de-laplace.html#eq:ed06-solucion). Por la unicidad de [Teorema 6.14](https://aaramirez.github.io/mate-ecuaciones-diferenciales/06-transformada-de-laplace.html#ed06-lerch), $y=\mathcal L^{-1}\{Y\}$.
 
 ∎
 
@@ -3533,7 +3533,7 @@ Las funciones $p$ y $q$ de un curso de este nivel son casi siempre racionales: $
 
 **Proposición 7.3** (puntos ordinarios con coeficientes polinomiales). Si $P,Q,R$ son polinomios que no tienen una raíz común, $x_0$ es un punto ordinario de $Py''+Qy'+Ry=0$ si y solo si $P(x_0)\neq0$. Esto vale también con $x_0$ complejo.
 
-**Demostración · [Proposición 7.3](https://aaramirez.github.io/mate-ecuaciones-diferenciales/07-soluciones-en-series.html#ed07-prop-ord).** Si $P(x_0)\neq0$, $Q/P$ y $R/P$ son cocientes de funciones analíticas con denominador no nulo, luego son analíticas en $x_0$. Recíprocamente, si $P(x_0)=0$, como $P,Q,R$ no comparten la raíz $x_0$, uno de $Q(x_0)$ o $R(x_0)$ no es cero, y entonces $Q/P$ o $R/P$ no está acotada cerca de $x_0$. Una función analítica en $x_0$ sí está acotada cerca de $x_0$ (es continua), así que ese coeficiente no es analítico: $x_0$ es singular. $\blacksquare$
+**Demostración · [Proposición 7.3](https://aaramirez.github.io/mate-ecuaciones-diferenciales/07-soluciones-en-series.html#ed07-prop-ord).** Si $P(x_0)\neq0$, $Q/P$ y $R/P$ son cocientes de funciones analíticas con denominador no nulo, luego son analíticas en $x_0$. Recíprocamente, si $P(x_0)=0$, como $P,Q,R$ no comparten la raíz $x_0$, uno de $Q(x_0)$ o $R(x_0)$ no es cero, y entonces $Q/P$ o $R/P$ no está acotada cerca de $x_0$. Una función analítica en $x_0$ sí está acotada cerca de $x_0$ (es continua), así que ese coeficiente no es analítico: $x_0$ es singular.
 
 ∎
 
@@ -3553,7 +3553,7 @@ Se usan dos hechos de [Sucesiones y series](https://aaramirez.github.io/mate-suc
 
 **Proposición 7.7** (la ecuación se vuelve una recurrencia). Sea $y=\sum_{n\ge0}a_nx^n$ con radio de convergencia $\rho>0$ y sean $P,Q,R$ polinomios. Entonces $y$ resuelve $Py''+Qy'+Ry=0$ en $\lvert x\rvert<\rho$ si y solo si, para cada $n\ge0$, el coeficiente de $x^n$ en $Py''+Qy'+Ry$ vale cero. Esa condición es una relación lineal entre un número finito de $a_k$: la **fórmula de recurrencia** (*recurrence relation*).
 
-**Demostración · [Proposición 7.7](https://aaramirez.github.io/mate-ecuaciones-diferenciales/07-soluciones-en-series.html#ed07-recurrencia).** Por derivación término a término, $y'=\sum na_nx^{n-1}$ y $y''=\sum n(n-1)a_nx^{n-2}$, con el mismo radio. Multiplicar una serie por un polinomio es sumar series corridas, de modo que $Py''+Qy'+Ry$ es una serie de potencias en $\lvert x\rvert<\rho$. Es la función cero si y solo si todos sus coeficientes son cero. El coeficiente de $x^n$ solo contiene los $a_k$ con $k$ entre $n-d$ y $n+2$, donde $d$ es el mayor grado de $P,Q,R$: son un número finito porque son polinomios. $\blacksquare$
+**Demostración · [Proposición 7.7](https://aaramirez.github.io/mate-ecuaciones-diferenciales/07-soluciones-en-series.html#ed07-recurrencia).** Por derivación término a término, $y'=\sum na_nx^{n-1}$ y $y''=\sum n(n-1)a_nx^{n-2}$, con el mismo radio. Multiplicar una serie por un polinomio es sumar series corridas, de modo que $Py''+Qy'+Ry$ es una serie de potencias en $\lvert x\rvert<\rho$. Es la función cero si y solo si todos sus coeficientes son cero. El coeficiente de $x^n$ solo contiene los $a_k$ con $k$ entre $n-d$ y $n+2$, donde $d$ es el mayor grado de $P,Q,R$: son un número finito porque son polinomios.
 
 ∎
 
@@ -3583,7 +3583,7 @@ Los dos ejemplos tienen la misma estructura, y el método es siempre el mismo.
 
 **Teorema 7.10** (la serie da una base). Si $x_0=0$ es ordinario y las series con $a_0=1,a_1=0$ y con $a_0=0,a_1=1$ convergen en un intervalo, son dos soluciones $y_1$ e $y_2$ que forman una base del espacio de soluciones, y $y=a_0y_1+a_1y_2$ es la solución con $y(0)=a_0$, $y'(0)=a_1$.
 
-**Demostración · [Teorema 7.10](https://aaramirez.github.io/mate-ecuaciones-diferenciales/07-soluciones-en-series.html#ed07-base).** Como $y=\sum a_nx^n$ cumple $y(0)=a_0$ e $y'(0)=a_1$, las dos series tienen datos iniciales $(1,0)$ y $(0,1)$, y su wronskiano en $0$ vale $1\cdot1-0\cdot0=1\neq0$. Por el corolario del wronskiano del [cap. 4](https://aaramirez.github.io/mate-ecuaciones-diferenciales/04-teoria-de-las-lineales.html), son una base. Cualquier solución con datos $(a_0,a_1)$ es $a_0y_1+a_1y_2$ por la unicidad del problema de valor inicial. $\blacksquare$
+**Demostración · [Teorema 7.10](https://aaramirez.github.io/mate-ecuaciones-diferenciales/07-soluciones-en-series.html#ed07-base).** Como $y=\sum a_nx^n$ cumple $y(0)=a_0$ e $y'(0)=a_1$, las dos series tienen datos iniciales $(1,0)$ y $(0,1)$, y su wronskiano en $0$ vale $1\cdot1-0\cdot0=1\neq0$. Por el corolario del wronskiano del [cap. 4](https://aaramirez.github.io/mate-ecuaciones-diferenciales/04-teoria-de-las-lineales.html), son una base. Cualquier solución con datos $(a_0,a_1)$ es $a_0y_1+a_1y_2$ por la unicidad del problema de valor inicial.
 
 ∎
 
@@ -3743,7 +3743,7 @@ x =  -6.0   suma parcial =  210.26872209   Ai = -0.32914517   error = 2.11e+02
 
 ## La ecuación de Legendre y sus polinomios
 
-La ecuación de Legendre aparece cuando se estudia un campo que depende solo de la distancia a un centro y del ángulo con un eje, como el potencial gravitacional de un cuerpo casi esférico (Adrien-Marie Legendre la introdujo en 1782 para eso). Con $x=\cos\theta$, donde $\theta$ es el ángulo respecto al eje norte-sur, el intervalo $[-1,1]$ es la esfera completa y los puntos singulares $x=\pm1$ son los polos. La deducción desde la ecuación de Laplace corresponde al curso de [Ecuaciones en derivadas parciales](https://aaramirez.github.io/mate-ecuaciones-en-derivadas-parciales/temario.html). Aquí se parte de la ecuación:
+La ecuación de Legendre aparece cuando se estudia un campo que depende solo de la distancia a un centro y del ángulo con un eje, como el potencial gravitacional de un cuerpo casi esférico (Adrien-Marie Legendre la introdujo en 1782 para eso). Con $x=\cos\theta$, donde $\theta$ es el ángulo respecto al eje norte-sur, el intervalo $[-1,1]$ es la esfera completa y los puntos singulares $x=\pm1$ son los polos. La deducción desde la ecuación de Laplace corresponde al curso de [Ecuaciones en derivadas parciales](https://aaramirez.github.io/mate-ecuaciones-en-derivadas-parciales/09-tres-o-mas-variables.html). Aquí se parte de la ecuación:
 
 $$
 (1-x^2)\,y''-2x\,y'+\nu(\nu+1)\,y=0.\tag{7.7}
@@ -3792,7 +3792,7 @@ La segunda propiedad es sobre los ceros.
 
 **Proposición 7.15** (los ceros de P_n). $P_n$ tiene exactamente $n$ ceros reales, todos simples y dentro de $(-1,1)$.
 
-**Demostración · [Proposición 7.15](https://aaramirez.github.io/mate-ecuaciones-diferenciales/07-soluciones-en-series.html#ed07-raices).** Sean $x_1,\dots,x_k$ los puntos de $(-1,1)$ donde $P_n$ cambia de signo; son a lo sumo $n$ porque $P_n$ es un polinomio de grado $n$. Supón $k<n$ y sea $r(x)=(x-x_1)\cdots(x-x_k)$, de grado $k<n$. Entonces $rP_n$ no cambia de signo en $(-1,1)$ y $\int_{-1}^1rP_n\neq0$. Pero $r$ es combinación de $P_0,\dots,P_k$ (hay un polinomio de cada grado, así que forman base de los polinomios de grado $\le k$), y cada $P_j$ con $j\le k<n$ es ortogonal a $P_n$: la integral es cero. Contradicción. Luego $k=n$: $P_n$ cambia de signo en $n$ puntos de $(-1,1)$, que son sus $n$ ceros, y son simples porque no hay más de $n$. $\blacksquare$
+**Demostración · [Proposición 7.15](https://aaramirez.github.io/mate-ecuaciones-diferenciales/07-soluciones-en-series.html#ed07-raices).** Sean $x_1,\dots,x_k$ los puntos de $(-1,1)$ donde $P_n$ cambia de signo; son a lo sumo $n$ porque $P_n$ es un polinomio de grado $n$. Supón $k<n$ y sea $r(x)=(x-x_1)\cdots(x-x_k)$, de grado $k<n$. Entonces $rP_n$ no cambia de signo en $(-1,1)$ y $\int_{-1}^1rP_n\neq0$. Pero $r$ es combinación de $P_0,\dots,P_k$ (hay un polinomio de cada grado, así que forman base de los polinomios de grado $\le k$), y cada $P_j$ con $j\le k<n$ es ortogonal a $P_n$: la integral es cero. Contradicción. Luego $k=n$: $P_n$ cambia de signo en $n$ puntos de $(-1,1)$, que son sus $n$ ceros, y son simples porque no hay más de $n$.
 
 ∎
 
@@ -3860,7 +3860,7 @@ $$
 H_m(wH_n')'-H_n(wH_m')'=2(m-n)\,w\,H_mH_n.
 $$
 
-El lado izquierdo es $\big(w(H_mH_n'-H_nH_m')\big)'$. Integrado en todo $\mathbb R$ da $0$, porque $w$ por un polinomio tiende a cero en $\pm\infty$. Así, $2(m-n)\int wH_mH_n=0$, y para $m\neq n$ la integral es cero. El valor $2^nn!\sqrt\pi$ para $m=n$ se encuentra en la [DLMF](https://dlmf.nist.gov/18.3); con $n=2$ es $8\sqrt\pi=14{,}179631$. $\blacksquare$
+El lado izquierdo es $\big(w(H_mH_n'-H_nH_m')\big)'$. Integrado en todo $\mathbb R$ da $0$, porque $w$ por un polinomio tiende a cero en $\pm\infty$. Así, $2(m-n)\int wH_mH_n=0$, y para $m\neq n$ la integral es cero. El valor $2^nn!\sqrt\pi$ para $m=n$ se encuentra en la [DLMF](https://dlmf.nist.gov/18.3); con $n=2$ es $8\sqrt\pi=14{,}179631$.
 
 ∎
 
@@ -4010,7 +4010,7 @@ Una serie de potencias en un punto ordinario convierte la ecuación en una fórm
 
 El material de Matemática está en proceso de curado: puede tener errores.
 
-Un tambor circular de radio $a$ se golpea en el centro. La membrana (*membrane*) tiene una tensión $\tau$ (en N/m) y una densidad $\sigma$ (en kg/m²), y el desplazamiento vertical $u(r,t)$ de cada punto, a distancia $r$ del centro, obedece la ecuación de ondas (*wave equation*, la que describe cómo viaja una perturbación) $\sigma\,u_{tt}=\tau\,(u_{rr}+u_r/r)$ (el desarrollo está en [Ecuaciones en derivadas parciales](https://aaramirez.github.io/mate-ecuaciones-en-derivadas-parciales/temario.html)). Un **modo normal** (*normal mode*) es un movimiento $u=R(r)\cos\omega t$ en que todos los puntos oscilan a la vez. Al sustituir queda
+Un tambor circular de radio $a$ se golpea en el centro. La membrana (*membrane*) tiene una tensión $\tau$ (en N/m) y una densidad $\sigma$ (en kg/m²), y el desplazamiento vertical $u(r,t)$ de cada punto, a distancia $r$ del centro, obedece la ecuación de ondas (*wave equation*, la que describe cómo viaja una perturbación) $\sigma\,u_{tt}=\tau\,(u_{rr}+u_r/r)$ (el desarrollo está en [Ecuaciones en derivadas parciales](https://aaramirez.github.io/mate-ecuaciones-en-derivadas-parciales/09-tres-o-mas-variables.html)). Un **modo normal** (*normal mode*) es un movimiento $u=R(r)\cos\omega t$ en que todos los puntos oscilan a la vez. Al sustituir queda
 
 $$
 R''+\frac1r R'+k^2R=0,\qquad k^2=\frac{\sigma\omega^2}{\tau}\ \ (\text{en m}^{-2}),
@@ -4064,7 +4064,7 @@ $$
 (n+r)(n+r-1)a_n+\sum_{k=0}^n\big[(n-k+r)p_k+q_k\big]a_{n-k}=0 .
 $$
 
-El término $k=0$ da $\big[(n+r)(n+r-1)+p_0(n+r)+q_0\big]a_n=F(n+r)\,a_n$. Con $n=0$ queda $F(r)a_0=0$, y como $a_0\ne0$, $F(r)=0$. Con $n\ge1$ queda [(8.2)](https://aaramirez.github.io/mate-ecuaciones-diferenciales/08-frobenius-y-funciones-especiales.html#eq:ed08-rec). Cada paso es una equivalencia, de modo que el recíproco vale. $\blacksquare$
+El término $k=0$ da $\big[(n+r)(n+r-1)+p_0(n+r)+q_0\big]a_n=F(n+r)\,a_n$. Con $n=0$ queda $F(r)a_0=0$, y como $a_0\ne0$, $F(r)=0$. Con $n\ge1$ queda [(8.2)](https://aaramirez.github.io/mate-ecuaciones-diferenciales/08-frobenius-y-funciones-especiales.html#eq:ed08-rec). Cada paso es una equivalencia, de modo que el recíproco vale.
 
 ∎
 
@@ -4072,7 +4072,7 @@ La ecuación indicial es de segundo grado: tiene dos raíces $r_1\ge r_2$ (si so
 
 **Teorema 8.5** (la primera solución de Frobenius). Sean $r_1\ge r_2$ las raíces reales de $F$ y $\rho$ el menor de los radios de convergencia de $P$ y $Q$. Entonces existe una solución $y_1=x^{r_1}\sum_{n\ge0}a_nx^n$, con $a_0=1$, cuya serie converge para $\lvert x\rvert<\rho$.
 
-**Demostración · [Teorema 8.5](https://aaramirez.github.io/mate-ecuaciones-diferenciales/08-frobenius-y-funciones-especiales.html#ed08-frobenius).** Los coeficientes existen: como $F(r)=(r-r_1)(r-r_2)$, para $n\ge1$ es $F(r_1+n)=n\,(n+r_1-r_2)>0$, y la recurrencia [(8.2)](https://aaramirez.github.io/mate-ecuaciones-diferenciales/08-frobenius-y-funciones-especiales.html#eq:ed08-rec) con $r=r_1$ determina cada $a_n$ de los anteriores. Por [Proposición 8.4](https://aaramirez.github.io/mate-ecuaciones-diferenciales/08-frobenius-y-funciones-especiales.html#ed08-recurrencia), la serie formal resuelve la ecuación. Que converge para $\lvert x\rvert<\rho$ se enuncia sin demostración (Fuchs; se prueba con una serie mayorante, como la del radio de convergencia del cap. 7). $\blacksquare$
+**Demostración · [Teorema 8.5](https://aaramirez.github.io/mate-ecuaciones-diferenciales/08-frobenius-y-funciones-especiales.html#ed08-frobenius).** Los coeficientes existen: como $F(r)=(r-r_1)(r-r_2)$, para $n\ge1$ es $F(r_1+n)=n\,(n+r_1-r_2)>0$, y la recurrencia [(8.2)](https://aaramirez.github.io/mate-ecuaciones-diferenciales/08-frobenius-y-funciones-especiales.html#eq:ed08-rec) con $r=r_1$ determina cada $a_n$ de los anteriores. Por [Proposición 8.4](https://aaramirez.github.io/mate-ecuaciones-diferenciales/08-frobenius-y-funciones-especiales.html#ed08-recurrencia), la serie formal resuelve la ecuación. Que converge para $\lvert x\rvert<\rho$ se enuncia sin demostración (Fuchs; se prueba con una serie mayorante, como la del radio de convergencia del cap. 7).
 
 ∎
 
@@ -4128,7 +4128,7 @@ $$
 
 Para $N=0$ es $u_0=1$ y queda el caso 2. Para $N\ge1$ es el caso 3, con $C=u_N$ y primer coeficiente $-u_0/N\ne0$. En cualquier caso $y_2$ es independiente de $y_1$ por ser $y_2/y_1$ no constante.
 
-Falta el criterio de $C$. Si el lado derecho de [(8.2)](https://aaramirez.github.io/mate-ecuaciones-diferenciales/08-frobenius-y-funciones-especiales.html#eq:ed08-rec) se anula en $n=N$ con $r=r_2$, la ecuación $0\cdot a_N=0$ deja libre a $a_N$ y la recurrencia da una serie de Frobenius para $r_2$, sin logaritmo, $z=x^{r_2}\sum a_nx^n$. Como $y_1,y_2$ son una base, $z=\alpha y_1+\beta y_2$ con $\beta\ne0$ (si no, $z$ sería múltiplo de $y_1$, que empieza con $x^{r_1}$, y no con $x^{r_2}$). Despejando, $\beta u_N\,y_1\ln x$ sería una serie $x^{r_2}\sum c_nx^n$, y entonces $\ln x=x^{r_2-r_1}\cdot(\text{cociente de series})$, imposible: $\ln x$ no está acotada y, sin embargo, crece más despacio que toda potencia $x^{-m}$. Por tanto $C=u_N=0$. Al revés, si $C=0$, $y_2=x^{r_2}\sum b_nx^n$ es una serie de Frobenius y cumple la recurrencia, cuya ecuación en $n=N$ es $0\cdot b_N=(\text{lado derecho})$, así que este se anula. $\blacksquare$
+Falta el criterio de $C$. Si el lado derecho de [(8.2)](https://aaramirez.github.io/mate-ecuaciones-diferenciales/08-frobenius-y-funciones-especiales.html#eq:ed08-rec) se anula en $n=N$ con $r=r_2$, la ecuación $0\cdot a_N=0$ deja libre a $a_N$ y la recurrencia da una serie de Frobenius para $r_2$, sin logaritmo, $z=x^{r_2}\sum a_nx^n$. Como $y_1,y_2$ son una base, $z=\alpha y_1+\beta y_2$ con $\beta\ne0$ (si no, $z$ sería múltiplo de $y_1$, que empieza con $x^{r_1}$, y no con $x^{r_2}$). Despejando, $\beta u_N\,y_1\ln x$ sería una serie $x^{r_2}\sum c_nx^n$, y entonces $\ln x=x^{r_2-r_1}\cdot(\text{cociente de series})$, imposible: $\ln x$ no está acotada y, sin embargo, crece más despacio que toda potencia $x^{-m}$. Por tanto $C=u_N=0$. Al revés, si $C=0$, $y_2=x^{r_2}\sum b_nx^n$ es una serie de Frobenius y cumple la recurrencia, cuya ecuación en $n=N$ es $0\cdot b_N=(\text{lado derecho})$, así que este se anula.
 
 ∎
 
@@ -4152,7 +4152,7 @@ $$
 
 **Proposición 8.9** (la serie de J de ν resuelve la ecuación de Bessel). La serie [(8.3)](https://aaramirez.github.io/mate-ecuaciones-diferenciales/08-frobenius-y-funciones-especiales.html#eq:ed08-bessel) converge para todo $x$ y resuelve $x^2y''+xy'+(x^2-\nu^2)y=0$. Vale $J_0(0)=1$ y $J_\nu(0)=0$ si $\nu>0$.
 
-**Demostración · [Proposición 8.9](https://aaramirez.github.io/mate-ecuaciones-diferenciales/08-frobenius-y-funciones-especiales.html#ed08-bessel-sol).** Se toma $a_0=\dfrac1{2^\nu\Gamma(\nu+1)}$ en la solución de Frobenius con $r=\nu$. La recurrencia da $a_{2m}=\dfrac{(-1)^m a_0}{4^m\,m!\,(\nu+1)(\nu+2)\cdots(\nu+m)}$ y, como $\Gamma(m+\nu+1)=(\nu+m)\cdots(\nu+1)\Gamma(\nu+1)$, esto es $\dfrac{(-1)^m}{2^{2m+\nu}\,m!\,\Gamma(m+\nu+1)}$, el coeficiente de $x^{2m+\nu}$ en [(8.3)](https://aaramirez.github.io/mate-ecuaciones-diferenciales/08-frobenius-y-funciones-especiales.html#eq:ed08-bessel). Los polinomios $P=1$ y $Q=x^2-\nu^2$ tienen radio infinito, y por [Teorema 8.5](https://aaramirez.github.io/mate-ecuaciones-diferenciales/08-frobenius-y-funciones-especiales.html#ed08-frobenius) la serie converge siempre. $\blacksquare$
+**Demostración · [Proposición 8.9](https://aaramirez.github.io/mate-ecuaciones-diferenciales/08-frobenius-y-funciones-especiales.html#ed08-bessel-sol).** Se toma $a_0=\dfrac1{2^\nu\Gamma(\nu+1)}$ en la solución de Frobenius con $r=\nu$. La recurrencia da $a_{2m}=\dfrac{(-1)^m a_0}{4^m\,m!\,(\nu+1)(\nu+2)\cdots(\nu+m)}$ y, como $\Gamma(m+\nu+1)=(\nu+m)\cdots(\nu+1)\Gamma(\nu+1)$, esto es $\dfrac{(-1)^m}{2^{2m+\nu}\,m!\,\Gamma(m+\nu+1)}$, el coeficiente de $x^{2m+\nu}$ en [(8.3)](https://aaramirez.github.io/mate-ecuaciones-diferenciales/08-frobenius-y-funciones-especiales.html#eq:ed08-bessel). Los polinomios $P=1$ y $Q=x^2-\nu^2$ tienen radio infinito, y por [Teorema 8.5](https://aaramirez.github.io/mate-ecuaciones-diferenciales/08-frobenius-y-funciones-especiales.html#ed08-frobenius) la serie converge siempre.
 
 ∎
 
@@ -4168,7 +4168,7 @@ $$
 x^2y''+xy'+\big(x^2-\tfrac14\big)y=x^{3/2}u''+\big(\tfrac34-\tfrac12-\tfrac14\big)x^{-1/2}u+x^{3/2}u=x^{3/2}(u''+u).
 $$
 
-Entonces $y=x^{-1/2}(A\operatorname{sen}x+B\cos x)$. Cerca de $0$, $J_{1/2}\approx a_0x^{1/2}$ con $a_0=\dfrac1{\sqrt2\,\Gamma(3/2)}=\sqrt{2/\pi}$ (pues $\Gamma(\tfrac32)=\tfrac12\sqrt\pi$), y $x^{-1/2}A\operatorname{sen}x\approx Ax^{1/2}$: $A=\sqrt{2/\pi}$ y $B=0$. La serie [(8.3)](https://aaramirez.github.io/mate-ecuaciones-diferenciales/08-frobenius-y-funciones-especiales.html#eq:ed08-bessel) con $\nu=-\tfrac12$ empieza con $x^{-1/2}$ y su valor $a_0x^{-1/2}\approx\sqrt{2/\pi}\,x^{-1/2}$ fija $B=\sqrt{2/\pi}$; y como esa serie solo tiene potencias $x^{-1/2+2m}$, $A=0$. $\blacksquare$
+Entonces $y=x^{-1/2}(A\operatorname{sen}x+B\cos x)$. Cerca de $0$, $J_{1/2}\approx a_0x^{1/2}$ con $a_0=\dfrac1{\sqrt2\,\Gamma(3/2)}=\sqrt{2/\pi}$ (pues $\Gamma(\tfrac32)=\tfrac12\sqrt\pi$), y $x^{-1/2}A\operatorname{sen}x\approx Ax^{1/2}$: $A=\sqrt{2/\pi}$ y $B=0$. La serie [(8.3)](https://aaramirez.github.io/mate-ecuaciones-diferenciales/08-frobenius-y-funciones-especiales.html#eq:ed08-bessel) con $\nu=-\tfrac12$ empieza con $x^{-1/2}$ y su valor $a_0x^{-1/2}\approx\sqrt{2/\pi}\,x^{-1/2}$ fija $B=\sqrt{2/\pi}$; y como esa serie solo tiene potencias $x^{-1/2+2m}$, $A=0$.
 
 ∎
 
@@ -4308,7 +4308,7 @@ $$
 (x^2-1)v^{(n+2)}+2(n+1)x\,v^{(n+1)}+n(n+1)v^{(n)}=2n\big[x\,v^{(n+1)}+(n+1)v^{(n)}\big].
 $$
 
-Con $w=v^{(n)}$ queda $(x^2-1)w''+2xw'-n(n+1)w=0$, que multiplicada por $-1$ es la ecuación de Legendre. Como $v$ es un polinomio de grado $2n$, $w$ lo es de grado $n$, y salvo un factor el único polinomio que resuelve la ecuación es $P_n$: la recurrencia $a_{k+2}=\dfrac{k(k+1)-n(n+1)}{(k+1)(k+2)}\,a_k$ (como en el cap. 7) solo se anula en $k=n$, así que de las dos series, par e impar, termina una sola. Para fijar el factor, $v=(x-1)^n(x+1)^n$ y $v^{(n)}(1)=n!\,2^n$, de modo que $w/(2^nn!)$ vale $1$ en $x=1$. $\blacksquare$
+Con $w=v^{(n)}$ queda $(x^2-1)w''+2xw'-n(n+1)w=0$, que multiplicada por $-1$ es la ecuación de Legendre. Como $v$ es un polinomio de grado $2n$, $w$ lo es de grado $n$, y salvo un factor el único polinomio que resuelve la ecuación es $P_n$: la recurrencia $a_{k+2}=\dfrac{k(k+1)-n(n+1)}{(k+1)(k+2)}\,a_k$ (como en el cap. 7) solo se anula en $k=n$, así que de las dos series, par e impar, termina una sola. Para fijar el factor, $v=(x-1)^n(x+1)^n$ y $v^{(n)}(1)=n!\,2^n$, de modo que $w/(2^nn!)$ vale $1$ en $x=1$.
 
 ∎
 
@@ -4338,7 +4338,7 @@ $$
 \frac{d}{dx}\big[x^{-\nu}J_\nu\big]=\sum_{m\ge1}\frac{(-1)^m\,2m\,x^{2m-1}}{2^{2m+\nu}\,m!\,\Gamma(m+\nu+1)}=-\sum_{k\ge0}\frac{(-1)^k\,x^{2k+1}}{2^{2k+\nu+1}\,k!\,\Gamma(k+\nu+2)}=-x^{-\nu}J_{\nu+1}.
 $$
 
-Al desarrollar el producto en cada identidad, $\nu x^{\nu-1}J_\nu+x^\nu J_\nu'=x^\nu J_{\nu-1}$ y $-\nu x^{-\nu-1}J_\nu+x^{-\nu}J_\nu'=-x^{-\nu}J_{\nu+1}$, se obtienen $J_\nu'=J_{\nu-1}-\frac\nu xJ_\nu$ y $J_\nu'=-J_{\nu+1}+\frac\nu xJ_\nu$; sumar y restar da las otras dos. Con $\nu=0$, la segunda identidad da $J_0'=-J_1$. $\blacksquare$
+Al desarrollar el producto en cada identidad, $\nu x^{\nu-1}J_\nu+x^\nu J_\nu'=x^\nu J_{\nu-1}$ y $-\nu x^{-\nu-1}J_\nu+x^{-\nu}J_\nu'=-x^{-\nu}J_{\nu+1}$, se obtienen $J_\nu'=J_{\nu-1}-\frac\nu xJ_\nu$ y $J_\nu'=-J_{\nu+1}+\frac\nu xJ_\nu$; sumar y restar da las otras dos. Con $\nu=0$, la segunda identidad da $J_0'=-J_1$.
 
 ∎
 
@@ -4360,11 +4360,11 @@ $$
 
 Se integra de $0$ a $1$. En $x=0$ el corchete vale $0$ (es $x$ por algo acotado). En $x=1$ vale $u'(1)v(1)-u(1)v'(1)$, y con $\alpha$ y $\beta$ ceros de $J_0$ es $u(1)=J_0(\alpha)=0$ y $v(1)=J_0(\beta)=0$. Así $(\beta^2-\alpha^2)\int_0^1xuv\,dx=0$, y para $\alpha\ne\beta$ la integral es $0$.
 
-Para la norma, con $\alpha$ un cero de $J_0$ y $u=J_0(\alpha x)$: $\dfrac{d}{dx}\big[(xu')^2\big]=2xu'\,(xu')'=-2\alpha^2x^2uu'=-\alpha^2x^2(u^2)'$. Se integra de $0$ a $1$ y se integra por partes el lado derecho: $u'(1)^2=-\alpha^2\big[x^2u^2\big]_0^1+2\alpha^2\int_0^1xu^2dx=2\alpha^2\int_0^1xu^2dx$, porque $u(1)=0$. Como $u'(1)=\alpha J_0'(\alpha)=-\alpha J_1(\alpha)$ por [Teorema 8.14](https://aaramirez.github.io/mate-ecuaciones-diferenciales/08-frobenius-y-funciones-especiales.html#ed08-rec-bessel), resulta $\int_0^1xu^2dx=\tfrac12J_1(\alpha)^2$. $\blacksquare$
+Para la norma, con $\alpha$ un cero de $J_0$ y $u=J_0(\alpha x)$: $\dfrac{d}{dx}\big[(xu')^2\big]=2xu'\,(xu')'=-2\alpha^2x^2uu'=-\alpha^2x^2(u^2)'$. Se integra de $0$ a $1$ y se integra por partes el lado derecho: $u'(1)^2=-\alpha^2\big[x^2u^2\big]_0^1+2\alpha^2\int_0^1xu^2dx=2\alpha^2\int_0^1xu^2dx$, porque $u(1)=0$. Como $u'(1)=\alpha J_0'(\alpha)=-\alpha J_1(\alpha)$ por [Teorema 8.14](https://aaramirez.github.io/mate-ecuaciones-diferenciales/08-frobenius-y-funciones-especiales.html#ed08-rec-bessel), resulta $\int_0^1xu^2dx=\tfrac12J_1(\alpha)^2$.
 
 ∎
 
-Con ello una función $f$ en $[0,1]$ se desarrolla en una **serie de Fourier-Bessel** (*Fourier-Bessel series*, una suma de modos), $f(x)=\sum c_kJ_0(\alpha_kx)$ con $c_k=\dfrac{2}{J_1(\alpha_k)^2}\displaystyle\int_0^1xf(x)J_0(\alpha_kx)\,dx$ (que la serie converja a $f$ es el teorema de Sturm-Liouville, de [Ecuaciones en derivadas parciales](https://aaramirez.github.io/mate-ecuaciones-en-derivadas-parciales/temario.html)). Es la forma de escribir cualquier golpe inicial sobre el tambor como suma de sus modos.
+Con ello una función $f$ en $[0,1]$ se desarrolla en una **serie de Fourier-Bessel** (*Fourier-Bessel series*, una suma de modos), $f(x)=\sum c_kJ_0(\alpha_kx)$ con $c_k=\dfrac{2}{J_1(\alpha_k)^2}\displaystyle\int_0^1xf(x)J_0(\alpha_kx)\,dx$ (que la serie converja a $f$ es el teorema de Sturm-Liouville, de [Ecuaciones en derivadas parciales](https://aaramirez.github.io/mate-ecuaciones-en-derivadas-parciales/10-sturm-liouville.html)). Es la forma de escribir cualquier golpe inicial sobre el tambor como suma de sus modos.
 
 ## Clasificación por singularidades: la ecuación hipergeométrica y sus casos (Gegenbauer, Legendre)
 
@@ -4396,7 +4396,7 @@ Los casos se comprueban sustituyendo. Con $b=c$ la serie [(8.9)](https://aaramir
 
 **Proposición 8.18** (Legendre y Gegenbauer como hipergeométricas). Con $z=1-2x$, es $y(x)=F\big(-n,\,n+2\lambda;\,\lambda+\tfrac12;\,\tfrac{1-z}2\big)$ solución de $(1-z^2)\,\dfrac{d^2y}{dz^2}-(2\lambda+1)\,z\,\dfrac{dy}{dz}+n(n+2\lambda)\,y=0$, la ecuación de los **polinomios de Gegenbauer** $C_n^{(\lambda)}$. Con $\lambda=\tfrac12$ es la de Legendre, y $P_n(z)=F\big(-n,n+1;1;\tfrac{1-z}2\big)$.
 
-**Demostración · [Proposición 8.18](https://aaramirez.github.io/mate-ecuaciones-diferenciales/08-frobenius-y-funciones-especiales.html#ed08-gegenbauer).** Con $x=\tfrac{1-z}2$ se tiene $\dfrac{d}{dx}=-2\dfrac d{dz}$ y $x(1-x)=\dfrac{1-z^2}4$. Para [(8.8)](https://aaramirez.github.io/mate-ecuaciones-diferenciales/08-frobenius-y-funciones-especiales.html#eq:ed08-hiper) con $a=-n$, $b=n+2\lambda$, $c=\lambda+\tfrac12$ (de modo que $a+b+1=2\lambda+1$): $x(1-x)y_{xx}=(1-z^2)y_{zz}$; $c-(2\lambda+1)x=\lambda+\tfrac12-(2\lambda+1)\tfrac{1-z}2=\tfrac{(2\lambda+1)z}2$, y por tanto $[\ ]y_x=-(2\lambda+1)z\,y_z$; $-ab=n(n+2\lambda)$. La ecuación queda la del enunciado. Con $\lambda=\tfrac12$ es $(1-z^2)y''-2zy'+n(n+1)y=0$, y $F(-n,n+1;1;0)=1=P_n(1)$ identifica al polinomio $F(-n,n+1;1;\tfrac{1-z}2)$ con $P_n$. $\blacksquare$
+**Demostración · [Proposición 8.18](https://aaramirez.github.io/mate-ecuaciones-diferenciales/08-frobenius-y-funciones-especiales.html#ed08-gegenbauer).** Con $x=\tfrac{1-z}2$ se tiene $\dfrac{d}{dx}=-2\dfrac d{dz}$ y $x(1-x)=\dfrac{1-z^2}4$. Para [(8.8)](https://aaramirez.github.io/mate-ecuaciones-diferenciales/08-frobenius-y-funciones-especiales.html#eq:ed08-hiper) con $a=-n$, $b=n+2\lambda$, $c=\lambda+\tfrac12$ (de modo que $a+b+1=2\lambda+1$): $x(1-x)y_{xx}=(1-z^2)y_{zz}$; $c-(2\lambda+1)x=\lambda+\tfrac12-(2\lambda+1)\tfrac{1-z}2=\tfrac{(2\lambda+1)z}2$, y por tanto $[\ ]y_x=-(2\lambda+1)z\,y_z$; $-ab=n(n+2\lambda)$. La ecuación queda la del enunciado. Con $\lambda=\tfrac12$ es $(1-z^2)y''-2zy'+n(n+1)y=0$, y $F(-n,n+1;1;0)=1=P_n(1)$ identifica al polinomio $F(-n,n+1;1;\tfrac{1-z}2)$ con $P_n$.
 
 ∎
 
@@ -4442,7 +4442,7 @@ $$
 y(x)=\sum_{n=0}^{N-1}(-1)^nn!\,x^{n+1}+(-1)^Nx^{N+1}\int_0^\infty\frac{s^Ne^{-s}}{1+xs}\,ds .
 $$
 
-Como $1+xs\ge1$ para $x>0$, la última integral vale a lo más $N!$. $\blacksquare$
+Como $1+xs\ge1$ para $x>0$, la última integral vale a lo más $N!$.
 
 ∎
 
@@ -4713,7 +4713,7 @@ $$
 \varphi(x)=y_0+\int_{x_0}^{x}f\bigl(s,\varphi(s)\bigr)\,ds\qquad\text{para todo }x\in I.\tag{9.2}
 $$
 
-**Demostración · [Lema 9.2](https://aaramirez.github.io/mate-ecuaciones-diferenciales/09-existencia-y-unicidad.html#ed09-integral).** ($\Rightarrow$) Si $\varphi$ es derivable con $\varphi'(s)=f(s,\varphi(s))$, esa derivada es continua, por ser composición de continuas. El teorema fundamental del cálculo da $\varphi(x)-\varphi(x_0)=\int_{x_0}^x\varphi'(s)\,ds$, y $\varphi(x_0)=y_0$. ($\Leftarrow$) La función $s\mapsto f(s,\varphi(s))$ es continua, así que $x\mapsto\int_{x_0}^xf(s,\varphi(s))\,ds$ es derivable con derivada $f(x,\varphi(x))$ (teorema fundamental). Por [(9.2)](https://aaramirez.github.io/mate-ecuaciones-diferenciales/09-existencia-y-unicidad.html#eq:ed09-integral), $\varphi'(x)=f(x,\varphi(x))$, y en $x=x_0$ la integral es nula, luego $\varphi(x_0)=y_0$. $\blacksquare$
+**Demostración · [Lema 9.2](https://aaramirez.github.io/mate-ecuaciones-diferenciales/09-existencia-y-unicidad.html#ed09-integral).** ($\Rightarrow$) Si $\varphi$ es derivable con $\varphi'(s)=f(s,\varphi(s))$, esa derivada es continua, por ser composición de continuas. El teorema fundamental del cálculo da $\varphi(x)-\varphi(x_0)=\int_{x_0}^x\varphi'(s)\,ds$, y $\varphi(x_0)=y_0$. ($\Leftarrow$) La función $s\mapsto f(s,\varphi(s))$ es continua, así que $x\mapsto\int_{x_0}^xf(s,\varphi(s))\,ds$ es derivable con derivada $f(x,\varphi(x))$ (teorema fundamental). Por [(9.2)](https://aaramirez.github.io/mate-ecuaciones-diferenciales/09-existencia-y-unicidad.html#eq:ed09-integral), $\varphi'(x)=f(x,\varphi(x))$, y en $x=x_0$ la integral es nula, luego $\varphi(x_0)=y_0$.
 
 ∎
 
@@ -4737,7 +4737,7 @@ Solo se pide algo sobre $y$: en $x$ basta la continuidad. La condición se compr
 
 **Proposición 9.4** (derivada continua implica Lipschitz). Si $R$ es un rectángulo cerrado y $\partial f/\partial y$ existe y es continua en $R$, entonces $f$ es de Lipschitz en $y$ en $R$ con $L=\max_R\lvert\partial f/\partial y\rvert$.
 
-**Demostración · [Proposición 9.4](https://aaramirez.github.io/mate-ecuaciones-diferenciales/09-existencia-y-unicidad.html#ed09-lip-derivada).** Un máximo de una función continua en un conjunto cerrado y acotado (un **compacto**, *compact set*) existe, así que $L$ es finita. Dados $(x,y_1),(x,y_2)\in R$, el segmento que los une en la vertical está en $R$ y el teorema del valor medio en la variable $y$ da un $\xi$ entre $y_1$ e $y_2$ con $f(x,y_1)-f(x,y_2)=\frac{\partial f}{\partial y}(x,\xi)(y_1-y_2)$. Tomando valores absolutos, $\lvert\cdot\rvert\le L\lvert y_1-y_2\rvert$. $\blacksquare$
+**Demostración · [Proposición 9.4](https://aaramirez.github.io/mate-ecuaciones-diferenciales/09-existencia-y-unicidad.html#ed09-lip-derivada).** Un máximo de una función continua en un conjunto cerrado y acotado (un **compacto**, *compact set*) existe, así que $L$ es finita. Dados $(x,y_1),(x,y_2)\in R$, el segmento que los une en la vertical está en $R$ y el teorema del valor medio en la variable $y$ da un $\xi$ entre $y_1$ e $y_2$ con $f(x,y_1)-f(x,y_2)=\frac{\partial f}{\partial y}(x,\xi)(y_1-y_2)$. Tomando valores absolutos, $\lvert\cdot\rvert\le L\lvert y_1-y_2\rvert$.
 
 ∎
 
@@ -4838,7 +4838,7 @@ $$
 \lvert\varphi(x)-\psi(x)\rvert\le m\,\frac{\bigl(L(x-x_0)\bigr)^k}{k!}\qquad\text{para todo }k,
 $$
 
-pues si vale para $k$, integrando se obtiene la de $k+1$. Cuando $k\to\infty$ el lado derecho tiende a $0$ (es el término general de la serie de $e^{L(x-x_0)}$), luego $\varphi=\psi$. El lado izquierdo de $x_0$ es igual. $\blacksquare$
+pues si vale para $k$, integrando se obtiene la de $k+1$. Cuando $k\to\infty$ el lado derecho tiende a $0$ (es el término general de la serie de $e^{L(x-x_0)}$), luego $\varphi=\psi$. El lado izquierdo de $x_0$ es igual.
 
 ∎
 
@@ -4852,7 +4852,7 @@ Tres comentarios cierran la demostración.
 
 **Corolario 9.13** (el enunciado del capítulo 1). Si $f$ y $\partial f/\partial y$ son continuas en un abierto $D$ y $(x_0,y_0)\in D$, existe $h>0$ y una única solución del PVI en $(x_0-h,x_0+h)$.
 
-**Demostración · [Corolario 9.13](https://aaramirez.github.io/mate-ecuaciones-diferenciales/09-existencia-y-unicidad.html#ed09-cor-cap1).** Se toma un rectángulo $R\subset D$ centrado en $(x_0,y_0)$. Por la [Proposición 9.4](https://aaramirez.github.io/mate-ecuaciones-diferenciales/09-existencia-y-unicidad.html#ed09-lip-derivada), $f$ es de Lipschitz en $y$ en $R$. El [Teorema 9.9](https://aaramirez.github.io/mate-ecuaciones-diferenciales/09-existencia-y-unicidad.html#ed09-picard) da la solución en $[x_0-h,x_0+h]$, y su restricción al intervalo abierto es la del enunciado. $\blacksquare$
+**Demostración · [Corolario 9.13](https://aaramirez.github.io/mate-ecuaciones-diferenciales/09-existencia-y-unicidad.html#ed09-cor-cap1).** Se toma un rectángulo $R\subset D$ centrado en $(x_0,y_0)$. Por la [Proposición 9.4](https://aaramirez.github.io/mate-ecuaciones-diferenciales/09-existencia-y-unicidad.html#ed09-lip-derivada), $f$ es de Lipschitz en $y$ en $R$. El [Teorema 9.9](https://aaramirez.github.io/mate-ecuaciones-diferenciales/09-existencia-y-unicidad.html#ed09-picard) da la solución en $[x_0-h,x_0+h]$, y su restricción al intervalo abierto es la del enunciado.
 
 ∎
 
@@ -4868,7 +4868,7 @@ $$
 
 Entonces $u(x)\le A\,e^{L(x-x_0)}$ en $[x_0,x_1]$.
 
-**Demostración · [Lema 9.14](https://aaramirez.github.io/mate-ecuaciones-diferenciales/09-existencia-y-unicidad.html#ed09-gronwall).** Sea $U(x)=A+L\int_{x_0}^xu\,ds$, derivable con $U'=Lu$. La hipótesis dice $u\le U$, y como $L\ge0$, $U'=Lu\le LU$. Entonces $\bigl(e^{-L(x-x_0)}U\bigr)'=e^{-L(x-x_0)}(U'-LU)\le0$: la función es decreciente y vale $U(x_0)=A$ en $x_0$, así que $U(x)\le Ae^{L(x-x_0)}$. Por último, $u\le U$. $\blacksquare$
+**Demostración · [Lema 9.14](https://aaramirez.github.io/mate-ecuaciones-diferenciales/09-existencia-y-unicidad.html#ed09-gronwall).** Sea $U(x)=A+L\int_{x_0}^xu\,ds$, derivable con $U'=Lu$. La hipótesis dice $u\le U$, y como $L\ge0$, $U'=Lu\le LU$. Entonces $\bigl(e^{-L(x-x_0)}U\bigr)'=e^{-L(x-x_0)}(U'-LU)\le0$: la función es decreciente y vale $U(x_0)=A$ en $x_0$, así que $U(x)\le Ae^{L(x-x_0)}$. Por último, $u\le U$.
 
 ∎
 
@@ -4880,7 +4880,7 @@ $$
 
 En particular, con $g=f$ ($\varepsilon=0$): $\lvert\varphi-\psi\rvert\le\delta e^{L(x-x_0)}$.
 
-**Demostración · [Teorema 9.15](https://aaramirez.github.io/mate-ecuaciones-diferenciales/09-existencia-y-unicidad.html#ed09-dependencia).** Sea $u=\lvert\varphi-\psi\rvert$. Restando las formas integrales, $\varphi'-\psi'=f(x,\varphi)-g(x,\psi)=\bigl[f(x,\varphi)-f(x,\psi)\bigr]+\bigl[f(x,\psi)-g(x,\psi)\bigr]$, de modo que $u(x)\le\delta+\int_{x_0}^x(Lu+\varepsilon)\,ds$. Sea $U(x)=\delta+\varepsilon(x-x_0)+L\int_{x_0}^xu\,ds$; entonces $u\le U$ y $U'=\varepsilon+Lu\le\varepsilon+LU$. Luego $\bigl(e^{-L(x-x_0)}U\bigr)'\le\varepsilon e^{-L(x-x_0)}$, e integrando, $e^{-L(x-x_0)}U(x)\le\delta+\tfrac\varepsilon L\bigl(1-e^{-L(x-x_0)}\bigr)$. Multiplicando por $e^{L(x-x_0)}$ y recordando $u\le U$ se obtiene [(9.6)](https://aaramirez.github.io/mate-ecuaciones-diferenciales/09-existencia-y-unicidad.html#eq:ed09-cota). $\blacksquare$
+**Demostración · [Teorema 9.15](https://aaramirez.github.io/mate-ecuaciones-diferenciales/09-existencia-y-unicidad.html#ed09-dependencia).** Sea $u=\lvert\varphi-\psi\rvert$. Restando las formas integrales, $\varphi'-\psi'=f(x,\varphi)-g(x,\psi)=\bigl[f(x,\varphi)-f(x,\psi)\bigr]+\bigl[f(x,\psi)-g(x,\psi)\bigr]$, de modo que $u(x)\le\delta+\int_{x_0}^x(Lu+\varepsilon)\,ds$. Sea $U(x)=\delta+\varepsilon(x-x_0)+L\int_{x_0}^xu\,ds$; entonces $u\le U$ y $U'=\varepsilon+Lu\le\varepsilon+LU$. Luego $\bigl(e^{-L(x-x_0)}U\bigr)'\le\varepsilon e^{-L(x-x_0)}$, e integrando, $e^{-L(x-x_0)}U(x)\le\delta+\tfrac\varepsilon L\bigl(1-e^{-L(x-x_0)}\bigr)$. Multiplicando por $e^{L(x-x_0)}$ y recordando $u\le U$ se obtiene [(9.6)](https://aaramirez.github.io/mate-ecuaciones-diferenciales/09-existencia-y-unicidad.html#eq:ed09-cota).
 
 ∎
 
@@ -4914,13 +4914,13 @@ En esta sección $D\subset\mathbb R^2$ es abierto y $f$ es continua y localmente
 
 (b) Sea $(\alpha,\beta)$ la unión de los dominios de todas las soluciones del PVI (todos contienen a $x_0$, así que la unión es un intervalo). Por (a), las soluciones definen una sola función $\varphi$ en él, que es solución y máxima. El intervalo es abierto: si $\beta$ perteneciera al dominio, $(\beta,\varphi(\beta))\in D$ y el [Teorema 9.9](https://aaramirez.github.io/mate-ecuaciones-diferenciales/09-existencia-y-unicidad.html#ed09-picard) daría una solución por ese punto en $[\beta-\eta,\beta+\eta]$; por (a) coincide con $\varphi$ a la izquierda y la extiende, lo que contradice que $\varphi$ sea máxima.
 
-(c) Supón $\beta<\infty$ y que la gráfica sobre $[x_0,\beta)$ está en un compacto $K\subset D$. Con $M=\max_K\lvert f\rvert$, $\lvert\varphi'\rvert\le M$, así que $\varphi$ es lipschitziana y existe $y_\beta=\lim_{x\to\beta^-}\varphi(x)$. El punto $(\beta,y_\beta)$ es de $K\subset D$ ($K$ es cerrado). Con $\varphi(\beta):=y_\beta$, la forma integral vale hasta $\beta$ por continuidad, y $\varphi$ es solución en $[x_0,\beta]$: contradice (b). $\blacksquare$
+(c) Supón $\beta<\infty$ y que la gráfica sobre $[x_0,\beta)$ está en un compacto $K\subset D$. Con $M=\max_K\lvert f\rvert$, $\lvert\varphi'\rvert\le M$, así que $\varphi$ es lipschitziana y existe $y_\beta=\lim_{x\to\beta^-}\varphi(x)$. El punto $(\beta,y_\beta)$ es de $K\subset D$ ($K$ es cerrado). Con $\varphi(\beta):=y_\beta$, la forma integral vale hasta $\beta$ por continuidad, y $\varphi$ es solución en $[x_0,\beta]$: contradice (b).
 
 ∎
 
 **Corolario 9.17** (una solución acotada se prolonga). Sea $f$ continua y localmente de Lipschitz en $y$ en $I\times\mathbb R$, con $I$ un intervalo abierto, y $\varphi$ la solución máxima en $(\alpha,\beta)$. Si $\beta<\sup I$, entonces $\varphi$ no está acotada en $[x_0,\beta)$.
 
-**Demostración · [Corolario 9.17](https://aaramirez.github.io/mate-ecuaciones-diferenciales/09-existencia-y-unicidad.html#ed09-cor-acotada).** Si $\lvert\varphi\rvert\le B$ en $[x_0,\beta)$, la gráfica estaría en $[x_0,\beta]\times[-B,B]$, un compacto de $I\times\mathbb R$ porque $\beta<\sup I$. Es imposible por el inciso (c) del [Teorema 9.16](https://aaramirez.github.io/mate-ecuaciones-diferenciales/09-existencia-y-unicidad.html#ed09-prolongacion). $\blacksquare$
+**Demostración · [Corolario 9.17](https://aaramirez.github.io/mate-ecuaciones-diferenciales/09-existencia-y-unicidad.html#ed09-cor-acotada).** Si $\lvert\varphi\rvert\le B$ en $[x_0,\beta)$, la gráfica estaría en $[x_0,\beta]\times[-B,B]$, un compacto de $I\times\mathbb R$ porque $\beta<\sup I$. Es imposible por el inciso (c) del [Teorema 9.16](https://aaramirez.github.io/mate-ecuaciones-diferenciales/09-existencia-y-unicidad.html#ed09-prolongacion).
 
 ∎
 
@@ -4928,7 +4928,7 @@ Es el resultado que usó el [cap. 3](https://aaramirez.github.io/mate-ecuaciones
 
 **Corolario 9.18** (crecimiento a lo más lineal: solución global). Si además $\lvert f(x,y)\rvert\le A(x)\lvert y\rvert+B(x)$ con $A,B$ continuas en $I$, toda solución máxima está definida en todo $I$.
 
-**Demostración · [Corolario 9.18](https://aaramirez.github.io/mate-ecuaciones-diferenciales/09-existencia-y-unicidad.html#ed09-cor-lineal).** Supón $\beta<\sup I$. En el compacto $[x_0,\beta]\subset I$ se tiene $A\le A_0$ y $B\le B_0$. De la forma integral, $\lvert\varphi(x)\rvert\le\lvert y_0\rvert+\int_{x_0}^x(A_0\lvert\varphi\rvert+B_0)\,ds\le C+A_0\int_{x_0}^x\lvert\varphi\rvert\,ds$, con $C=\lvert y_0\rvert+B_0(\beta-x_0)$. Por Gronwall ([Lema 9.14](https://aaramirez.github.io/mate-ecuaciones-diferenciales/09-existencia-y-unicidad.html#ed09-gronwall)), $\lvert\varphi\rvert\le Ce^{A_0(\beta-x_0)}$ en $[x_0,\beta)$: acotada, lo que contradice el [Corolario 9.17](https://aaramirez.github.io/mate-ecuaciones-diferenciales/09-existencia-y-unicidad.html#ed09-cor-acotada). Con $\alpha$ se razona igual. $\blacksquare$
+**Demostración · [Corolario 9.18](https://aaramirez.github.io/mate-ecuaciones-diferenciales/09-existencia-y-unicidad.html#ed09-cor-lineal).** Supón $\beta<\sup I$. En el compacto $[x_0,\beta]\subset I$ se tiene $A\le A_0$ y $B\le B_0$. De la forma integral, $\lvert\varphi(x)\rvert\le\lvert y_0\rvert+\int_{x_0}^x(A_0\lvert\varphi\rvert+B_0)\,ds\le C+A_0\int_{x_0}^x\lvert\varphi\rvert\,ds$, con $C=\lvert y_0\rvert+B_0(\beta-x_0)$. Por Gronwall ([Lema 9.14](https://aaramirez.github.io/mate-ecuaciones-diferenciales/09-existencia-y-unicidad.html#ed09-gronwall)), $\lvert\varphi\rvert\le Ce^{A_0(\beta-x_0)}$ en $[x_0,\beta)$: acotada, lo que contradice el [Corolario 9.17](https://aaramirez.github.io/mate-ecuaciones-diferenciales/09-existencia-y-unicidad.html#ed09-cor-acotada). Con $\alpha$ se razona igual.
 
 ∎
 
@@ -4936,7 +4936,7 @@ Con esto se demuestra el teorema que el [cap. 4](https://aaramirez.github.io/mat
 
 **Teorema 9.19** (existencia y unicidad para las lineales de orden n). Sean $p_1,\dots,p_n$ y $g$ continuas en un intervalo $I$, $x_0\in I$ y $b_0,\dots,b_{n-1}$ números cualesquiera. El PVI $y^{(n)}+p_1y^{(n-1)}+\dots+p_ny=g$, $y^{(j)}(x_0)=b_j$, tiene una única solución, y está definida en **todo** $I$.
 
-**Demostración · [Teorema 9.19](https://aaramirez.github.io/mate-ecuaciones-diferenciales/09-existencia-y-unicidad.html#ed09-lineales).** El sistema asociado tiene $\mathbf f(x,\mathbf y)=A(x)\mathbf y+\mathbf g(x)$ con $A$ y $\mathbf g$ continuas, así que $\mathbf f$ es continua y, por ser lineal en $\mathbf y$, de Lipschitz en $\mathbf y$ en cada compacto, con $L=\max\lVert A(x)\rVert$. Cumple la cota del [Corolario 9.18](https://aaramirez.github.io/mate-ecuaciones-diferenciales/09-existencia-y-unicidad.html#ed09-cor-lineal) con $A(x)=\lVert A(x)\rVert$ y $B=\lvert\mathbf g\rvert$. Las demostraciones del [Teorema 9.16](https://aaramirez.github.io/mate-ecuaciones-diferenciales/09-existencia-y-unicidad.html#ed09-prolongacion) y de sus corolarios valen para vectores por la misma razón que la del teorema ([Observación 9.12](https://aaramirez.github.io/mate-ecuaciones-diferenciales/09-existencia-y-unicidad.html#ed09-sistemas)). Por el [Teorema 9.16](https://aaramirez.github.io/mate-ecuaciones-diferenciales/09-existencia-y-unicidad.html#ed09-prolongacion) hay una única solución máxima, y por el corolario su dominio es $I$. $\blacksquare$
+**Demostración · [Teorema 9.19](https://aaramirez.github.io/mate-ecuaciones-diferenciales/09-existencia-y-unicidad.html#ed09-lineales).** El sistema asociado tiene $\mathbf f(x,\mathbf y)=A(x)\mathbf y+\mathbf g(x)$ con $A$ y $\mathbf g$ continuas, así que $\mathbf f$ es continua y, por ser lineal en $\mathbf y$, de Lipschitz en $\mathbf y$ en cada compacto, con $L=\max\lVert A(x)\rVert$. Cumple la cota del [Corolario 9.18](https://aaramirez.github.io/mate-ecuaciones-diferenciales/09-existencia-y-unicidad.html#ed09-cor-lineal) con $A(x)=\lVert A(x)\rVert$ y $B=\lvert\mathbf g\rvert$. Las demostraciones del [Teorema 9.16](https://aaramirez.github.io/mate-ecuaciones-diferenciales/09-existencia-y-unicidad.html#ed09-prolongacion) y de sus corolarios valen para vectores por la misma razón que la del teorema ([Observación 9.12](https://aaramirez.github.io/mate-ecuaciones-diferenciales/09-existencia-y-unicidad.html#ed09-sistemas)). Por el [Teorema 9.16](https://aaramirez.github.io/mate-ecuaciones-diferenciales/09-existencia-y-unicidad.html#ed09-prolongacion) hay una única solución máxima, y por el corolario su dominio es $I$.
 
 ∎
 
@@ -4944,7 +4944,7 @@ Con esto se demuestra el teorema que el [cap. 4](https://aaramirez.github.io/mat
 
 **Proposición 9.20** (criterio de explosión para y' = f(y)). Sea $f$ continua y localmente de Lipschitz en $\mathbb R$, con $f>0$ en $[y_0,\infty)$. La solución máxima de $y'=f(y)$, $y(0)=y_0$, explota hacia la derecha en un tiempo finito si y solo si $\int_{y_0}^\infty\frac{dy}{f(y)}<\infty$, y entonces explota exactamente en $x=\int_{y_0}^\infty\frac{dy}{f(y)}$.
 
-**Demostración · [Proposición 9.20](https://aaramirez.github.io/mate-ecuaciones-diferenciales/09-existencia-y-unicidad.html#ed09-explosion).** Como $\varphi'=f(\varphi)>0$ mientras $\varphi\ge y_0$, la solución es creciente. Sea $G(y)=\int_{y_0}^y ds/f(s)$, con $G'=1/f>0$. Entonces $\frac d{dx}G(\varphi(x))=\varphi'/f(\varphi)=1$ y $G(\varphi(x))=x$ en $[0,\beta)$. Si $\beta=\infty$, $\varphi$ crece y tiene un límite $\ell$, finito o infinito. Si $\ell<\infty$, $x=G(\varphi(x))\le G(\ell)<\infty$ para todo $x$, absurdo; luego $\varphi\to\infty$ y $x=G(\varphi(x))\to G(\infty)$, es decir, $G(\infty)=\infty$. Así, si $G(\infty)<\infty$, necesariamente $\beta<\infty$. Si $\beta<\infty$, por el [Corolario 9.17](https://aaramirez.github.io/mate-ecuaciones-diferenciales/09-existencia-y-unicidad.html#ed09-cor-acotada) $\varphi$ no está acotada, y creciente, $\varphi\to\infty$ cuando $x\to\beta$; entonces $\beta=\lim G(\varphi(x))=G(\infty)$, que es finito. Ambas implicaciones dan el enunciado. $\blacksquare$
+**Demostración · [Proposición 9.20](https://aaramirez.github.io/mate-ecuaciones-diferenciales/09-existencia-y-unicidad.html#ed09-explosion).** Como $\varphi'=f(\varphi)>0$ mientras $\varphi\ge y_0$, la solución es creciente. Sea $G(y)=\int_{y_0}^y ds/f(s)$, con $G'=1/f>0$. Entonces $\frac d{dx}G(\varphi(x))=\varphi'/f(\varphi)=1$ y $G(\varphi(x))=x$ en $[0,\beta)$. Si $\beta=\infty$, $\varphi$ crece y tiene un límite $\ell$, finito o infinito. Si $\ell<\infty$, $x=G(\varphi(x))\le G(\ell)<\infty$ para todo $x$, absurdo; luego $\varphi\to\infty$ y $x=G(\varphi(x))\to G(\infty)$, es decir, $G(\infty)=\infty$. Así, si $G(\infty)<\infty$, necesariamente $\beta<\infty$. Si $\beta<\infty$, por el [Corolario 9.17](https://aaramirez.github.io/mate-ecuaciones-diferenciales/09-existencia-y-unicidad.html#ed09-cor-acotada) $\varphi$ no está acotada, y creciente, $\varphi\to\infty$ cuando $x\to\beta$; entonces $\beta=\lim G(\varphi(x))=G(\infty)$, que es finito. Ambas implicaciones dan el enunciado.
 
 ∎
 
@@ -4982,7 +4982,7 @@ es solución de $y'=\sqrt{\lvert y\rvert}$, $y(0)=0$ en todo $\mathbb R$, y no h
 
 **Demostración · [Teorema 9.21](https://aaramirez.github.io/mate-ecuaciones-diferenciales/09-existencia-y-unicidad.html#ed09-no-unicidad).** *Son soluciones.* Para $x>b$, $\varphi=\tfrac14(x-b)^2$, $\varphi'=\tfrac12(x-b)=\sqrt\varphi$. Para $x<a$, $\varphi=-\tfrac14(x-a)^2$, $\varphi'=-\tfrac12(x-a)=\tfrac12\lvert x-a\rvert=\sqrt{\lvert\varphi\rvert}$. En $[a,b]$ es $0=\sqrt0$. En $x=b$ las dos derivadas laterales valen $0$, y lo mismo en $x=a$: $\varphi$ es derivable.
 
-*No hay otras.* Sea $\varphi$ una solución con $\varphi(0)=0$. Si $\varphi(x_1)>0$, sea $(c,d)$ la componente de $\{\varphi>0\}$ que contiene a $x_1$. Ahí $\varphi'=\sqrt\varphi>0$ y $\frac d{dx}\bigl(2\sqrt\varphi\bigr)=\varphi'/\sqrt\varphi=1$, luego $2\sqrt\varphi=x-c'$ y $\varphi=\tfrac14(x-c')^2$ con $c'$ constante; como $\varphi(c)=0$, $c'=c$. El extremo $c$ es finito (si no, $2\sqrt\varphi\ge0$ no podría igualar a $x-c'$ cuando $x\to-\infty$) y $\varphi(c)=0$. Como $\varphi$ crece en $(c,d)$ no vuelve a $0$: $d=\infty$. Así $\{\varphi>0\}$ es de la forma $(b,\infty)$ con $b\ge0$ (porque $\varphi(0)=0$). Simétricamente, $\{\varphi<0\}=(-\infty,a)$ con $a\le0$. En el resto, $\varphi=0$. Es $\varphi_{a,b}$. $\blacksquare$
+*No hay otras.* Sea $\varphi$ una solución con $\varphi(0)=0$. Si $\varphi(x_1)>0$, sea $(c,d)$ la componente de $\{\varphi>0\}$ que contiene a $x_1$. Ahí $\varphi'=\sqrt\varphi>0$ y $\frac d{dx}\bigl(2\sqrt\varphi\bigr)=\varphi'/\sqrt\varphi=1$, luego $2\sqrt\varphi=x-c'$ y $\varphi=\tfrac14(x-c')^2$ con $c'$ constante; como $\varphi(c)=0$, $c'=c$. El extremo $c$ es finito (si no, $2\sqrt\varphi\ge0$ no podría igualar a $x-c'$ cuando $x\to-\infty$) y $\varphi(c)=0$. Como $\varphi$ crece en $(c,d)$ no vuelve a $0$: $d=\infty$. Así $\{\varphi>0\}$ es de la forma $(b,\infty)$ con $b\ge0$ (porque $\varphi(0)=0$). Simétricamente, $\{\varphi<0\}=(-\infty,a)$ con $a\le0$. En el resto, $\varphi=0$. Es $\varphi_{a,b}$.
 
 ∎
 
@@ -5265,7 +5265,7 @@ $$
 
 Recíprocamente, la primera componente de toda solución del sistema resuelve la ecuación. $C$ se llama **matriz compañera** (*companion matrix*).
 
-**Demostración · [Teorema 10.4](https://aaramirez.github.io/mate-ecuaciones-diferenciales/10-sistemas-lineales.html#ed10-reduccion).** Las primeras $n-1$ filas dicen $x_k'=x_{k+1}$; la última, $x_n'=-a_nx_1-\dots-a_1x_n+g$. Si $y$ resuelve la ecuación y $x_k=y^{(k-1)}$, entonces $x_k'=y^{(k)}=x_{k+1}$ para $k<n$ y la última fila es la ecuación misma. Al revés, si $\mathbf x$ resuelve el sistema, las primeras filas dan $x_2=x_1'$, $x_3=x_2'=x_1''$, …, $x_n=x_1^{(n-1)}$, y la última fila queda $x_1^{(n)}+a_1x_1^{(n-1)}+\dots+a_nx_1=g$. $\blacksquare$
+**Demostración · [Teorema 10.4](https://aaramirez.github.io/mate-ecuaciones-diferenciales/10-sistemas-lineales.html#ed10-reduccion).** Las primeras $n-1$ filas dicen $x_k'=x_{k+1}$; la última, $x_n'=-a_nx_1-\dots-a_1x_n+g$. Si $y$ resuelve la ecuación y $x_k=y^{(k-1)}$, entonces $x_k'=y^{(k)}=x_{k+1}$ para $k<n$ y la última fila es la ecuación misma. Al revés, si $\mathbf x$ resuelve el sistema, las primeras filas dan $x_2=x_1'$, $x_3=x_2'=x_1''$, …, $x_n=x_1^{(n-1)}$, y la última fila queda $x_1^{(n)}+a_1x_1^{(n-1)}+\dots+a_nx_1=g$.
 
 ∎
 
@@ -5281,7 +5281,7 @@ Cuando $c=1$, los valores propios de esta matriz son $-0{,}5\pm1{,}936492\,i$, l
 
 **Lema 10.5** (el polinomio característico de la compañera). Para la matriz $C$ de [(10.2)](https://aaramirez.github.io/mate-ecuaciones-diferenciales/10-sistemas-lineales.html#eq:ed10-companera), $\det(\lambda I-C)=P(\lambda)=\lambda^n+a_1\lambda^{n-1}+\dots+a_n$: sus valores propios son las raíces del polinomio característico de la ecuación. Para cada raíz $\lambda$, $(1,\lambda,\dots,\lambda^{n-1})$ es un vector propio.
 
-**Demostración · [Lema 10.5](https://aaramirez.github.io/mate-ecuaciones-diferenciales/10-sistemas-lineales.html#ed10-poly).** Sea $\mathbf v(\lambda)=(1,\lambda,\dots,\lambda^{n-1})^{\mathsf T}$. Las primeras $n-1$ filas de $(\lambda I-C)\mathbf v$ son $\lambda\lambda^{k-1}-\lambda^k=0$; la última es $a_n+a_{n-1}\lambda+\dots+(\lambda+a_1)\lambda^{n-1}=P(\lambda)$. Es decir, $(\lambda I-C)\mathbf v(\lambda)=(0,\dots,0,P(\lambda))^{\mathsf T}$, lo que da la segunda afirmación. Para el determinante: la columna $j$ de $\lambda I-C$ es $\mathbf c_j$, y $\mathbf c_1+\lambda\mathbf c_2+\dots+\lambda^{n-1}\mathbf c_n=(\lambda I-C)\mathbf v(\lambda)$. Reemplazar la columna 1 por esa combinación no cambia el determinante. Queda una columna $(0,\dots,0,P(\lambda))^{\mathsf T}$; desarrollando por ella, $\det=(-1)^{n+1}P(\lambda)\cdot M$, con $M$ el determinante del bloque que queda al quitar la fila $n$ y la columna 1, que es triangular con $-1$ en la diagonal: $M=(-1)^{n-1}$. Luego $\det(\lambda I-C)=P(\lambda)$. $\blacksquare$
+**Demostración · [Lema 10.5](https://aaramirez.github.io/mate-ecuaciones-diferenciales/10-sistemas-lineales.html#ed10-poly).** Sea $\mathbf v(\lambda)=(1,\lambda,\dots,\lambda^{n-1})^{\mathsf T}$. Las primeras $n-1$ filas de $(\lambda I-C)\mathbf v$ son $\lambda\lambda^{k-1}-\lambda^k=0$; la última es $a_n+a_{n-1}\lambda+\dots+(\lambda+a_1)\lambda^{n-1}=P(\lambda)$. Es decir, $(\lambda I-C)\mathbf v(\lambda)=(0,\dots,0,P(\lambda))^{\mathsf T}$, lo que da la segunda afirmación. Para el determinante: la columna $j$ de $\lambda I-C$ es $\mathbf c_j$, y $\mathbf c_1+\lambda\mathbf c_2+\dots+\lambda^{n-1}\mathbf c_n=(\lambda I-C)\mathbf v(\lambda)$. Reemplazar la columna 1 por esa combinación no cambia el determinante. Queda una columna $(0,\dots,0,P(\lambda))^{\mathsf T}$; desarrollando por ella, $\det=(-1)^{n+1}P(\lambda)\cdot M$, con $M$ el determinante del bloque que queda al quitar la fila $n$ y la columna 1, que es triangular con $-1$ en la diagonal: $M=(-1)^{n-1}$. Luego $\det(\lambda I-C)=P(\lambda)$.
 
 ∎
 
@@ -5313,7 +5313,7 @@ A diferencia del caso no lineal, no hay explosión en tiempo finito: las solucio
 
 **Teorema 10.8** (el espacio de soluciones). El conjunto $S$ de soluciones de $\mathbf x'=A(t)\mathbf x$ en $I$ es un espacio vectorial de dimensión $n$.
 
-**Demostración · [Teorema 10.8](https://aaramirez.github.io/mate-ecuaciones-diferenciales/10-sistemas-lineales.html#ed10-espacio).** Si $\mathbf x$ y $\mathbf y$ resuelven la ecuación, $(\alpha\mathbf x+\beta\mathbf y)'=A(\alpha\mathbf x+\beta\mathbf y)$: $S$ es un subespacio del espacio de las funciones. Fijado $t_0\in I$, la aplicación $\mathrm{ev}:S\to\mathbb R^n$, $\mathbf x\mapsto\mathbf x(t_0)$, es lineal. Es inyectiva: si $\mathbf x(t_0)=\mathbf 0$, la solución nula comparte ese dato y la unicidad dice que $\mathbf x\equiv\mathbf 0$. Es sobreyectiva: para cada $\mathbf x_0$, la existencia da una solución. Luego $S\cong\mathbb R^n$. $\blacksquare$
+**Demostración · [Teorema 10.8](https://aaramirez.github.io/mate-ecuaciones-diferenciales/10-sistemas-lineales.html#ed10-espacio).** Si $\mathbf x$ y $\mathbf y$ resuelven la ecuación, $(\alpha\mathbf x+\beta\mathbf y)'=A(\alpha\mathbf x+\beta\mathbf y)$: $S$ es un subespacio del espacio de las funciones. Fijado $t_0\in I$, la aplicación $\mathrm{ev}:S\to\mathbb R^n$, $\mathbf x\mapsto\mathbf x(t_0)$, es lineal. Es inyectiva: si $\mathbf x(t_0)=\mathbf 0$, la solución nula comparte ese dato y la unicidad dice que $\mathbf x\equiv\mathbf 0$. Es sobreyectiva: para cada $\mathbf x_0$, la existencia da una solución. Luego $S\cong\mathbb R^n$.
 
 ∎
 
@@ -5321,7 +5321,7 @@ A diferencia del caso no lineal, no hay explosión en tiempo finito: las solucio
 
 **Proposición 10.10** (criterio de matriz fundamental). Una matriz $\Phi(t)$ de soluciones es fundamental si y solo si $\det\Phi(t_0)\ne0$ en algún $t_0\in I$, y entonces $\det\Phi(t)\ne0$ para **todo** $t\in I$. La solución con dato $\mathbf x(t_0)=\mathbf x_0$ es $\mathbf x(t)=\Phi(t)\Phi(t_0)^{-1}\mathbf x_0$ y toda solución es $\Phi(t)\mathbf c$ para un vector constante $\mathbf c$.
 
-**Demostración · [Proposición 10.10](https://aaramirez.github.io/mate-ecuaciones-diferenciales/10-sistemas-lineales.html#ed10-fund-criterio).** Sea $\mathrm{ev}$ la aplicación de la demostración anterior, que es un isomorfismo. Las columnas $\mathbf x_j$ son independientes en $S$ si y solo si sus imágenes $\mathbf x_j(t_0)$ lo son en $\mathbb R^n$, es decir, si y solo si $\det\Phi(t_0)\ne0$. Como $t_0$ era arbitrario, el criterio vale en cada punto: o el determinante no se anula nunca o se anula siempre. Para la última afirmación, $\Phi(t)\Phi(t_0)^{-1}\mathbf x_0$ es solución (combina columnas) y vale $\mathbf x_0$ en $t_0$; por unicidad es la solución del problema. $\blacksquare$
+**Demostración · [Proposición 10.10](https://aaramirez.github.io/mate-ecuaciones-diferenciales/10-sistemas-lineales.html#ed10-fund-criterio).** Sea $\mathrm{ev}$ la aplicación de la demostración anterior, que es un isomorfismo. Las columnas $\mathbf x_j$ son independientes en $S$ si y solo si sus imágenes $\mathbf x_j(t_0)$ lo son en $\mathbb R^n$, es decir, si y solo si $\det\Phi(t_0)\ne0$. Como $t_0$ era arbitrario, el criterio vale en cada punto: o el determinante no se anula nunca o se anula siempre. Para la última afirmación, $\Phi(t)\Phi(t_0)^{-1}\mathbf x_0$ es solución (combina columnas) y vale $\mathbf x_0$ en $t_0$; por unicidad es la solución del problema.
 
 ∎
 
@@ -5333,7 +5333,7 @@ $$
 \det\Phi(t)=\det\Phi(t_0)\,\exp\!\Big(\int_{t_0}^t\operatorname{tr}A(s)\,ds\Big).\tag{10.4}
 $$
 
-**Demostración · [Teorema 10.11](https://aaramirez.github.io/mate-ecuaciones-diferenciales/10-sistemas-lineales.html#ed10-liouville).** La derivada de un determinante es la suma de los $n$ determinantes que resultan de derivar una fila cada vez. En la fila $i$, $\Phi'$ vale $\sum_ja_{ij}\,(\text{fila }j\text{ de }\Phi)$. Al derivar la fila $i$ y reemplazar, todos los términos con $j\ne i$ producen un determinante con dos filas iguales, que es cero, y queda $a_{ii}\det\Phi$. Sumando sobre $i$, $W'=(\operatorname{tr}A)W$. Esta ecuación escalar se resuelve con el factor integrante del [capítulo 2](https://aaramirez.github.io/mate-ecuaciones-diferenciales/02-metodos-de-primer-orden.html). $\blacksquare$
+**Demostración · [Teorema 10.11](https://aaramirez.github.io/mate-ecuaciones-diferenciales/10-sistemas-lineales.html#ed10-liouville).** La derivada de un determinante es la suma de los $n$ determinantes que resultan de derivar una fila cada vez. En la fila $i$, $\Phi'$ vale $\sum_ja_{ij}\,(\text{fila }j\text{ de }\Phi)$. Al derivar la fila $i$ y reemplazar, todos los términos con $j\ne i$ producen un determinante con dos filas iguales, que es cero, y queda $a_{ii}\det\Phi$. Sumando sobre $i$, $W'=(\operatorname{tr}A)W$. Esta ecuación escalar se resuelve con el factor integrante del [capítulo 2](https://aaramirez.github.io/mate-ecuaciones-diferenciales/02-metodos-de-primer-orden.html).
 
 ∎
 
@@ -5351,7 +5351,7 @@ Se busca una solución de la forma $\mathbf x=e^{\lambda t}\mathbf v$ con $\math
 
 **Teorema 10.13** (la solución de prueba). $\mathbf x(t)=e^{\lambda t}\mathbf v$ resuelve $\mathbf x'=A\mathbf x$ si y solo si $A\mathbf v=\lambda\mathbf v$ (con $\lambda$ y $\mathbf v$ reales o complejos).
 
-**Demostración · [Teorema 10.13](https://aaramirez.github.io/mate-ecuaciones-diferenciales/10-sistemas-lineales.html#ed10-propio).** $\mathbf x'=\lambda e^{\lambda t}\mathbf v$ y $A\mathbf x=e^{\lambda t}A\mathbf v$. Como $e^{\lambda t}\ne0$, son iguales si y solo si $A\mathbf v=\lambda\mathbf v$. $\blacksquare$
+**Demostración · [Teorema 10.13](https://aaramirez.github.io/mate-ecuaciones-diferenciales/10-sistemas-lineales.html#ed10-propio).** $\mathbf x'=\lambda e^{\lambda t}\mathbf v$ y $A\mathbf x=e^{\lambda t}A\mathbf v$. Como $e^{\lambda t}\ne0$, son iguales si y solo si $A\mathbf v=\lambda\mathbf v$.
 
 ∎
 
@@ -5359,7 +5359,7 @@ Los valores propios son las raíces de $\det(\lambda I-A)=0$, y para cada uno se
 
 **Teorema 10.14** (valores propios distintos). Si $A$ tiene $n$ valores propios distintos $\lambda_1,\dots,\lambda_n$ con vectores propios $\mathbf v_1,\dots,\mathbf v_n$, entonces $\Phi(t)=\big[\,e^{\lambda_1t}\mathbf v_1\;\cdots\;e^{\lambda_nt}\mathbf v_n\,\big]$ es una matriz fundamental, y la solución con $\mathbf x(0)=\mathbf x_0$ es $\mathbf x(t)=\sum_kc_ke^{\lambda_kt}\mathbf v_k$ con $\mathbf c=[\mathbf v_1\cdots\mathbf v_n]^{-1}\mathbf x_0$.
 
-**Demostración · [Teorema 10.14](https://aaramirez.github.io/mate-ecuaciones-diferenciales/10-sistemas-lineales.html#ed10-distintos).** Basta ver que los $\mathbf v_k$ son independientes, porque entonces $\det\Phi(0)\ne0$ y se aplica el [Proposición 10.10](https://aaramirez.github.io/mate-ecuaciones-diferenciales/10-sistemas-lineales.html#ed10-fund-criterio). Por inducción: un solo vector propio no nulo es independiente. Supón independientes $\mathbf v_1,\dots,\mathbf v_{m-1}$ y $\sum_{k\le m}\alpha_k\mathbf v_k=\mathbf 0$. Aplicando $A$ se obtiene $\sum\alpha_k\lambda_k\mathbf v_k=\mathbf 0$; restando $\lambda_m$ por la primera relación, $\sum_{k<m}\alpha_k(\lambda_k-\lambda_m)\mathbf v_k=\mathbf 0$. Por la hipótesis, $\alpha_k(\lambda_k-\lambda_m)=0$ y, como los valores propios son distintos, $\alpha_k=0$ para $k<m$; entonces $\alpha_m\mathbf v_m=\mathbf 0$ y $\alpha_m=0$. $\blacksquare$
+**Demostración · [Teorema 10.14](https://aaramirez.github.io/mate-ecuaciones-diferenciales/10-sistemas-lineales.html#ed10-distintos).** Basta ver que los $\mathbf v_k$ son independientes, porque entonces $\det\Phi(0)\ne0$ y se aplica el [Proposición 10.10](https://aaramirez.github.io/mate-ecuaciones-diferenciales/10-sistemas-lineales.html#ed10-fund-criterio). Por inducción: un solo vector propio no nulo es independiente. Supón independientes $\mathbf v_1,\dots,\mathbf v_{m-1}$ y $\sum_{k\le m}\alpha_k\mathbf v_k=\mathbf 0$. Aplicando $A$ se obtiene $\sum\alpha_k\lambda_k\mathbf v_k=\mathbf 0$; restando $\lambda_m$ por la primera relación, $\sum_{k<m}\alpha_k(\lambda_k-\lambda_m)\mathbf v_k=\mathbf 0$. Por la hipótesis, $\alpha_k(\lambda_k-\lambda_m)=0$ y, como los valores propios son distintos, $\alpha_k=0$ para $k<m$; entonces $\alpha_m\mathbf v_m=\mathbf 0$ y $\alpha_m=0$.
 
 ∎
 
@@ -5392,7 +5392,7 @@ Si un valor propio se repite, puede faltar un vector propio. El caso más sencil
 
 **Proposición 10.16** (valor propio doble sin segundo vector). Sea $A$ de $2\times2$ con un valor propio doble $\lambda$ y un solo vector propio $\mathbf v$ (salvo múltiplos). Existe $\mathbf w$ con $(A-\lambda I)\mathbf w=\mathbf v$, y $e^{\lambda t}\mathbf v$ y $e^{\lambda t}(t\mathbf v+\mathbf w)$ forman una base de soluciones.
 
-**Demostración · [Proposición 10.16](https://aaramirez.github.io/mate-ecuaciones-diferenciales/10-sistemas-lineales.html#ed10-defectuoso).** Por Cayley-Hamilton, $(A-\lambda I)^2=0$ (el polinomio característico es $(x-\lambda)^2$). Si $\mathbf z$ no es múltiplo de $\mathbf v$, $\mathbf v':=(A-\lambda I)\mathbf z\ne\mathbf 0$ (si fuera $\mathbf 0$, $\mathbf z$ sería otro vector propio) y $(A-\lambda I)\mathbf v'=\mathbf 0$, de modo que $\mathbf v'=\mu\mathbf v$ con $\mu\ne0$; tomando $\mathbf w=\mathbf z/\mu$ se tiene $(A-\lambda I)\mathbf w=\mathbf v$. Para $\mathbf x=e^{\lambda t}(t\mathbf v+\mathbf w)$: $\mathbf x'=e^{\lambda t}(\lambda t\mathbf v+\lambda\mathbf w+\mathbf v)$ y $A\mathbf x=e^{\lambda t}(\lambda t\mathbf v+A\mathbf w)=e^{\lambda t}(\lambda t\mathbf v+\lambda\mathbf w+\mathbf v)$. Son iguales. En $t=0$ los datos son $\mathbf v$ y $\mathbf w$, independientes (si $\mathbf w=\alpha\mathbf v$, $(A-\lambda I)\mathbf w=\mathbf 0\ne\mathbf v$), y por el [Proposición 10.10](https://aaramirez.github.io/mate-ecuaciones-diferenciales/10-sistemas-lineales.html#ed10-fund-criterio) son una base. $\blacksquare$
+**Demostración · [Proposición 10.16](https://aaramirez.github.io/mate-ecuaciones-diferenciales/10-sistemas-lineales.html#ed10-defectuoso).** Por Cayley-Hamilton, $(A-\lambda I)^2=0$ (el polinomio característico es $(x-\lambda)^2$). Si $\mathbf z$ no es múltiplo de $\mathbf v$, $\mathbf v':=(A-\lambda I)\mathbf z\ne\mathbf 0$ (si fuera $\mathbf 0$, $\mathbf z$ sería otro vector propio) y $(A-\lambda I)\mathbf v'=\mathbf 0$, de modo que $\mathbf v'=\mu\mathbf v$ con $\mu\ne0$; tomando $\mathbf w=\mathbf z/\mu$ se tiene $(A-\lambda I)\mathbf w=\mathbf v$. Para $\mathbf x=e^{\lambda t}(t\mathbf v+\mathbf w)$: $\mathbf x'=e^{\lambda t}(\lambda t\mathbf v+\lambda\mathbf w+\mathbf v)$ y $A\mathbf x=e^{\lambda t}(\lambda t\mathbf v+A\mathbf w)=e^{\lambda t}(\lambda t\mathbf v+\lambda\mathbf w+\mathbf v)$. Son iguales. En $t=0$ los datos son $\mathbf v$ y $\mathbf w$, independientes (si $\mathbf w=\alpha\mathbf v$, $(A-\lambda I)\mathbf w=\mathbf 0\ne\mathbf v$), y por el [Proposición 10.10](https://aaramirez.github.io/mate-ecuaciones-diferenciales/10-sistemas-lineales.html#ed10-fund-criterio) son una base.
 
 ∎
 
@@ -5424,13 +5424,13 @@ Una **advertencia sobre las palabras**: los nombres de los equilibrios (nodo, si
 
 **Proposición 10.18** (la serie converge). La serie de $e^{A}$ converge absolutamente para toda matriz $A$, y $\lVert e^{tA}\rVert\le e^{|t|\lVert A\rVert}$.
 
-**Demostración · [Proposición 10.18](https://aaramirez.github.io/mate-ecuaciones-diferenciales/10-sistemas-lineales.html#ed10-expm-conv).** Con una norma de matriz submultiplicativa ($\lVert AB\rVert\le\lVert A\rVert\lVert B\rVert$, como la norma de operador), $\lVert A^k\rVert\le\lVert A\rVert^k$. La serie se compara con $\sum\lVert A\rVert^k/k!=e^{\lVert A\rVert}<\infty$, y por el criterio M de Weierstrass converge absoluta y uniformemente en cada conjunto acotado de $t$ (en [Sucesiones y series](https://aaramirez.github.io/mate-sucesiones-y-series/07-convergencia-uniforme.html)). La cota es la suma de esa comparación. $\blacksquare$
+**Demostración · [Proposición 10.18](https://aaramirez.github.io/mate-ecuaciones-diferenciales/10-sistemas-lineales.html#ed10-expm-conv).** Con una norma de matriz submultiplicativa ($\lVert AB\rVert\le\lVert A\rVert\lVert B\rVert$, como la norma de operador), $\lVert A^k\rVert\le\lVert A\rVert^k$. La serie se compara con $\sum\lVert A\rVert^k/k!=e^{\lVert A\rVert}<\infty$, y por el criterio M de Weierstrass converge absoluta y uniformemente en cada conjunto acotado de $t$ (en [Sucesiones y series](https://aaramirez.github.io/mate-sucesiones-y-series/07-convergencia-uniforme.html)). La cota es la suma de esa comparación.
 
 ∎
 
 **Teorema 10.19** (la exponencial es la matriz fundamental principal). Para una matriz constante $A$: $\dfrac{d}{dt}e^{tA}=Ae^{tA}=e^{tA}A$, $e^{0}=I$, y $e^{tA}$ es la matriz fundamental principal en $0$ de $\mathbf x'=A\mathbf x$. La solución con $\mathbf x(t_0)=\mathbf x_0$ es $\mathbf x(t)=e^{(t-t_0)A}\mathbf x_0$.
 
-**Demostración · [Teorema 10.19](https://aaramirez.github.io/mate-ecuaciones-diferenciales/10-sistemas-lineales.html#ed10-expm-sol).** Derivando la serie término a término (permitido: la serie de derivadas, $\sum t^{k-1}A^k/(k-1)!=A\,e^{tA}$, converge uniformemente en cada intervalo acotado por la misma comparación; ver [derivar término a término](https://aaramirez.github.io/mate-sucesiones-y-series/08-derivar-e-integrar-termino-a-termino.html)), $\frac{d}{dt}\sum\frac{t^kA^k}{k!}=\sum_{k\ge1}\frac{t^{k-1}A^{k}}{(k-1)!}=A\,e^{tA}$, y como $A$ conmuta con sus potencias también es $e^{tA}A$. Cada columna de $e^{tA}$ resuelve $\mathbf x'=A\mathbf x$, y en $t=0$ la matriz vale $I$, de determinante $1\ne0$: por el [Proposición 10.10](https://aaramirez.github.io/mate-ecuaciones-diferenciales/10-sistemas-lineales.html#ed10-fund-criterio) es fundamental y principal. $\mathbf x(t)=e^{(t-t_0)A}\mathbf x_0$ resuelve la ecuación (la traslación no altera la derivada) y vale $\mathbf x_0$ en $t_0$; por unicidad es la solución. $\blacksquare$
+**Demostración · [Teorema 10.19](https://aaramirez.github.io/mate-ecuaciones-diferenciales/10-sistemas-lineales.html#ed10-expm-sol).** Derivando la serie término a término (permitido: la serie de derivadas, $\sum t^{k-1}A^k/(k-1)!=A\,e^{tA}$, converge uniformemente en cada intervalo acotado por la misma comparación; ver [derivar término a término](https://aaramirez.github.io/mate-sucesiones-y-series/08-derivar-e-integrar-termino-a-termino.html)), $\frac{d}{dt}\sum\frac{t^kA^k}{k!}=\sum_{k\ge1}\frac{t^{k-1}A^{k}}{(k-1)!}=A\,e^{tA}$, y como $A$ conmuta con sus potencias también es $e^{tA}A$. Cada columna de $e^{tA}$ resuelve $\mathbf x'=A\mathbf x$, y en $t=0$ la matriz vale $I$, de determinante $1\ne0$: por el [Proposición 10.10](https://aaramirez.github.io/mate-ecuaciones-diferenciales/10-sistemas-lineales.html#ed10-fund-criterio) es fundamental y principal. $\mathbf x(t)=e^{(t-t_0)A}\mathbf x_0$ resuelve la ecuación (la traslación no altera la derivada) y vale $\mathbf x_0$ en $t_0$; por unicidad es la solución.
 
 ∎
 
@@ -5438,7 +5438,7 @@ Hay propiedades que se parecen a las del número $e^{a}$ y una que no.
 
 **Proposición 10.20** (propiedades de la exponencial). **(a)** $e^{(t+s)A}=e^{tA}e^{sA}$ y $(e^{tA})^{-1}=e^{-tA}$. **(b)** $e^{PAP^{-1}}=Pe^{A}P^{-1}$. **(c)** $\det e^{tA}=e^{t\operatorname{tr}A}$. **(d)** Si $AB=BA$, entonces $e^{A+B}=e^{A}e^{B}$. **(e)** Si $AB\ne BA$, en general $e^{A+B}\ne e^{A}e^{B}$.
 
-**Demostración · [Proposición 10.20](https://aaramirez.github.io/mate-ecuaciones-diferenciales/10-sistemas-lineales.html#ed10-expm-prop).** **(a)** Para $s$ fijo, $X(t)=e^{(t+s)A}$ y $Y(t)=e^{tA}e^{sA}$ resuelven $X'=AX$ y valen $e^{sA}$ en $t=0$; por unicidad son iguales. Con $s=-t$, $e^{tA}e^{-tA}=e^{0}=I$. **(b)** $(PAP^{-1})^k=PA^kP^{-1}$ y se suma la serie. **(c)** Es la [(10.4)](https://aaramirez.github.io/mate-ecuaciones-diferenciales/10-sistemas-lineales.html#eq:ed10-liouville) con $\Phi=e^{tA}$, $\Phi(0)=I$. **(d)** Sean $\Theta(t)=e^{tA}e^{tB}$ y $\Psi(t)=e^{t(A+B)}$. Como $B$ conmuta con $A$ conmuta con toda la serie $e^{tA}$, entonces $\Theta'=Ae^{tA}e^{tB}+e^{tA}Be^{tB}=(A+B)\Theta$ con $\Theta(0)=I$; $\Psi$ cumple el mismo problema y, por unicidad, $\Theta=\Psi$. **(e)** Un caso basta. $\blacksquare$
+**Demostración · [Proposición 10.20](https://aaramirez.github.io/mate-ecuaciones-diferenciales/10-sistemas-lineales.html#ed10-expm-prop).** **(a)** Para $s$ fijo, $X(t)=e^{(t+s)A}$ y $Y(t)=e^{tA}e^{sA}$ resuelven $X'=AX$ y valen $e^{sA}$ en $t=0$; por unicidad son iguales. Con $s=-t$, $e^{tA}e^{-tA}=e^{0}=I$. **(b)** $(PAP^{-1})^k=PA^kP^{-1}$ y se suma la serie. **(c)** Es la [(10.4)](https://aaramirez.github.io/mate-ecuaciones-diferenciales/10-sistemas-lineales.html#eq:ed10-liouville) con $\Phi=e^{tA}$, $\Phi(0)=I$. **(d)** Sean $\Theta(t)=e^{tA}e^{tB}$ y $\Psi(t)=e^{t(A+B)}$. Como $B$ conmuta con $A$ conmuta con toda la serie $e^{tA}$, entonces $\Theta'=Ae^{tA}e^{tB}+e^{tA}Be^{tB}=(A+B)\Theta$ con $\Theta(0)=I$; $\Psi$ cumple el mismo problema y, por unicidad, $\Theta=\Psi$. **(e)** Un caso basta.
 
 ∎
 
@@ -5479,7 +5479,7 @@ $$
 \mathcal L\{e^{tA}\}(s)=(sI-A)^{-1},\qquad\text{es decir}\qquad e^{tA}=\mathcal L^{-1}\{(sI-A)^{-1}\}.\tag{10.8}
 $$
 
-**Demostración · [Teorema 10.22](https://aaramirez.github.io/mate-ecuaciones-diferenciales/10-sistemas-lineales.html#ed10-laplace).** Por la [Proposición 10.18](https://aaramirez.github.io/mate-ecuaciones-diferenciales/10-sistemas-lineales.html#ed10-expm-conv), $\lVert e^{tA}\rVert\le e^{t\lVert A\rVert}$: sus entradas son de orden exponencial y la transformada existe para $s>\lVert A\rVert$ (en el capítulo 6). Sea $\Phi=\mathcal L\{e^{tA}\}$ (entrada por entrada). La derivada de $e^{tA}$ es $Ae^{tA}$ y la regla de la transformada de la derivada da $s\Phi-I=A\Phi$, es decir $(sI-A)\Phi=I$. Para $s>\lVert A\rVert$, $sI-A$ es invertible (su inversa es la serie $\sum A^k/s^{k+1}$) y $\Phi=(sI-A)^{-1}$. *Comprobación directa:* $\mathcal L\{t^k/k!\}=1/s^{k+1}$, y sumar $A^k\,\mathcal L\{t^k/k!\}$ da la misma serie $\sum A^k/s^{k+1}$. $\blacksquare$
+**Demostración · [Teorema 10.22](https://aaramirez.github.io/mate-ecuaciones-diferenciales/10-sistemas-lineales.html#ed10-laplace).** Por la [Proposición 10.18](https://aaramirez.github.io/mate-ecuaciones-diferenciales/10-sistemas-lineales.html#ed10-expm-conv), $\lVert e^{tA}\rVert\le e^{t\lVert A\rVert}$: sus entradas son de orden exponencial y la transformada existe para $s>\lVert A\rVert$ (en el capítulo 6). Sea $\Phi=\mathcal L\{e^{tA}\}$ (entrada por entrada). La derivada de $e^{tA}$ es $Ae^{tA}$ y la regla de la transformada de la derivada da $s\Phi-I=A\Phi$, es decir $(sI-A)\Phi=I$. Para $s>\lVert A\rVert$, $sI-A$ es invertible (su inversa es la serie $\sum A^k/s^{k+1}$) y $\Phi=(sI-A)^{-1}$. *Comprobación directa:* $\mathcal L\{t^k/k!\}=1/s^{k+1}$, y sumar $A^k\,\mathcal L\{t^k/k!\}$ da la misma serie $\sum A^k/s^{k+1}$.
 
 ∎
 
@@ -5511,7 +5511,7 @@ $$
 
 Si $A$ es constante, $\Phi(t)\Phi(s)^{-1}=e^{(t-s)A}$ y $\mathbf x(t)=e^{(t-t_0)A}\mathbf x_0+\int_{t_0}^te^{(t-s)A}\mathbf g(s)\,ds$.
 
-**Demostración · [Teorema 10.25](https://aaramirez.github.io/mate-ecuaciones-diferenciales/10-sistemas-lineales.html#ed10-cauchy).** *Idea (variación de parámetros, la de Lagrange del capítulo 5):* la homogénea es $\Phi\mathbf c$ con $\mathbf c$ constante; se deja que $\mathbf c$ dependa de $t$. Se prueba $\mathbf x=\Phi\mathbf c(t)$: $\mathbf x'=\Phi'\mathbf c+\Phi\mathbf c'=A\Phi\mathbf c+\Phi\mathbf c'$, y la ecuación pide $\Phi\mathbf c'=\mathbf g$, o sea $\mathbf c'=\Phi^{-1}\mathbf g$ (existe porque $\det\Phi\ne0$). Se integra: $\mathbf c(t)=\mathbf c(t_0)+\int_{t_0}^t\Phi(s)^{-1}\mathbf g(s)\,ds$, y $\mathbf x(t_0)=\Phi(t_0)\mathbf c(t_0)=\mathbf x_0$. Esto es la [(10.10)](https://aaramirez.github.io/mate-ecuaciones-diferenciales/10-sistemas-lineales.html#eq:ed10-cauchy). Verificación: derivando (regla de Leibniz), $\mathbf x'=A\mathbf x_{\text{hom}}+A\int\Phi\Phi(s)^{-1}\mathbf g+\Phi(t)\Phi(t)^{-1}\mathbf g(t)=A\mathbf x+\mathbf g$. Para $A$ constante, $e^{tA}(e^{sA})^{-1}=e^{(t-s)A}$ por la [Proposición 10.20](https://aaramirez.github.io/mate-ecuaciones-diferenciales/10-sistemas-lineales.html#ed10-expm-prop). $\blacksquare$
+**Demostración · [Teorema 10.25](https://aaramirez.github.io/mate-ecuaciones-diferenciales/10-sistemas-lineales.html#ed10-cauchy).** *Idea (variación de parámetros, la de Lagrange del capítulo 5):* la homogénea es $\Phi\mathbf c$ con $\mathbf c$ constante; se deja que $\mathbf c$ dependa de $t$. Se prueba $\mathbf x=\Phi\mathbf c(t)$: $\mathbf x'=\Phi'\mathbf c+\Phi\mathbf c'=A\Phi\mathbf c+\Phi\mathbf c'$, y la ecuación pide $\Phi\mathbf c'=\mathbf g$, o sea $\mathbf c'=\Phi^{-1}\mathbf g$ (existe porque $\det\Phi\ne0$). Se integra: $\mathbf c(t)=\mathbf c(t_0)+\int_{t_0}^t\Phi(s)^{-1}\mathbf g(s)\,ds$, y $\mathbf x(t_0)=\Phi(t_0)\mathbf c(t_0)=\mathbf x_0$. Esto es la [(10.10)](https://aaramirez.github.io/mate-ecuaciones-diferenciales/10-sistemas-lineales.html#eq:ed10-cauchy). Verificación: derivando (regla de Leibniz), $\mathbf x'=A\mathbf x_{\text{hom}}+A\int\Phi\Phi(s)^{-1}\mathbf g+\Phi(t)\Phi(t)^{-1}\mathbf g(t)=A\mathbf x+\mathbf g$. Para $A$ constante, $e^{tA}(e^{sA})^{-1}=e^{(t-s)A}$ por la [Proposición 10.20](https://aaramirez.github.io/mate-ecuaciones-diferenciales/10-sistemas-lineales.html#ed10-expm-prop).
 
 ∎
 
@@ -5549,7 +5549,7 @@ la variación de parámetros de orden 2 exactamente. El sistema es la versión g
 
 **Teorema 10.28** (dualidad). **(a)** Si $\Phi$ es fundamental para $\mathbf x'=A\mathbf x$, $\Psi=(\Phi^{-1})^{\mathsf T}$ es fundamental para el adjunto. **(b)** Si $\mathbf x$ resuelve $\mathbf x'=A\mathbf x$ y $\mathbf y$ resuelve el adjunto, $\mathbf y(t)^{\mathsf T}\mathbf x(t)$ es constante. **(c)** Si $\mathbf x'=A\mathbf x+\mathbf g$ y $\mathbf y$ resuelve el adjunto, $\mathbf y^{\mathsf T}\mathbf x\,\Big|_{t_0}^{t}=\int_{t_0}^t\mathbf y^{\mathsf T}\mathbf g\,ds$.
 
-**Demostración · [Teorema 10.28](https://aaramirez.github.io/mate-ecuaciones-diferenciales/10-sistemas-lineales.html#ed10-adj-prop).** **(a)** De $\Phi\Phi^{-1}=I$, $(\Phi^{-1})'=-\Phi^{-1}\Phi'\Phi^{-1}=-\Phi^{-1}A$; trasponiendo, $\Psi'=-A^{\mathsf T}\Psi$, y $\Psi$ es invertible. **(b)** $(\mathbf y^{\mathsf T}\mathbf x)'=\mathbf y'^{\mathsf T}\mathbf x+\mathbf y^{\mathsf T}\mathbf x'=(-A^{\mathsf T}\mathbf y)^{\mathsf T}\mathbf x+\mathbf y^{\mathsf T}A\mathbf x=-\mathbf y^{\mathsf T}A\mathbf x+\mathbf y^{\mathsf T}A\mathbf x=0$. **(c)** El mismo cálculo con $\mathbf x'=A\mathbf x+\mathbf g$ deja $(\mathbf y^{\mathsf T}\mathbf x)'=\mathbf y^{\mathsf T}\mathbf g$, que se integra. $\blacksquare$
+**Demostración · [Teorema 10.28](https://aaramirez.github.io/mate-ecuaciones-diferenciales/10-sistemas-lineales.html#ed10-adj-prop).** **(a)** De $\Phi\Phi^{-1}=I$, $(\Phi^{-1})'=-\Phi^{-1}\Phi'\Phi^{-1}=-\Phi^{-1}A$; trasponiendo, $\Psi'=-A^{\mathsf T}\Psi$, y $\Psi$ es invertible. **(b)** $(\mathbf y^{\mathsf T}\mathbf x)'=\mathbf y'^{\mathsf T}\mathbf x+\mathbf y^{\mathsf T}\mathbf x'=(-A^{\mathsf T}\mathbf y)^{\mathsf T}\mathbf x+\mathbf y^{\mathsf T}A\mathbf x=-\mathbf y^{\mathsf T}A\mathbf x+\mathbf y^{\mathsf T}A\mathbf x=0$. **(c)** El mismo cálculo con $\mathbf x'=A\mathbf x+\mathbf g$ deja $(\mathbf y^{\mathsf T}\mathbf x)'=\mathbf y^{\mathsf T}\mathbf g$, que se integra.
 
 ∎
 
@@ -5557,7 +5557,7 @@ Con los tanques, $-A^{\mathsf T}=\begin{pmatrix}0{,}06&-0{,}06\\-0{,}02&0{,}06\e
 
 *Diagrama: **Dos sistemas, un invariante.** Arriba, el sistema original $\mathbf x'=A\mathbf x$ con su matriz fundamental $\Phi$; abajo, el adjunto $\mathbf y'=-A^{\mathsf T}\mathbf y$ con $\Psi=(\Phi^{-1})^{\mathsf T}$. Entre los dos, el producto $\mathbf y^{\mathsf T}\mathbf x$ no cambia en el tiempo. A la derecha, las dos consecuencias: si $A=-A^{\mathsf T}$ el sistema es su propio adjunto y $|\mathbf x|$ es constante; y el valor de una sola componente en el instante final se lee con un solo $\mathbf y$.* ([ver el diagrama](https://aaramirez.github.io/mate-ecuaciones-diferenciales/10-sistemas-lineales.html#10-diagrama-10))
 
-**Observación 10.29** (para qué sirve el adjunto). Primero, **una sola pregunta, muchos datos**: si solo importa el número $x_k(T)$, se resuelve **una vez** el adjunto hacia atrás desde $\mathbf y(T)=\mathbf e_k$ y la parte (c) da $x_k(T)=\mathbf y(t_0)^{\mathsf T}\mathbf x_0+\int\mathbf y^{\mathsf T}\mathbf g\,ds$ para cualquier $\mathbf x_0$ y cualquier $\mathbf g$. Segundo, es el método con el que se calculan gradientes a través de la solución de una ecuación diferencial: la *adjoint sensitivity method* del control óptimo y de las «ecuaciones diferenciales neuronales». Tercero, si $A^{\mathsf T}=-A$ (antisimétrica), $\frac{d}{dt}|\mathbf x|^2=\mathbf x^{\mathsf T}(A+A^{\mathsf T})\mathbf x=0$: $e^{tA}$ conserva longitudes, son rotaciones (como en la matriz $\begin{pmatrix}a&-b\\b&a\end{pmatrix}$ con $a=0$). Para una ecuación de orden $n$ hay una ecuación adjunta de Lagrange; se enuncia en el curso de [ecuaciones en derivadas parciales](https://aaramirez.github.io/mate-ecuaciones-en-derivadas-parciales/temario.html), donde las condiciones de borde la hacen indispensable.
+**Observación 10.29** (para qué sirve el adjunto). Primero, **una sola pregunta, muchos datos**: si solo importa el número $x_k(T)$, se resuelve **una vez** el adjunto hacia atrás desde $\mathbf y(T)=\mathbf e_k$ y la parte (c) da $x_k(T)=\mathbf y(t_0)^{\mathsf T}\mathbf x_0+\int\mathbf y^{\mathsf T}\mathbf g\,ds$ para cualquier $\mathbf x_0$ y cualquier $\mathbf g$. Segundo, es el método con el que se calculan gradientes a través de la solución de una ecuación diferencial: la *adjoint sensitivity method* del control óptimo y de las «ecuaciones diferenciales neuronales». Tercero, si $A^{\mathsf T}=-A$ (antisimétrica), $\frac{d}{dt}|\mathbf x|^2=\mathbf x^{\mathsf T}(A+A^{\mathsf T})\mathbf x=0$: $e^{tA}$ conserva longitudes, son rotaciones (como en la matriz $\begin{pmatrix}a&-b\\b&a\end{pmatrix}$ con $a=0$). Para una ecuación de orden $n$ hay una ecuación adjunta de Lagrange; el caso autoadjunto de orden $2$ está en [Ecuaciones en derivadas parciales](https://aaramirez.github.io/mate-ecuaciones-en-derivadas-parciales/10-sturm-liouville.html), donde las condiciones de borde lo hacen indispensable.
 
 ### Práctica (en la terminal): Comparar la exponencial de una matriz 3×3 con la solución numérica y medir cuánto cuesta cada una
 
@@ -5798,7 +5798,7 @@ Que las órbitas no se crucen no es una casualidad del dibujo. Sale de la unicid
 
 **Proposición 11.3** (las órbitas no se cruzan). Sea $\mathbf x'=F(\mathbf x)$ con $F\in C^1$. (a) Si $\mathbf x(t)$ es solución, también lo es $\mathbf x(t+c)$ para todo $c$. (b) Dos órbitas son iguales o no tienen ningún punto en común. (c) Una órbita es un punto (equilibrio), una curva cerrada (solución periódica) o una curva que no se corta a sí misma.
 
-**Demostración · [Proposición 11.3](https://aaramirez.github.io/mate-ecuaciones-diferenciales/11-plano-de-fase.html#ed11-orbitas).** (a) La derivada de $\mathbf x(t+c)$ es $\mathbf x'(t+c)=F(\mathbf x(t+c))$: aquí se usa que $F$ no depende de $t$. (b) Si las órbitas de $\mathbf x$ y de $\mathbf y$ comparten un punto, hay $t_1,t_2$ con $\mathbf x(t_1)=\mathbf y(t_2)$. Por (a), $\mathbf z(t)=\mathbf y(t+t_2-t_1)$ es solución y $\mathbf z(t_1)=\mathbf x(t_1)$; por la unicidad del [cap. 9](https://aaramirez.github.io/mate-ecuaciones-diferenciales/09-existencia-y-unicidad.html), $\mathbf z=\mathbf x$, y las dos órbitas son la misma. (c) Si $\mathbf x(t_1)=\mathbf x(t_2)$ con $t_1<t_2$, sea $T=t_2-t_1$: $\mathbf z(t)=\mathbf x(t+T)$ es solución con $\mathbf z(t_1)=\mathbf x(t_1)$, luego $\mathbf z=\mathbf x$: $\mathbf x$ es $T$-periódica, y su órbita es un punto o una curva cerrada. Si nunca se repite un valor, la curva no se corta. $\blacksquare$
+**Demostración · [Proposición 11.3](https://aaramirez.github.io/mate-ecuaciones-diferenciales/11-plano-de-fase.html#ed11-orbitas).** (a) La derivada de $\mathbf x(t+c)$ es $\mathbf x'(t+c)=F(\mathbf x(t+c))$: aquí se usa que $F$ no depende de $t$. (b) Si las órbitas de $\mathbf x$ y de $\mathbf y$ comparten un punto, hay $t_1,t_2$ con $\mathbf x(t_1)=\mathbf y(t_2)$. Por (a), $\mathbf z(t)=\mathbf y(t+t_2-t_1)$ es solución y $\mathbf z(t_1)=\mathbf x(t_1)$; por la unicidad del [cap. 9](https://aaramirez.github.io/mate-ecuaciones-diferenciales/09-existencia-y-unicidad.html), $\mathbf z=\mathbf x$, y las dos órbitas son la misma. (c) Si $\mathbf x(t_1)=\mathbf x(t_2)$ con $t_1<t_2$, sea $T=t_2-t_1$: $\mathbf z(t)=\mathbf x(t+T)$ es solución con $\mathbf z(t_1)=\mathbf x(t_1)$, luego $\mathbf z=\mathbf x$: $\mathbf x$ es $T$-periódica, y su órbita es un punto o una curva cerrada. Si nunca se repite un valor, la curva no se corta.
 
 ∎
 
@@ -5818,7 +5818,7 @@ Para $\mathbf x'=A\mathbf x$ con $\det A\ne0$ el único equilibrio es el origen,
 
 *Complejos.* Existe una base real en la que $A=\begin{pmatrix}\alpha&-\beta\\\beta&\alpha\end{pmatrix}$ (la forma de Jordan real, [Álgebra lineal avanzada](https://aaramirez.github.io/mate-algebra-lineal-avanzada/06-forma-de-jordan.html)). Con $\rho^2=x^2+y^2$ y $\varphi$ el ángulo, $\rho\rho'=xx'+yy'=\alpha\rho^2$ y $\rho^2\varphi'=xy'-yx'=\beta\rho^2$: $\rho=\rho_0e^{\alpha t}$ y $\varphi=\varphi_0+\beta t$. Son espirales logarítmicas que se cierran si $\alpha<0$ y se abren si $\alpha>0$, y circunferencias (elipses en la base original) si $\alpha=0$.
 
-*Repetidos.* Si $A=\lambda I$, $\mathbf x(t)=e^{\lambda t}\mathbf x_0$: semirrectas. Si no, hay $\mathbf v$ propio y $\mathbf w$ con $(A-\lambda I)\mathbf w=\mathbf v$, y $\mathbf x=e^{\lambda t}\big(c_1\mathbf v+c_2(\mathbf w+t\mathbf v)\big)$; cuando $|t|\to\infty$ domina $t\mathbf v$ y la dirección tiende a la de $\mathbf v$. $\blacksquare$
+*Repetidos.* Si $A=\lambda I$, $\mathbf x(t)=e^{\lambda t}\mathbf x_0$: semirrectas. Si no, hay $\mathbf v$ propio y $\mathbf w$ con $(A-\lambda I)\mathbf w=\mathbf v$, y $\mathbf x=e^{\lambda t}\big(c_1\mathbf v+c_2(\mathbf w+t\mathbf v)\big)$; cuando $|t|\to\infty$ domina $t\mathbf v$ y la dirección tiende a la de $\mathbf v$.
 
 ∎
 
@@ -5830,7 +5830,7 @@ Y para el centro hay una prueba directa en las coordenadas originales, sin cambi
 
 **Proposición 11.6** (las órbitas del centro son elipses). Sea $A=\begin{pmatrix}a&b\\c&-a\end{pmatrix}$ (traza cero) con $\Delta=\det A=-a^2-bc>0$. La función $V(x,y)=cx^2-2axy-by^2$ es constante a lo largo de cada solución de $\mathbf x'=A\mathbf x$ y es una forma cuadrática definida: las órbitas son las elipses $V=\text{constante}$.
 
-**Demostración · [Proposición 11.6](https://aaramirez.github.io/mate-ecuaciones-diferenciales/11-plano-de-fase.html#ed11-centro).** Con $x'=ax+by$ y $y'=cx-ay$, $V'=2cxx'-2a(x'y+xy')-2byy'$ es $2cx(ax+by)-2a\big[(ax+by)y+x(cx-ay)\big]-2by(cx-ay)=2acx^2+2bcxy-2a(by^2+cx^2)-2bcxy+2aby^2=0.$ La matriz de $V$ es $\begin{pmatrix}c&-a\\-a&-b\end{pmatrix}$, de determinante $-bc-a^2=\Delta>0$, así que $V$ es definida (positiva si $c>0$, negativa si $c<0$) y sus curvas de nivel son elipses. Cada órbita está en una elipse y, como no hay equilibrios sobre ella, la recorre entera. $\blacksquare$
+**Demostración · [Proposición 11.6](https://aaramirez.github.io/mate-ecuaciones-diferenciales/11-plano-de-fase.html#ed11-centro).** Con $x'=ax+by$ y $y'=cx-ay$, $V'=2cxx'-2a(x'y+xy')-2byy'$ es $2cx(ax+by)-2a\big[(ax+by)y+x(cx-ay)\big]-2by(cx-ay)=2acx^2+2bcxy-2a(by^2+cx^2)-2bcxy+2aby^2=0.$ La matriz de $V$ es $\begin{pmatrix}c&-a\\-a&-b\end{pmatrix}$, de determinante $-bc-a^2=\Delta>0$, así que $V$ es definida (positiva si $c>0$, negativa si $c<0$) y sus curvas de nivel son elipses. Cada órbita está en una elipse y, como no hay equilibrios sobre ella, la recorre entera.
 
 ∎
 
@@ -5844,7 +5844,7 @@ La **traza** (*trace*) $\tau$ de $A$ es la suma de la diagonal y el **determinan
 
 En particular, el origen atrae todas las órbitas si y solo si $\tau<0$ y $\Delta>0$.
 
-**Demostración · [Teorema 11.7](https://aaramirez.github.io/mate-ecuaciones-diferenciales/11-plano-de-fase.html#ed11-traza-det).** Los valores propios son $\lambda=\tfrac12\big(\tau\pm\sqrt{\tau^2-4\Delta}\big)$. (1) Si $\Delta<0$, $\tau^2-4\Delta>\tau^2\ge0$: las raíces son reales y su producto $\Delta$ es negativo, así que tienen signos opuestos: silla. (2) Con $\Delta>0$ y $\tau^2>4\Delta$ son reales, distintas y del mismo signo (producto positivo); el signo lo da la suma $\tau$. (3) Con $\tau^2<4\Delta$ son complejas conjugadas $\tfrac\tau2\pm i\tfrac{\sqrt{4\Delta-\tau^2}}2$, de parte real $\tau/2$: foco si $\tau\ne0$, centro si $\tau=0$. (4) Si $\tau^2=4\Delta$ la raíz es doble, $\tau/2\ne0$ (porque $\Delta>0$). (5) Si $\Delta=0$, $0$ es valor propio: $A\mathbf x=0$ tiene soluciones no nulas, que son equilibrios. Para el último enunciado, las dos partes reales son negativas si y solo si $\tau<0$ y $\Delta>0$ (con raíces reales, mismo signo y suma negativa; con complejas, $\tau/2<0$); los demás casos dejan algún valor propio con parte real $\ge0$. $\blacksquare$
+**Demostración · [Teorema 11.7](https://aaramirez.github.io/mate-ecuaciones-diferenciales/11-plano-de-fase.html#ed11-traza-det).** Los valores propios son $\lambda=\tfrac12\big(\tau\pm\sqrt{\tau^2-4\Delta}\big)$. (1) Si $\Delta<0$, $\tau^2-4\Delta>\tau^2\ge0$: las raíces son reales y su producto $\Delta$ es negativo, así que tienen signos opuestos: silla. (2) Con $\Delta>0$ y $\tau^2>4\Delta$ son reales, distintas y del mismo signo (producto positivo); el signo lo da la suma $\tau$. (3) Con $\tau^2<4\Delta$ son complejas conjugadas $\tfrac\tau2\pm i\tfrac{\sqrt{4\Delta-\tau^2}}2$, de parte real $\tau/2$: foco si $\tau\ne0$, centro si $\tau=0$. (4) Si $\tau^2=4\Delta$ la raíz es doble, $\tau/2\ne0$ (porque $\Delta>0$). (5) Si $\Delta=0$, $0$ es valor propio: $A\mathbf x=0$ tiene soluciones no nulas, que son equilibrios. Para el último enunciado, las dos partes reales son negativas si y solo si $\tau<0$ y $\Delta>0$ (con raíces reales, mismo signo y suma negativa; con complejas, $\tau/2<0$); los demás casos dejan algún valor propio con parte real $\ge0$.
 
 ∎
 
@@ -5930,7 +5930,7 @@ Un centro lineal: **la linealización no decide**. Lo decide una cantidad que no
 
 **Demostración · [Teorema 11.12](https://aaramirez.github.io/mate-ecuaciones-diferenciales/11-plano-de-fase.html#ed11-lv-cons).** *Constante.* $V'=\left(d-\dfrac cx\right)x'+\left(b-\dfrac ay\right)y'=\left(d-\dfrac cx\right)x(a-by)+\left(b-\dfrac ay\right)y(dx-c)=(dx-c)(a-by)+(by-a)(dx-c)=0.$
 
-*Cerradas.* $V=\varphi(x)+\psi(y)$ con $\varphi(x)=dx-c\ln x$ y $\psi(y)=by-a\ln y$, estrictamente convexas, con mínimo en $c/d$ y en $a/b$ y que tienden a $\infty$ cuando $x\to0^+$ o $x\to\infty$ (y análogamente $\psi$). Entonces $V$ es estrictamente convexa, con un único mínimo en el equilibrio, y tiende a $\infty$ en el borde del cuadrante y en el infinito. Por eso cada $\{V\le v\}$ con $v>V_{\min}$ es compacto y convexo, con interior, y su borde $\{V=v\}$ es una curva cerrada. Una solución que arranca en ella se queda en ella; como el único equilibrio es el mínimo, que no está en la curva, su rapidez tiene un mínimo positivo $m$ sobre ella. Recorre la curva siempre en el mismo sentido y da la vuelta completa en a lo más (longitud)$/m$: es periódica. $\blacksquare$
+*Cerradas.* $V=\varphi(x)+\psi(y)$ con $\varphi(x)=dx-c\ln x$ y $\psi(y)=by-a\ln y$, estrictamente convexas, con mínimo en $c/d$ y en $a/b$ y que tienden a $\infty$ cuando $x\to0^+$ o $x\to\infty$ (y análogamente $\psi$). Entonces $V$ es estrictamente convexa, con un único mínimo en el equilibrio, y tiende a $\infty$ en el borde del cuadrante y en el infinito. Por eso cada $\{V\le v\}$ con $v>V_{\min}$ es compacto y convexo, con interior, y su borde $\{V=v\}$ es una curva cerrada. Una solución que arranca en ella se queda en ella; como el único equilibrio es el mínimo, que no está en la curva, su rapidez tiene un mínimo positivo $m$ sobre ella. Recorre la curva siempre en el mismo sentido y da la vuelta completa en a lo más (longitud)$/m$: es periódica.
 
 ∎
 
@@ -5940,7 +5940,7 @@ Otra consecuencia sale de integrar: lo que cada especie hace en promedio.
 
 **Proposición 11.13** (los promedios sobre un período). En una solución periódica de [(11.2)](https://aaramirez.github.io/mate-ecuaciones-diferenciales/11-plano-de-fase.html#eq:ed11-lv) de período $T$, los promedios son $\bar x=\dfrac1T\displaystyle\int_0^Tx\,dt=\dfrac cd$ y $\bar y=\dfrac1T\displaystyle\int_0^Ty\,dt=\dfrac ab$: son las coordenadas del equilibrio, sea cual sea la órbita.
 
-**Demostración · [Proposición 11.13](https://aaramirez.github.io/mate-ecuaciones-diferenciales/11-plano-de-fase.html#ed11-lv-promedio).** Como $x>0$, $\dfrac{x'}x=a-by$. Se integra de $0$ a $T$: $\ln x(T)-\ln x(0)=aT-b\displaystyle\int_0^Ty\,dt$. El lado izquierdo es $0$ por la periodicidad, así que $\displaystyle\int_0^Ty\,dt=\dfrac{aT}b$, es decir, $\bar y=a/b$. De $\dfrac{y'}y=-c+dx$ sale $\bar x=c/d$ igual. $\blacksquare$
+**Demostración · [Proposición 11.13](https://aaramirez.github.io/mate-ecuaciones-diferenciales/11-plano-de-fase.html#ed11-lv-promedio).** Como $x>0$, $\dfrac{x'}x=a-by$. Se integra de $0$ a $T$: $\ln x(T)-\ln x(0)=aT-b\displaystyle\int_0^Ty\,dt$. El lado izquierdo es $0$ por la periodicidad, así que $\displaystyle\int_0^Ty\,dt=\dfrac{aT}b$, es decir, $\bar y=a/b$. De $\dfrac{y'}y=-c+dx$ sale $\bar x=c/d$ igual.
 
 ∎
 
@@ -5977,7 +5977,7 @@ Arriba se decide con la linealización. Abajo, sin roce, hay que usar la energí
 
 **Proposición 11.15** (la energía del péndulo). La función $E(\theta,\omega)=\tfrac12\omega^2-\cos\theta$ cumple $E'=-b\,\omega^2$ a lo largo de las soluciones. Para $b=0$ es constante, y las órbitas son las curvas de nivel $\omega=\pm\sqrt{2(E+\cos\theta)}$: (a) si $-1<E<1$, curvas cerradas alrededor de $(0,0)$ (**libración**, *libration*: el péndulo va y viene); (b) si $E>1$, curvas que no se cierran en el plano, con $\omega$ de un solo signo (**rotación**, *rotation*: da vueltas siempre en el mismo sentido); (c) si $E=1$, las curvas $\omega=\pm2\cos(\theta/2)$, la **separatriz** (*separatrix*), que pasan por las sillas $(\pm\pi,0)$.
 
-**Demostración · [Proposición 11.15](https://aaramirez.github.io/mate-ecuaciones-diferenciales/11-plano-de-fase.html#ed11-energia).** $E'=\omega\omega'+\operatorname{sen}\theta\,\theta'=\omega(-\operatorname{sen}\theta-b\omega)+\omega\operatorname{sen}\theta=-b\omega^2$. Con $b=0$, $E$ es constante, y despejar $\omega$ da las curvas. (a) Si $-1<E<1$, $\omega$ es real solo para $\cos\theta\ge-E$, es decir $|\theta|\le\theta_{\max}=\arccos(-E)\in(0,\pi)$: dos arcos $\omega=\pm\sqrt{\cdot}$ que se unen en $(\pm\theta_{\max},0)$, donde $\operatorname{sen}\theta\ne0$ y la velocidad no se anula. La curva es cerrada y sin equilibrios, y como en la [Teorema 11.12](https://aaramirez.github.io/mate-ecuaciones-diferenciales/11-plano-de-fase.html#ed11-lv-cons) se recorre en tiempo finito: es periódica. (b) Si $E>1$, $E+\cos\theta\ge E-1>0$ y $\omega$ nunca vale $0$: tiene signo fijo. (c) Con $E=1$, $\omega^2=2(1+\cos\theta)=4\cos^2(\theta/2)$. $\blacksquare$
+**Demostración · [Proposición 11.15](https://aaramirez.github.io/mate-ecuaciones-diferenciales/11-plano-de-fase.html#ed11-energia).** $E'=\omega\omega'+\operatorname{sen}\theta\,\theta'=\omega(-\operatorname{sen}\theta-b\omega)+\omega\operatorname{sen}\theta=-b\omega^2$. Con $b=0$, $E$ es constante, y despejar $\omega$ da las curvas. (a) Si $-1<E<1$, $\omega$ es real solo para $\cos\theta\ge-E$, es decir $|\theta|\le\theta_{\max}=\arccos(-E)\in(0,\pi)$: dos arcos $\omega=\pm\sqrt{\cdot}$ que se unen en $(\pm\theta_{\max},0)$, donde $\operatorname{sen}\theta\ne0$ y la velocidad no se anula. La curva es cerrada y sin equilibrios, y como en la [Teorema 11.12](https://aaramirez.github.io/mate-ecuaciones-diferenciales/11-plano-de-fase.html#ed11-lv-cons) se recorre en tiempo finito: es periódica. (b) Si $E>1$, $E+\cos\theta\ge E-1>0$ y $\omega$ nunca vale $0$: tiene signo fijo. (c) Con $E=1$, $\omega^2=2(1+\cos\theta)=4\cos^2(\theta/2)$.
 
 ∎
 
@@ -6096,7 +6096,7 @@ La cuenta de energía lo precisa. Con $E=\tfrac12(x^2+y^2)$, $E'=xx'+yy'=\mu(1-x
 
 **Proposición 11.17** (los ciclos del van der Pol cruzan la franja). Si $\mu>0$, toda órbita cerrada del van der Pol tiene puntos con $|x|<1$ y puntos con $|x|>1$: cruza las rectas $x=\pm1$.
 
-**Demostración · [Proposición 11.17](https://aaramirez.github.io/mate-ecuaciones-diferenciales/11-plano-de-fase.html#ed11-vdp-energia).** Sea $C$ una órbita cerrada de período $T$. Como $E$ vuelve a su valor, $0=E(T)-E(0)=\mu\displaystyle\int_0^T(1-x^2)y^2\,dt$. Si $C$ no tuviera puntos con $|x|<1$, el integrando $(1-x^2)y^2$ sería $\le0$ en toda la órbita y no idénticamente nulo (se anula solo donde $y=0$ o $|x|=1$, puntos aislados de la órbita), y la integral sería negativa: contradicción. Si no tuviera puntos con $|x|>1$, el integrando sería $\ge0$ y la integral, positiva: otra contradicción. $\blacksquare$
+**Demostración · [Proposición 11.17](https://aaramirez.github.io/mate-ecuaciones-diferenciales/11-plano-de-fase.html#ed11-vdp-energia).** Sea $C$ una órbita cerrada de período $T$. Como $E$ vuelve a su valor, $0=E(T)-E(0)=\mu\displaystyle\int_0^T(1-x^2)y^2\,dt$. Si $C$ no tuviera puntos con $|x|<1$, el integrando $(1-x^2)y^2$ sería $\le0$ en toda la órbita y no idénticamente nulo (se anula solo donde $y=0$ o $|x|=1$, puntos aislados de la órbita), y la integral sería negativa: contradicción. Si no tuviera puntos con $|x|>1$, el integrando sería $\ge0$ y la integral, positiva: otra contradicción.
 
 ∎
 
@@ -6290,7 +6290,7 @@ Sea $\mathbf x'=A\mathbf x$ con $A$ real constante. El origen es siempre un equi
 
 *(a), «solo si»; (c).* Sea $\lambda=\alpha+i\beta$ con $\alpha\ge0$ y $\mathbf v\ne0$ un vector propio complejo. Como $A$ es real, $\mathbf u=\operatorname{Re}(e^{\lambda t}\mathbf v)$ y $\mathbf w=\operatorname{Im}(e^{\lambda t}\mathbf v)$ son soluciones reales, y $|\mathbf u|^2+|\mathbf w|^2=|e^{\lambda t}\mathbf v|^2=e^{2\alpha t}|\mathbf v|^2\ge|\mathbf v|^2>0$. Una de las dos no tiende a $0$: no hay estabilidad asintótica. Si $\alpha>0$, la suma crece como $e^{2\alpha t}$: alguna de las dos es no acotada, y al multiplicar el dato inicial por un número pequeño (linealidad) sigue siéndolo. No hay $\delta$ para ningún $\varepsilon$.
 
-*(b).* Si $\operatorname{Re}\lambda\le0$ y los de parte real nula son semisimples, solo quedan términos acotados ($k=0$) o que decaen, así que $\|e^{tA}\|\le C$ y el origen es estable. Recíprocamente, si hay un $\operatorname{Re}\lambda>0$, es inestable por (c); y si hay $\operatorname{Re}\lambda=0$ con un bloque de tamaño $m\ge2$, $\|e^{tA}\|\ge ct^{m-1}\to\infty$: una solución no acotada, y por linealidad no hay $\delta$. $\blacksquare$
+*(b).* Si $\operatorname{Re}\lambda\le0$ y los de parte real nula son semisimples, solo quedan términos acotados ($k=0$) o que decaen, así que $\|e^{tA}\|\le C$ y el origen es estable. Recíprocamente, si hay un $\operatorname{Re}\lambda>0$, es inestable por (c); y si hay $\operatorname{Re}\lambda=0$ con un bloque de tamaño $m\ge2$, $\|e^{tA}\|\ge ct^{m-1}\to\infty$: una solución no acotada, y por linealidad no hay $\delta$.
 
 ∎
 
@@ -6310,7 +6310,7 @@ Un polinomio real con todas sus raíces en $\operatorname{Re}\lambda<0$ se llama
 
 **Lema 12.7** (coeficientes positivos). Si todas las raíces de $p(\lambda)=\lambda^n+c_1\lambda^{n-1}+\dots+c_n$ (coeficientes reales) tienen $\operatorname{Re}\lambda<0$, todos los $c_k$ son positivos.
 
-**Demostración · [Lema 12.7](https://aaramirez.github.io/mate-ecuaciones-diferenciales/12-estabilidad.html#ed12-coef).** Las raíces reales son $-r_j$ con $r_j>0$ y las complejas vienen en pares $-\alpha_k\pm i\beta_k$ con $\alpha_k>0$. Entonces $p=\prod(\lambda+r_j)\prod\big(\lambda^2+2\alpha_k\lambda+\alpha_k^2+\beta_k^2\big)$, un producto de polinomios mónicos con coeficientes positivos, y al multiplicar polinomios con coeficientes positivos todos los coeficientes del resultado siguen siendo positivos. $\blacksquare$
+**Demostración · [Lema 12.7](https://aaramirez.github.io/mate-ecuaciones-diferenciales/12-estabilidad.html#ed12-coef).** Las raíces reales son $-r_j$ con $r_j>0$ y las complejas vienen en pares $-\alpha_k\pm i\beta_k$ con $\alpha_k>0$. Entonces $p=\prod(\lambda+r_j)\prod\big(\lambda^2+2\alpha_k\lambda+\alpha_k^2+\beta_k^2\big)$, un producto de polinomios mónicos con coeficientes positivos, y al multiplicar polinomios con coeficientes positivos todos los coeficientes del resultado siguen siendo positivos.
 
 ∎
 
@@ -6318,7 +6318,7 @@ Para grado 2 la condición es completa, y la cuenta es una línea.
 
 **Teorema 12.8** (Routh-Hurwitz de grado 2). Las dos raíces de $\lambda^2+a_1\lambda+a_0$ tienen $\operatorname{Re}\lambda<0$ si y solo si $a_1>0$ y $a_0>0$.
 
-**Demostración · [Teorema 12.8](https://aaramirez.github.io/mate-ecuaciones-diferenciales/12-estabilidad.html#ed12-rh2).** Si $a_1^2<4a_0$ las raíces son complejas con parte real $-a_1/2$, y entonces $a_0>a_1^2/4\ge0$: la parte real es negativa si y solo si $a_1>0$, y en ese caso $a_0>0$ ya se cumple. Si $a_1^2\ge4a_0$ son reales, con suma $-a_1$ y producto $a_0$; ambas son negativas si y solo si el producto es positivo (mismo signo) y la suma, negativa. $\blacksquare$
+**Demostración · [Teorema 12.8](https://aaramirez.github.io/mate-ecuaciones-diferenciales/12-estabilidad.html#ed12-rh2).** Si $a_1^2<4a_0$ las raíces son complejas con parte real $-a_1/2$, y entonces $a_0>a_1^2/4\ge0$: la parte real es negativa si y solo si $a_1>0$, y en ese caso $a_0>0$ ya se cumple. Si $a_1^2\ge4a_0$ son reales, con suma $-a_1$ y producto $a_0$; ambas son negativas si y solo si el producto es positivo (mismo signo) y la suma, negativa.
 
 ∎
 
@@ -6348,7 +6348,7 @@ $$
 
 *Dos regiones conexas.* Sean $U=\{a_2a_1>a_0\}\cap\Omega$ y $W=\{a_2a_1<a_0\}\cap\Omega$. Cada una es conexa: para cada $(a_2,a_1)$ positivo, $a_0$ recorre un intervalo ($(0,a_2a_1)$ o $(a_2a_1,\infty)$). Como las raíces de un polinomio mónico dependen continuamente de sus coeficientes (consecuencia del teorema de Rouché), el número $n_+$ de raíces con $\operatorname{Re}\lambda>0$ (con multiplicidad) es localmente constante donde ninguna raíz toca el eje, es decir, en $U$ y en $W$; por conexidad, es constante en cada una.
 
-*Los dos valores.* En $(3,3,1)\in U$, $p=(\lambda+1)^3$ y $n_+=0$: toda $U$ es estable. En $(1,1,2)\in W$, $p'=3\lambda^2+2\lambda+1>0$, de modo que $p$ tiene una sola raíz real $\rho$, y como $p(-1)=1>0>-4=p(-2)$, $\rho\in(-2,-1)$. Las otras dos son complejas con suma $-1-\rho>0$, parte real positiva: $n_+=2$ en toda $W$. Con la frontera (raíces sobre el eje) y el exterior de $\Omega$ (el lema), queda que solo $U$ es estable, que es la [(12.2)](https://aaramirez.github.io/mate-ecuaciones-diferenciales/12-estabilidad.html#eq:ed12-rh3). $\blacksquare$
+*Los dos valores.* En $(3,3,1)\in U$, $p=(\lambda+1)^3$ y $n_+=0$: toda $U$ es estable. En $(1,1,2)\in W$, $p'=3\lambda^2+2\lambda+1>0$, de modo que $p$ tiene una sola raíz real $\rho$, y como $p(-1)=1>0>-4=p(-2)$, $\rho\in(-2,-1)$. Las otras dos son complejas con suma $-1-\rho>0$, parte real positiva: $n_+=2$ en toda $W$. Con la frontera (raíces sobre el eje) y el exterior de $\Omega$ (el lema), queda que solo $U$ es estable, que es la [(12.2)](https://aaramirez.github.io/mate-ecuaciones-diferenciales/12-estabilidad.html#eq:ed12-rh3).
 
 ∎
 
@@ -6482,7 +6482,7 @@ $$
 
 Si $a<0$, $\rho\to0$ y el origen es asintóticamente estable; si $a=0$, $\rho$ es constante y el origen es estable sin ser asintótico (un centro); si $a>0$, $\rho\to\infty$ en el tiempo finito $t^*=1/(2a\rho_0^2)$ y el origen es inestable.
 
-**Demostración · [Proposición 12.16](https://aaramirez.github.io/mate-ecuaciones-diferenciales/12-estabilidad.html#ed12-cd).** Con $r^2=x^2+y^2$, $2\rho\rho'=2xx'+2yy'=2\big(x(-y+axr^2)+y(x+ayr^2)\big)=2a\rho^4$, así que $\rho'=a\rho^3$. Para el ángulo, $\theta'=(xy'-yx')/\rho^2=\big(x(x+ay\rho^2)-y(-y+ax\rho^2)\big)/\rho^2=1$. Como $\big(\rho^{-2}\big)'=-2\rho^{-3}\rho'=-2a$, se tiene $\rho^{-2}=\rho_0^{-2}-2at$, que es la [(12.3)](https://aaramirez.github.io/mate-ecuaciones-diferenciales/12-estabilidad.html#eq:ed12-cd). Si $a<0$ el denominador crece sin cota y $\rho\to0$; $\rho(t)\le\rho_0$ da la estabilidad. Si $a=0$, $\rho=\rho_0$. Si $a>0$ el denominador se anula en $t^*$ y $\rho\to\infty$, para cualquier $\rho_0>0$ por pequeño que sea: no hay $\delta$. $\blacksquare$
+**Demostración · [Proposición 12.16](https://aaramirez.github.io/mate-ecuaciones-diferenciales/12-estabilidad.html#ed12-cd).** Con $r^2=x^2+y^2$, $2\rho\rho'=2xx'+2yy'=2\big(x(-y+axr^2)+y(x+ayr^2)\big)=2a\rho^4$, así que $\rho'=a\rho^3$. Para el ángulo, $\theta'=(xy'-yx')/\rho^2=\big(x(x+ay\rho^2)-y(-y+ax\rho^2)\big)/\rho^2=1$. Como $\big(\rho^{-2}\big)'=-2\rho^{-3}\rho'=-2a$, se tiene $\rho^{-2}=\rho_0^{-2}-2at$, que es la [(12.3)](https://aaramirez.github.io/mate-ecuaciones-diferenciales/12-estabilidad.html#eq:ed12-cd). Si $a<0$ el denominador crece sin cota y $\rho\to0$; $\rho(t)\le\rho_0$ da la estabilidad. Si $a=0$, $\rho=\rho_0$. Si $a>0$ el denominador se anula en $t^*$ y $\rho\to\infty$, para cualquier $\rho_0>0$ por pequeño que sea: no hay $\delta$.
 
 ∎
 
@@ -6510,7 +6510,7 @@ por la regla de la cadena, y se calcula **sin resolver la ecuación**.
 
 *(a).* Dado $\varepsilon>0$ se reduce hasta que la bola cerrada $\bar B_\varepsilon$ esté en $U$. La esfera $|\mathbf x-\mathbf x^*|=\varepsilon$ es compacta y $V>0$ en ella; sea $m$ su mínimo, $m>0$. Por continuidad de $V$ en $\mathbf x^*$ existe $\delta\in(0,\varepsilon)$ con $V<m$ en $B_\delta$. Si $|\mathbf x_0-\mathbf x^*|<\delta$, mientras la solución esté en $\bar B_\varepsilon$, $V(\mathbf x(t))\le V(\mathbf x_0)<m$ porque $\dot V\le0$; no toca la esfera, así que no sale de $B_\varepsilon$, existe para todo $t\ge0$ (queda en un compacto, [capítulo 9](https://aaramirez.github.io/mate-ecuaciones-diferenciales/09-existencia-y-unicidad.html)) y cumple $|\mathbf x(t)-\mathbf x^*|<\varepsilon$.
 
-*(b).* Es estable por (a). Sea $\mathbf x_0\in B_\delta$: $V(\mathbf x(t))$ decrece y es $\ge0$, así que tiene límite $L\ge0$. Si $L>0$, existe $\eta>0$ con $V<L$ en $B_\eta$ y por tanto $|\mathbf x(t)-\mathbf x^*|\ge\eta$ siempre: la órbita vive en la corona compacta $\eta\le|\mathbf x-\mathbf x^*|\le\varepsilon$, donde $\dot V$ es continua y negativa, con máximo $-c<0$. Entonces $V(\mathbf x(t))\le V(\mathbf x_0)-ct\to-\infty$, absurdo. Luego $L=0$. Para cualquier $\eta>0$, $V$ tiene mínimo positivo en la corona y $V(\mathbf x(t))\to0$ obliga a que $\mathbf x(t)$ entre en $B_\eta$ y se quede: $\mathbf x(t)\to\mathbf x^*$. $\blacksquare$
+*(b).* Es estable por (a). Sea $\mathbf x_0\in B_\delta$: $V(\mathbf x(t))$ decrece y es $\ge0$, así que tiene límite $L\ge0$. Si $L>0$, existe $\eta>0$ con $V<L$ en $B_\eta$ y por tanto $|\mathbf x(t)-\mathbf x^*|\ge\eta$ siempre: la órbita vive en la corona compacta $\eta\le|\mathbf x-\mathbf x^*|\le\varepsilon$, donde $\dot V$ es continua y negativa, con máximo $-c<0$. Entonces $V(\mathbf x(t))\le V(\mathbf x_0)-ct\to-\infty$, absurdo. Luego $L=0$. Para cualquier $\eta>0$, $V$ tiene mínimo positivo en la corona y $V(\mathbf x(t))\to0$ obliga a que $\mathbf x(t)$ entre en $B_\eta$ y se quede: $\mathbf x(t)\to\mathbf x^*$.
 
 ∎
 
@@ -6542,7 +6542,7 @@ Queda cumplir la promesa de la sección anterior: probar que los valores propios
 
 **Lema 12.20** (la ecuación de Lyapunov). Si todos los valores propios de $A$ tienen $\operatorname{Re}\lambda<0$, existe una matriz simétrica definida positiva $P$ con $A^{\mathsf T}P+PA=-I$.
 
-**Demostración · [Lema 12.20](https://aaramirez.github.io/mate-ecuaciones-diferenciales/12-estabilidad.html#ed12-lyap-eq).** Por el [Teorema 12.4](https://aaramirez.github.io/mate-ecuaciones-diferenciales/12-estabilidad.html#ed12-lineal), $\|e^{tA}\|\le Ce^{-\mu t}$, y $P=\int_0^\infty e^{tA^{\mathsf T}}e^{tA}\,dt$ converge. Es simétrica y $\mathbf x^{\mathsf T}P\mathbf x=\int_0^\infty|e^{tA}\mathbf x|^2dt>0$ si $\mathbf x\ne0$. Además $A^{\mathsf T}P+PA=\int_0^\infty\frac{d}{dt}\big(e^{tA^{\mathsf T}}e^{tA}\big)dt=\big[e^{tA^{\mathsf T}}e^{tA}\big]_0^\infty=-I$. $\blacksquare$
+**Demostración · [Lema 12.20](https://aaramirez.github.io/mate-ecuaciones-diferenciales/12-estabilidad.html#ed12-lyap-eq).** Por el [Teorema 12.4](https://aaramirez.github.io/mate-ecuaciones-diferenciales/12-estabilidad.html#ed12-lineal), $\|e^{tA}\|\le Ce^{-\mu t}$, y $P=\int_0^\infty e^{tA^{\mathsf T}}e^{tA}\,dt$ converge. Es simétrica y $\mathbf x^{\mathsf T}P\mathbf x=\int_0^\infty|e^{tA}\mathbf x|^2dt>0$ si $\mathbf x\ne0$. Además $A^{\mathsf T}P+PA=\int_0^\infty\frac{d}{dt}\big(e^{tA^{\mathsf T}}e^{tA}\big)dt=\big[e^{tA^{\mathsf T}}e^{tA}\big]_0^\infty=-I$.
 
 ∎
 
@@ -6552,7 +6552,7 @@ $$
 \dot V=\mathbf u^{\mathsf T}(J^{\mathsf T}P+PJ)\mathbf u+2\mathbf u^{\mathsf T}P\mathbf r(\mathbf u)=-|\mathbf u|^2+2\mathbf u^{\mathsf T}P\mathbf r(\mathbf u).
 $$
 
-Como $|\mathbf r(\mathbf u)|\le\epsilon|\mathbf u|$ para $|\mathbf u|$ pequeño, se elige $\epsilon=1/(4\|P\|)$ y queda $\dot V\le-|\mathbf u|^2+2\|P\|\epsilon|\mathbf u|^2=-\tfrac12|\mathbf u|^2<0$ cerca del origen. Por el [Teorema 12.17](https://aaramirez.github.io/mate-ecuaciones-diferenciales/12-estabilidad.html#ed12-lyapunov)(b), el equilibrio es asintóticamente estable. $\blacksquare$
+Como $|\mathbf r(\mathbf u)|\le\epsilon|\mathbf u|$ para $|\mathbf u|$ pequeño, se elige $\epsilon=1/(4\|P\|)$ y queda $\dot V\le-|\mathbf u|^2+2\|P\|\epsilon|\mathbf u|^2=-\tfrac12|\mathbf u|^2<0$ cerca del origen. Por el [Teorema 12.17](https://aaramirez.github.io/mate-ecuaciones-diferenciales/12-estabilidad.html#ed12-lyapunov)(b), el equilibrio es asintóticamente estable.
 
 ∎
 
@@ -6606,7 +6606,7 @@ Un infectado contagia a ritmo $\beta$ durante $1/\gamma$ días: $R_0=\beta/\gamm
 
 **Demostración · [Teorema 12.24](https://aaramirez.github.io/mate-ecuaciones-diferenciales/12-estabilidad.html#ed12-umbral).** *Idea:* $I'/I=\gamma(R_0S-1)$ solo depende de $S$, y $S$ solo baja.
 
-De las ecuaciones, $I'=\gamma I\,(R_0S-1)$ y $S'=-\beta SI\le0$, así que $S$ decrece. *(a)* Si $R_0S_0\le1$, para $t>0$ es $R_0S<1$ y $I'<0$; $I$ decrece, así que tiene límite $L\ge0$. Si $L>0$, $S'\le-\beta LS$ lleva $S$ a $0$, y entonces $I'\le-\tfrac12\gamma I$ para $t$ grande, contra $I\to L>0$: luego $I\to0$. Si $R_0<1$ y $S\le1$, $I'\le\gamma(R_0-1)I$ y $I(t)\le I_0e^{-\gamma(1-R_0)t}$: es la linealización de $I$ en $(1,0)$, de valor propio $\beta-\gamma=\gamma(R_0-1)<0$. *(b)* Si $R_0S_0>1$ al principio $I'>0$ y crece, mientras $S$ baja hasta cruzar $1/R_0$, donde $I'$ cambia de signo; después, $I'<0$. *(c)* De $dI/dS=-1+1/(R_0S)$ se obtiene la cantidad conservada $I+S-\tfrac1{R_0}\ln S=\text{constante}$. Si $S_0\to1$ e $I_0\to0$, en el máximo $S=1/R_0$ y $I_{\max}=1-\tfrac1{R_0}+\tfrac1{R_0}\ln\tfrac1{R_0}=1-\frac{1+\ln R_0}{R_0}>0$, que no tiende a $0$: arbitrariamente cerca de $(1,0)$ hay órbitas que llegan lejos. No hay $\delta$. $\blacksquare$
+De las ecuaciones, $I'=\gamma I\,(R_0S-1)$ y $S'=-\beta SI\le0$, así que $S$ decrece. *(a)* Si $R_0S_0\le1$, para $t>0$ es $R_0S<1$ y $I'<0$; $I$ decrece, así que tiene límite $L\ge0$. Si $L>0$, $S'\le-\beta LS$ lleva $S$ a $0$, y entonces $I'\le-\tfrac12\gamma I$ para $t$ grande, contra $I\to L>0$: luego $I\to0$. Si $R_0<1$ y $S\le1$, $I'\le\gamma(R_0-1)I$ y $I(t)\le I_0e^{-\gamma(1-R_0)t}$: es la linealización de $I$ en $(1,0)$, de valor propio $\beta-\gamma=\gamma(R_0-1)<0$. *(b)* Si $R_0S_0>1$ al principio $I'>0$ y crece, mientras $S$ baja hasta cruzar $1/R_0$, donde $I'$ cambia de signo; después, $I'<0$. *(c)* De $dI/dS=-1+1/(R_0S)$ se obtiene la cantidad conservada $I+S-\tfrac1{R_0}\ln S=\text{constante}$. Si $S_0\to1$ e $I_0\to0$, en el máximo $S=1/R_0$ y $I_{\max}=1-\tfrac1{R_0}+\tfrac1{R_0}\ln\tfrac1{R_0}=1-\frac{1+\ln R_0}{R_0}>0$, que no tiende a $0$: arbitrariamente cerca de $(1,0)$ hay órbitas que llegan lejos. No hay $\delta$.
 
 ∎
 

@@ -60,7 +60,7 @@ Las funciones $p$ y $q$ de un curso de este nivel son casi siempre racionales: $
 
 **Proposición 7.3** (puntos ordinarios con coeficientes polinomiales). Si $P,Q,R$ son polinomios que no tienen una raíz común, $x_0$ es un punto ordinario de $Py''+Qy'+Ry=0$ si y solo si $P(x_0)\neq0$. Esto vale también con $x_0$ complejo.
 
-**Demostración · [Proposición 7.3](https://aaramirez.github.io/mate-ecuaciones-diferenciales/07-soluciones-en-series.html#ed07-prop-ord).** Si $P(x_0)\neq0$, $Q/P$ y $R/P$ son cocientes de funciones analíticas con denominador no nulo, luego son analíticas en $x_0$. Recíprocamente, si $P(x_0)=0$, como $P,Q,R$ no comparten la raíz $x_0$, uno de $Q(x_0)$ o $R(x_0)$ no es cero, y entonces $Q/P$ o $R/P$ no está acotada cerca de $x_0$. Una función analítica en $x_0$ sí está acotada cerca de $x_0$ (es continua), así que ese coeficiente no es analítico: $x_0$ es singular. $\blacksquare$
+**Demostración · [Proposición 7.3](https://aaramirez.github.io/mate-ecuaciones-diferenciales/07-soluciones-en-series.html#ed07-prop-ord).** Si $P(x_0)\neq0$, $Q/P$ y $R/P$ son cocientes de funciones analíticas con denominador no nulo, luego son analíticas en $x_0$. Recíprocamente, si $P(x_0)=0$, como $P,Q,R$ no comparten la raíz $x_0$, uno de $Q(x_0)$ o $R(x_0)$ no es cero, y entonces $Q/P$ o $R/P$ no está acotada cerca de $x_0$. Una función analítica en $x_0$ sí está acotada cerca de $x_0$ (es continua), así que ese coeficiente no es analítico: $x_0$ es singular.
 
 ∎
 
@@ -80,7 +80,7 @@ Se usan dos hechos de [Sucesiones y series](https://aaramirez.github.io/mate-suc
 
 **Proposición 7.7** (la ecuación se vuelve una recurrencia). Sea $y=\sum_{n\ge0}a_nx^n$ con radio de convergencia $\rho>0$ y sean $P,Q,R$ polinomios. Entonces $y$ resuelve $Py''+Qy'+Ry=0$ en $\lvert x\rvert<\rho$ si y solo si, para cada $n\ge0$, el coeficiente de $x^n$ en $Py''+Qy'+Ry$ vale cero. Esa condición es una relación lineal entre un número finito de $a_k$: la **fórmula de recurrencia** (*recurrence relation*).
 
-**Demostración · [Proposición 7.7](https://aaramirez.github.io/mate-ecuaciones-diferenciales/07-soluciones-en-series.html#ed07-recurrencia).** Por derivación término a término, $y'=\sum na_nx^{n-1}$ y $y''=\sum n(n-1)a_nx^{n-2}$, con el mismo radio. Multiplicar una serie por un polinomio es sumar series corridas, de modo que $Py''+Qy'+Ry$ es una serie de potencias en $\lvert x\rvert<\rho$. Es la función cero si y solo si todos sus coeficientes son cero. El coeficiente de $x^n$ solo contiene los $a_k$ con $k$ entre $n-d$ y $n+2$, donde $d$ es el mayor grado de $P,Q,R$: son un número finito porque son polinomios. $\blacksquare$
+**Demostración · [Proposición 7.7](https://aaramirez.github.io/mate-ecuaciones-diferenciales/07-soluciones-en-series.html#ed07-recurrencia).** Por derivación término a término, $y'=\sum na_nx^{n-1}$ y $y''=\sum n(n-1)a_nx^{n-2}$, con el mismo radio. Multiplicar una serie por un polinomio es sumar series corridas, de modo que $Py''+Qy'+Ry$ es una serie de potencias en $\lvert x\rvert<\rho$. Es la función cero si y solo si todos sus coeficientes son cero. El coeficiente de $x^n$ solo contiene los $a_k$ con $k$ entre $n-d$ y $n+2$, donde $d$ es el mayor grado de $P,Q,R$: son un número finito porque son polinomios.
 
 ∎
 
@@ -110,7 +110,7 @@ Los dos ejemplos tienen la misma estructura, y el método es siempre el mismo.
 
 **Teorema 7.10** (la serie da una base). Si $x_0=0$ es ordinario y las series con $a_0=1,a_1=0$ y con $a_0=0,a_1=1$ convergen en un intervalo, son dos soluciones $y_1$ e $y_2$ que forman una base del espacio de soluciones, y $y=a_0y_1+a_1y_2$ es la solución con $y(0)=a_0$, $y'(0)=a_1$.
 
-**Demostración · [Teorema 7.10](https://aaramirez.github.io/mate-ecuaciones-diferenciales/07-soluciones-en-series.html#ed07-base).** Como $y=\sum a_nx^n$ cumple $y(0)=a_0$ e $y'(0)=a_1$, las dos series tienen datos iniciales $(1,0)$ y $(0,1)$, y su wronskiano en $0$ vale $1\cdot1-0\cdot0=1\neq0$. Por el corolario del wronskiano del [cap. 4](https://aaramirez.github.io/mate-ecuaciones-diferenciales/04-teoria-de-las-lineales.html), son una base. Cualquier solución con datos $(a_0,a_1)$ es $a_0y_1+a_1y_2$ por la unicidad del problema de valor inicial. $\blacksquare$
+**Demostración · [Teorema 7.10](https://aaramirez.github.io/mate-ecuaciones-diferenciales/07-soluciones-en-series.html#ed07-base).** Como $y=\sum a_nx^n$ cumple $y(0)=a_0$ e $y'(0)=a_1$, las dos series tienen datos iniciales $(1,0)$ y $(0,1)$, y su wronskiano en $0$ vale $1\cdot1-0\cdot0=1\neq0$. Por el corolario del wronskiano del [cap. 4](https://aaramirez.github.io/mate-ecuaciones-diferenciales/04-teoria-de-las-lineales.html), son una base. Cualquier solución con datos $(a_0,a_1)$ es $a_0y_1+a_1y_2$ por la unicidad del problema de valor inicial.
 
 ∎
 
@@ -270,7 +270,7 @@ x =  -6.0   suma parcial =  210.26872209   Ai = -0.32914517   error = 2.11e+02
 
 ## La ecuación de Legendre y sus polinomios
 
-La ecuación de Legendre aparece cuando se estudia un campo que depende solo de la distancia a un centro y del ángulo con un eje, como el potencial gravitacional de un cuerpo casi esférico (Adrien-Marie Legendre la introdujo en 1782 para eso). Con $x=\cos\theta$, donde $\theta$ es el ángulo respecto al eje norte-sur, el intervalo $[-1,1]$ es la esfera completa y los puntos singulares $x=\pm1$ son los polos. La deducción desde la ecuación de Laplace corresponde al curso de [Ecuaciones en derivadas parciales](https://aaramirez.github.io/mate-ecuaciones-en-derivadas-parciales/temario.html). Aquí se parte de la ecuación:
+La ecuación de Legendre aparece cuando se estudia un campo que depende solo de la distancia a un centro y del ángulo con un eje, como el potencial gravitacional de un cuerpo casi esférico (Adrien-Marie Legendre la introdujo en 1782 para eso). Con $x=\cos\theta$, donde $\theta$ es el ángulo respecto al eje norte-sur, el intervalo $[-1,1]$ es la esfera completa y los puntos singulares $x=\pm1$ son los polos. La deducción desde la ecuación de Laplace corresponde al curso de [Ecuaciones en derivadas parciales](https://aaramirez.github.io/mate-ecuaciones-en-derivadas-parciales/09-tres-o-mas-variables.html). Aquí se parte de la ecuación:
 
 $$
 (1-x^2)\,y''-2x\,y'+\nu(\nu+1)\,y=0.\tag{7.7}
@@ -319,7 +319,7 @@ La segunda propiedad es sobre los ceros.
 
 **Proposición 7.15** (los ceros de P_n). $P_n$ tiene exactamente $n$ ceros reales, todos simples y dentro de $(-1,1)$.
 
-**Demostración · [Proposición 7.15](https://aaramirez.github.io/mate-ecuaciones-diferenciales/07-soluciones-en-series.html#ed07-raices).** Sean $x_1,\dots,x_k$ los puntos de $(-1,1)$ donde $P_n$ cambia de signo; son a lo sumo $n$ porque $P_n$ es un polinomio de grado $n$. Supón $k<n$ y sea $r(x)=(x-x_1)\cdots(x-x_k)$, de grado $k<n$. Entonces $rP_n$ no cambia de signo en $(-1,1)$ y $\int_{-1}^1rP_n\neq0$. Pero $r$ es combinación de $P_0,\dots,P_k$ (hay un polinomio de cada grado, así que forman base de los polinomios de grado $\le k$), y cada $P_j$ con $j\le k<n$ es ortogonal a $P_n$: la integral es cero. Contradicción. Luego $k=n$: $P_n$ cambia de signo en $n$ puntos de $(-1,1)$, que son sus $n$ ceros, y son simples porque no hay más de $n$. $\blacksquare$
+**Demostración · [Proposición 7.15](https://aaramirez.github.io/mate-ecuaciones-diferenciales/07-soluciones-en-series.html#ed07-raices).** Sean $x_1,\dots,x_k$ los puntos de $(-1,1)$ donde $P_n$ cambia de signo; son a lo sumo $n$ porque $P_n$ es un polinomio de grado $n$. Supón $k<n$ y sea $r(x)=(x-x_1)\cdots(x-x_k)$, de grado $k<n$. Entonces $rP_n$ no cambia de signo en $(-1,1)$ y $\int_{-1}^1rP_n\neq0$. Pero $r$ es combinación de $P_0,\dots,P_k$ (hay un polinomio de cada grado, así que forman base de los polinomios de grado $\le k$), y cada $P_j$ con $j\le k<n$ es ortogonal a $P_n$: la integral es cero. Contradicción. Luego $k=n$: $P_n$ cambia de signo en $n$ puntos de $(-1,1)$, que son sus $n$ ceros, y son simples porque no hay más de $n$.
 
 ∎
 
@@ -387,7 +387,7 @@ $$
 H_m(wH_n')'-H_n(wH_m')'=2(m-n)\,w\,H_mH_n.
 $$
 
-El lado izquierdo es $\big(w(H_mH_n'-H_nH_m')\big)'$. Integrado en todo $\mathbb R$ da $0$, porque $w$ por un polinomio tiende a cero en $\pm\infty$. Así, $2(m-n)\int wH_mH_n=0$, y para $m\neq n$ la integral es cero. El valor $2^nn!\sqrt\pi$ para $m=n$ se encuentra en la [DLMF](https://dlmf.nist.gov/18.3); con $n=2$ es $8\sqrt\pi=14{,}179631$. $\blacksquare$
+El lado izquierdo es $\big(w(H_mH_n'-H_nH_m')\big)'$. Integrado en todo $\mathbb R$ da $0$, porque $w$ por un polinomio tiende a cero en $\pm\infty$. Así, $2(m-n)\int wH_mH_n=0$, y para $m\neq n$ la integral es cero. El valor $2^nn!\sqrt\pi$ para $m=n$ se encuentra en la [DLMF](https://dlmf.nist.gov/18.3); con $n=2$ es $8\sqrt\pi=14{,}179631$.
 
 ∎
 

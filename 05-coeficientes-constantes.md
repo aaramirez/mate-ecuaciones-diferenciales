@@ -51,7 +51,7 @@ Así, $e^{rx}$ resuelve $P(D)y=0$ exactamente cuando $P(r)=0$. Falta ver qué pa
 
 **Lema 5.3** (el desplazamiento). Para todo polinomio $P$, número $r$ y función $u$ derivable las veces necesarias, $P(D)\big(e^{rx}u\big)=e^{rx}\,P(D+r)\,u$, y $P(D+r)=\sum_{j\ge0}\dfrac{P^{(j)}(r)}{j!}D^j$.
 
-**Demostración · [Lema 5.3](https://aaramirez.github.io/mate-ecuaciones-diferenciales/05-coeficientes-constantes.html#ed05-desplazo).** Por la regla del producto, $D(e^{rx}u)=e^{rx}(u'+ru)=e^{rx}(D+r)u$. Repitiendo, $D^j(e^{rx}u)=e^{rx}(D+r)^ju$, y por linealidad se obtiene la primera fórmula. La segunda es la fórmula de Taylor del polinomio $P(r+s)=\sum_jP^{(j)}(r)s^j/j!$ evaluada en $s=D$ (los términos son potencias de $D$, que conmutan con los números). $\blacksquare$
+**Demostración · [Lema 5.3](https://aaramirez.github.io/mate-ecuaciones-diferenciales/05-coeficientes-constantes.html#ed05-desplazo).** Por la regla del producto, $D(e^{rx}u)=e^{rx}(u'+ru)=e^{rx}(D+r)u$. Repitiendo, $D^j(e^{rx}u)=e^{rx}(D+r)^ju$, y por linealidad se obtiene la primera fórmula. La segunda es la fórmula de Taylor del polinomio $P(r+s)=\sum_jP^{(j)}(r)s^j/j!$ evaluada en $s=D$ (los términos son potencias de $D$, que conmutan con los números).
 
 ∎
 
@@ -61,7 +61,7 @@ Así, $e^{rx}$ resuelve $P(D)y=0$ exactamente cuando $P(r)=0$. Falta ver qué pa
 
 *Soluciones.* Si $r$ tiene multiplicidad $m$, $P^{(k)}(r)=0$ para $k<m$. Por el [Lema 5.3](https://aaramirez.github.io/mate-ecuaciones-diferenciales/05-coeficientes-constantes.html#ed05-desplazo), $P(D)(x^je^{rx})=e^{rx}\sum_{k\ge m}\frac{P^{(k)}(r)}{k!}D^kx^j$, y para $j<m$ cada $D^kx^j$ con $k\ge m$ es cero: es solución (esto vale también para $r$ complejo, con funciones de valores complejos). Si $z=u+iv$ resuelve la ecuación, como $P(D)$ tiene coeficientes reales, $0=P(D)u+i\,P(D)v$ con ambos términos reales, y por eso $u$ y $v$ son soluciones. Con la fórmula de Euler $e^{i\theta}=\cos\theta+i\operatorname{sen}\theta$ (de la serie de Taylor, en [Sucesiones y series](https://aaramirez.github.io/mate-sucesiones-y-series/10-series-de-taylor.html)), la parte real e imaginaria de $x^je^{(\alpha+i\beta)x}$ son las funciones del enunciado.
 
-*Independencia.* Primero, las funciones complejas $x^je^{r_kx}$ (una por raíz y vuelta, conjugadas incluidas) son independientes: si $\sum_kQ_k(x)e^{r_kx}=0$ con $Q_k$ polinomios y $r_k$ distintos, se divide por $e^{r_1x}$ y se deriva $\operatorname{grado}(Q_1)+1$ veces; $Q_1$ desaparece, y como $(Qe^{sx})'=(Q'+sQ)e^{sx}$ conserva el grado cuando $s\ne0$, ningún otro $Q_k$ pasa a cero sin serlo. Por inducción en el número de raíces, todos los $Q_k$ son nulos. Las funciones reales salen de las complejas por sumas y diferencias de pares conjugados (una transformación invertible), así que también son independientes. Son $n$ (el teorema fundamental del álgebra da $n$ raíces contadas con multiplicidad) y el espacio de soluciones tiene dimensión $n$ por el [capítulo 4](https://aaramirez.github.io/mate-ecuaciones-diferenciales/04-teoria-de-las-lineales.html). $\blacksquare$
+*Independencia.* Primero, las funciones complejas $x^je^{r_kx}$ (una por raíz y vuelta, conjugadas incluidas) son independientes: si $\sum_kQ_k(x)e^{r_kx}=0$ con $Q_k$ polinomios y $r_k$ distintos, se divide por $e^{r_1x}$ y se deriva $\operatorname{grado}(Q_1)+1$ veces; $Q_1$ desaparece, y como $(Qe^{sx})'=(Q'+sQ)e^{sx}$ conserva el grado cuando $s\ne0$, ningún otro $Q_k$ pasa a cero sin serlo. Por inducción en el número de raíces, todos los $Q_k$ son nulos. Las funciones reales salen de las complejas por sumas y diferencias de pares conjugados (una transformación invertible), así que también son independientes. Son $n$ (el teorema fundamental del álgebra da $n$ raíces contadas con multiplicidad) y el espacio de soluciones tiene dimensión $n$ por el [capítulo 4](https://aaramirez.github.io/mate-ecuaciones-diferenciales/04-teoria-de-las-lineales.html).
 
 ∎
 
@@ -99,7 +99,7 @@ La regla que el laboratorio descubre, la de los **coeficientes indeterminados** 
 
 Sea $V_k$ el espacio de polinomios complejos de grado $\le k$ y $T=P(D+\lambda)=\sum_{j\ge s}c_jD^j$ con $c_s=P^{(s)}(\lambda)/s!\ne0$ (el [Lema 5.3](https://aaramirez.github.io/mate-ecuaciones-diferenciales/05-coeficientes-constantes.html#ed05-desplazo); los $c_j$ con $j<s$ son nulos). Se puede escribir $T=D^sU$ con $U=c_s+c_{s+1}D+\cdots$, que es $c_s$ por la identidad más un operador nilpotente: $U$ es invertible y conserva el grado. $T$ lleva $V_{m+s}$ en $V_m$ (cada $D^j$ con $j\ge s$ baja el grado en $j$ y $m+s-j\le m$). Su núcleo es $\{w:Uw\in\ker D^s=V_{s-1}\}=V_{s-1}$, de dimensión $s$. Por rango y nulidad, la imagen tiene dimensión $(m+s+1)-s=m+1=\dim V_m$: $T$ es sobreyectivo. Dado $S=G-iH\in V_m$, hay $w\in V_{m+s}$ con $Tw=S$, y como se pueden restar los términos de $V_{s-1}$ (están en el núcleo), $w=x^sW$ con $W\in V_m$.
 
-Por el [Lema 5.3](https://aaramirez.github.io/mate-ecuaciones-diferenciales/05-coeficientes-constantes.html#ed05-desplazo), $z=e^{\lambda x}x^sW$ cumple $P(D)z=e^{\lambda x}\,T(x^sW)=(G-iH)e^{\lambda x}$. Tomando parte real, y como $P(D)$ es real, $P(D)\operatorname{Re}z=\operatorname{Re}\big[(G-iH)e^{\lambda x}\big]=e^{ax}(G\cos bx+H\operatorname{sen}bx)=g$. Con $W=Q-iR$, $\operatorname{Re}z=x^se^{ax}(Q\cos bx+R\operatorname{sen}bx)$. $\blacksquare$
+Por el [Lema 5.3](https://aaramirez.github.io/mate-ecuaciones-diferenciales/05-coeficientes-constantes.html#ed05-desplazo), $z=e^{\lambda x}x^sW$ cumple $P(D)z=e^{\lambda x}\,T(x^sW)=(G-iH)e^{\lambda x}$. Tomando parte real, y como $P(D)$ es real, $P(D)\operatorname{Re}z=\operatorname{Re}\big[(G-iH)e^{\lambda x}\big]=e^{ax}(G\cos bx+H\operatorname{sen}bx)=g$. Con $W=Q-iR$, $\operatorname{Re}z=x^se^{ax}(Q\cos bx+R\operatorname{sen}bx)$.
 
 ∎
 
@@ -129,7 +129,7 @@ $$
 u_1'y_1+u_2'y_2=0,\qquad u_1'y_1'+u_2'y_2'=g.
 $$
 
-El determinante de este sistema es $W\ne0$, así que por Cramer $u_1'=-y_2g/W$ y $u_2'=y_1g/W$ (funciones continuas). Se integran, y con esas $u_i$ las dos igualdades valen, de modo que $y_p''+py_p'+qy_p=g$. $\blacksquare$
+El determinante de este sistema es $W\ne0$, así que por Cramer $u_1'=-y_2g/W$ y $u_2'=y_1g/W$ (funciones continuas). Se integran, y con esas $u_i$ las dos igualdades valen, de modo que $y_p''+py_p'+qy_p=g$.
 
 ∎
 
@@ -147,7 +147,7 @@ Dentro de una sola integral, $y_p(x)=\int_{x_0}^{x}\frac{y_1(s)y_2(x)-y_1(x)y_2(
 
 **Teorema 5.11** (Cauchy-Euler se vuelve de coeficientes constantes). Con $x=e^t$ y $u(t)=y(e^t)$, la ecuación equivale a $u''+(a-1)u'+bu=0$. Si las raíces del polinomio indicial son $r_1\ne r_2$ reales, $y=C_1x^{r_1}+C_2x^{r_2}$; si hay raíz doble $r$, $y=(C_1+C_2\ln x)x^r$; si son $\alpha\pm i\beta$, $y=x^\alpha\big(C_1\cos(\beta\ln x)+C_2\operatorname{sen}(\beta\ln x)\big)$.
 
-**Demostración · [Teorema 5.11](https://aaramirez.github.io/mate-ecuaciones-diferenciales/05-coeficientes-constantes.html#ed05-ce-sol).** Por la regla de la cadena, $u'(t)=y'(e^t)\,e^t=xy'$ y $u''(t)=xy'+x^2y''$, es decir, $xy'=u'$ y $x^2y''=u''-u'$. Sustituyendo, $x^2y''+axy'+by=u''+(a-1)u'+bu$. Como $t\mapsto e^t$ es una biyección de $\mathbb R$ en $(0,\infty)$, las soluciones de una ecuación corresponden una a una con las de la otra. Las de coeficientes constantes son las del [Teorema 5.4](https://aaramirez.github.io/mate-ecuaciones-diferenciales/05-coeficientes-constantes.html#ed05-raices) en $t$, y se regresa con $e^{rt}=x^r$ y $t=\ln x$. $\blacksquare$
+**Demostración · [Teorema 5.11](https://aaramirez.github.io/mate-ecuaciones-diferenciales/05-coeficientes-constantes.html#ed05-ce-sol).** Por la regla de la cadena, $u'(t)=y'(e^t)\,e^t=xy'$ y $u''(t)=xy'+x^2y''$, es decir, $xy'=u'$ y $x^2y''=u''-u'$. Sustituyendo, $x^2y''+axy'+by=u''+(a-1)u'+bu$. Como $t\mapsto e^t$ es una biyección de $\mathbb R$ en $(0,\infty)$, las soluciones de una ecuación corresponden una a una con las de la otra. Las de coeficientes constantes son las del [Teorema 5.4](https://aaramirez.github.io/mate-ecuaciones-diferenciales/05-coeficientes-constantes.html#ed05-raices) en $t$, y se regresa con $e^{rt}=x^r$ y $t=\ln x$.
 
 ∎
 
@@ -167,7 +167,7 @@ Sin amortiguamiento ni fuerza, $my''+ky=0$ se escribe $y''+\omega_0^2y=0$ con $\
 
 **Proposición 5.12** (la energía del oscilador). Para $my''+cy'+ky=0$, la energía $E=\tfrac12my'^2+\tfrac12ky^2$ (cinética más elástica, en J) cumple $E'=-c\,y'^2\le0$. Si $c=0$, $E$ es constante.
 
-**Demostración · [Proposición 5.12](https://aaramirez.github.io/mate-ecuaciones-diferenciales/05-coeficientes-constantes.html#ed05-energia).** $E'=my'y''+kyy'=y'(my''+ky)=y'(-cy')=-cy'^2$. $\blacksquare$
+**Demostración · [Proposición 5.12](https://aaramirez.github.io/mate-ecuaciones-diferenciales/05-coeficientes-constantes.html#ed05-energia).** $E'=my'y''+kyy'=y'(my''+ky)=y'(-cy')=-cy'^2$.
 
 ∎
 
@@ -202,7 +202,7 @@ En el caso **subamortiguado** (*underdamped*, $c<2\sqrt{mk}$), $y=e^{-ct/2m}\big
 
 **Proposición 5.14** (qué hace el amortiguamiento). Sea $m,k>0$ y $c>0$. (a) Toda solución de $my''+cy'+ky=0$ tiende a 0. (b) En los casos crítico y sobreamortiguado, una solución no trivial se anula como máximo una vez: no oscila. (c) La rapidez de decaimiento, $\min(-\operatorname{Re}r)$, vale $c/2m$ si $c\le2\sqrt{mk}$ y es menor que $\omega_0=\sqrt{k/m}$ si $c>2\sqrt{mk}$: **el amortiguamiento crítico es el que apaga más rápido**.
 
-**Demostración · [Proposición 5.14](https://aaramirez.github.io/mate-ecuaciones-diferenciales/05-coeficientes-constantes.html#ed05-amort).** (a) Si $c^2<4mk$ las raíces tienen parte real $-c/2m<0$. Si $c^2\ge4mk$, $\sqrt{c^2-4mk}<c$, así que ambas raíces son negativas. Como $x^je^{rx}\to0$ cuando $\operatorname{Re}r<0$, toda combinación tiende a 0. (b) $C_1e^{r_1t}+C_2e^{r_2t}=0$ equivale a $e^{(r_1-r_2)t}=-C_2/C_1$, y la exponencial es inyectiva: a lo sumo una solución. Igual con $C_1+C_2t=0$. (c) Con $c\le2\sqrt{mk}$ la parte real es $-c/2m$. Con $c>2\sqrt{mk}$ el decaimiento lento es $\frac{c-\sqrt{D}}{2m}$, $D=c^2-4mk$, y como $(c-\sqrt D)(c+\sqrt D)=4mk$ queda $\frac{2k}{c+\sqrt D}<\frac{2k}{c}<\frac{2k}{2\sqrt{mk}}=\omega_0$. En $c=2\sqrt{mk}$ vale justo $\omega_0$. $\blacksquare$
+**Demostración · [Proposición 5.14](https://aaramirez.github.io/mate-ecuaciones-diferenciales/05-coeficientes-constantes.html#ed05-amort).** (a) Si $c^2<4mk$ las raíces tienen parte real $-c/2m<0$. Si $c^2\ge4mk$, $\sqrt{c^2-4mk}<c$, así que ambas raíces son negativas. Como $x^je^{rx}\to0$ cuando $\operatorname{Re}r<0$, toda combinación tiende a 0. (b) $C_1e^{r_1t}+C_2e^{r_2t}=0$ equivale a $e^{(r_1-r_2)t}=-C_2/C_1$, y la exponencial es inyectiva: a lo sumo una solución. Igual con $C_1+C_2t=0$. (c) Con $c\le2\sqrt{mk}$ la parte real es $-c/2m$. Con $c>2\sqrt{mk}$ el decaimiento lento es $\frac{c-\sqrt{D}}{2m}$, $D=c^2-4mk$, y como $(c-\sqrt D)(c+\sqrt D)=4mk$ queda $\frac{2k}{c+\sqrt D}<\frac{2k}{c}<\frac{2k}{2\sqrt{mk}}=\omega_0$. En $c=2\sqrt{mk}$ vale justo $\omega_0$.
 
 ∎
 
@@ -230,7 +230,7 @@ $$
 
 (b) Toda solución se acerca a $y_p$ cuando $t\to\infty$. (c) $A$ tiene un máximo en $\omega>0$ exactamente si $c^2<2mk$, en $\omega_r=\sqrt{\omega_0^2-c^2/2m^2}$, con $A_{\max}=\dfrac{F_0}{c\,\omega_d}$, $\omega_d=\sqrt{\omega_0^2-c^2/4m^2}$.
 
-**Demostración · [Teorema 5.15](https://aaramirez.github.io/mate-ecuaciones-diferenciales/05-coeficientes-constantes.html#ed05-estacionaria).** (a) $F_0\cos\omega t=\operatorname{Re}(F_0e^{i\omega t})$. Por la [(5.2)](https://aaramirez.github.io/mate-ecuaciones-diferenciales/05-coeficientes-constantes.html#eq:ed05-exp), $z=\dfrac{F_0}{P(i\omega)}e^{i\omega t}$ cumple $P(D)z=F_0e^{i\omega t}$, y $P(i\omega)=k-m\omega^2+ic\omega\ne0$ porque $c>0$. Con $P(i\omega)=\rho e^{i\delta}$, $\rho=\sqrt{(k-m\omega^2)^2+c^2\omega^2}$, resulta $y_p=\operatorname{Re}z=\frac{F_0}{\rho}\cos(\omega t-\delta)$, como $P(D)$ es real. (b) La diferencia entre dos soluciones resuelve la homogénea y tiende a 0 por la [Proposición 5.14](https://aaramirez.github.io/mate-ecuaciones-diferenciales/05-coeficientes-constantes.html#ed05-amort). (c) $A$ es máxima donde $D(u)=(k-mu)^2+c^2u$ es mínimo, con $u=\omega^2\ge0$. $D'(u)=-2m(k-mu)+c^2=0$ da $u=\frac km-\frac{c^2}{2m^2}$, y $D''=2m^2>0$ confirma un mínimo; es admisible ($u>0$) justo cuando $c^2<2mk$. Si $c^2\ge2mk$, $D'>0$ para $u\ge0$ y $A$ solo baja. En $u=\omega_r^2$, $k-m\omega_r^2=c^2/2m$ y $D=c^2\big(\tfrac km-\tfrac{c^2}{4m^2}\big)=c^2\omega_d^2$, de modo que $A_{\max}=F_0/(c\,\omega_d)$. $\blacksquare$
+**Demostración · [Teorema 5.15](https://aaramirez.github.io/mate-ecuaciones-diferenciales/05-coeficientes-constantes.html#ed05-estacionaria).** (a) $F_0\cos\omega t=\operatorname{Re}(F_0e^{i\omega t})$. Por la [(5.2)](https://aaramirez.github.io/mate-ecuaciones-diferenciales/05-coeficientes-constantes.html#eq:ed05-exp), $z=\dfrac{F_0}{P(i\omega)}e^{i\omega t}$ cumple $P(D)z=F_0e^{i\omega t}$, y $P(i\omega)=k-m\omega^2+ic\omega\ne0$ porque $c>0$. Con $P(i\omega)=\rho e^{i\delta}$, $\rho=\sqrt{(k-m\omega^2)^2+c^2\omega^2}$, resulta $y_p=\operatorname{Re}z=\frac{F_0}{\rho}\cos(\omega t-\delta)$, como $P(D)$ es real. (b) La diferencia entre dos soluciones resuelve la homogénea y tiende a 0 por la [Proposición 5.14](https://aaramirez.github.io/mate-ecuaciones-diferenciales/05-coeficientes-constantes.html#ed05-amort). (c) $A$ es máxima donde $D(u)=(k-mu)^2+c^2u$ es mínimo, con $u=\omega^2\ge0$. $D'(u)=-2m(k-mu)+c^2=0$ da $u=\frac km-\frac{c^2}{2m^2}$, y $D''=2m^2>0$ confirma un mínimo; es admisible ($u>0$) justo cuando $c^2<2mk$. Si $c^2\ge2mk$, $D'>0$ para $u\ge0$ y $A$ solo baja. En $u=\omega_r^2$, $k-m\omega_r^2=c^2/2m$ y $D=c^2\big(\tfrac km-\tfrac{c^2}{4m^2}\big)=c^2\omega_d^2$, de modo que $A_{\max}=F_0/(c\,\omega_d)$.
 
 ∎
 
@@ -252,7 +252,7 @@ $$
 y=\frac{F_0}{\omega_0^2-\omega^2}\big(\cos\omega t-\cos\omega_0t\big)=\frac{2F_0}{\omega_0^2-\omega^2}\operatorname{sen}\frac{(\omega_0-\omega)t}{2}\,\operatorname{sen}\frac{(\omega_0+\omega)t}{2}.
 $$
 
-**Demostración · [Proposición 5.16](https://aaramirez.github.io/mate-ecuaciones-diferenciales/05-coeficientes-constantes.html#ed05-batidos).** Como $i\omega$ no es raíz de $r^2+\omega_0^2$, el [Teorema 5.6](https://aaramirez.github.io/mate-ecuaciones-diferenciales/05-coeficientes-constantes.html#ed05-indeterminados) da $y_p=\frac{F_0}{\omega_0^2-\omega^2}\cos\omega t$. Se le suma $-\frac{F_0}{\omega_0^2-\omega^2}\cos\omega_0t$, que es solución de la homogénea, para que $y(0)=0$; también $y'(0)=0$ porque ambas derivadas se anulan en $0$. La segunda forma es $\cos\alpha-\cos\beta=-2\operatorname{sen}\frac{\alpha+\beta}2\operatorname{sen}\frac{\alpha-\beta}2$. $\blacksquare$
+**Demostración · [Proposición 5.16](https://aaramirez.github.io/mate-ecuaciones-diferenciales/05-coeficientes-constantes.html#ed05-batidos).** Como $i\omega$ no es raíz de $r^2+\omega_0^2$, el [Teorema 5.6](https://aaramirez.github.io/mate-ecuaciones-diferenciales/05-coeficientes-constantes.html#ed05-indeterminados) da $y_p=\frac{F_0}{\omega_0^2-\omega^2}\cos\omega t$. Se le suma $-\frac{F_0}{\omega_0^2-\omega^2}\cos\omega_0t$, que es solución de la homogénea, para que $y(0)=0$; también $y'(0)=0$ porque ambas derivadas se anulan en $0$. La segunda forma es $\cos\alpha-\cos\beta=-2\operatorname{sen}\frac{\alpha+\beta}2\operatorname{sen}\frac{\alpha-\beta}2$.
 
 ∎
 
@@ -268,7 +268,7 @@ Con $\omega_0=2$, $\omega=1{,}8$, $F_0=1$: $y=\frac{2}{0{,}76}\operatorname{sen}
 
 **Proposición 5.17** (resonancia pura). La solución de $y''+\omega_0^2y=F_0\cos\omega_0t$, $y(0)=y'(0)=0$ es $y=\dfrac{F_0}{2\omega_0}\,t\operatorname{sen}\omega_0t$: oscila con amplitud que crece linealmente.
 
-**Demostración · [Proposición 5.17](https://aaramirez.github.io/mate-ecuaciones-diferenciales/05-coeficientes-constantes.html#ed05-resonancia-pura).** Aquí $i\omega_0$ es raíz simple de $r^2+\omega_0^2$, y el [Teorema 5.6](https://aaramirez.github.io/mate-ecuaciones-diferenciales/05-coeficientes-constantes.html#ed05-indeterminados) pide $s=1$. Directo: $(t\operatorname{sen}\omega_0t)''=2\omega_0\cos\omega_0t-\omega_0^2t\operatorname{sen}\omega_0t$, así que $y''+\omega_0^2y=\frac{F_0}{2\omega_0}\,2\omega_0\cos\omega_0t=F_0\cos\omega_0t$, y $y(0)=0$, $y'(0)=\frac{F_0}{2\omega_0}\big(\operatorname{sen}0+\omega_0\cdot0\big)=0$. (También es el límite de los batidos cuando $\omega\to\omega_0$, por L'Hôpital en $\omega$.) $\blacksquare$
+**Demostración · [Proposición 5.17](https://aaramirez.github.io/mate-ecuaciones-diferenciales/05-coeficientes-constantes.html#ed05-resonancia-pura).** Aquí $i\omega_0$ es raíz simple de $r^2+\omega_0^2$, y el [Teorema 5.6](https://aaramirez.github.io/mate-ecuaciones-diferenciales/05-coeficientes-constantes.html#ed05-indeterminados) pide $s=1$. Directo: $(t\operatorname{sen}\omega_0t)''=2\omega_0\cos\omega_0t-\omega_0^2t\operatorname{sen}\omega_0t$, así que $y''+\omega_0^2y=\frac{F_0}{2\omega_0}\,2\omega_0\cos\omega_0t=F_0\cos\omega_0t$, y $y(0)=0$, $y'(0)=\frac{F_0}{2\omega_0}\big(\operatorname{sen}0+\omega_0\cdot0\big)=0$. (También es el límite de los batidos cuando $\omega\to\omega_0$, por L'Hôpital en $\omega$.)
 
 ∎
 

@@ -15,7 +15,7 @@ licencia: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.es)
 
 El material de Matemática está en proceso de curado: puede tener errores.
 
-Un tambor circular de radio $a$ se golpea en el centro. La membrana (*membrane*) tiene una tensión $\tau$ (en N/m) y una densidad $\sigma$ (en kg/m²), y el desplazamiento vertical $u(r,t)$ de cada punto, a distancia $r$ del centro, obedece la ecuación de ondas (*wave equation*, la que describe cómo viaja una perturbación) $\sigma\,u_{tt}=\tau\,(u_{rr}+u_r/r)$ (el desarrollo está en [Ecuaciones en derivadas parciales](https://aaramirez.github.io/mate-ecuaciones-en-derivadas-parciales/temario.html)). Un **modo normal** (*normal mode*) es un movimiento $u=R(r)\cos\omega t$ en que todos los puntos oscilan a la vez. Al sustituir queda
+Un tambor circular de radio $a$ se golpea en el centro. La membrana (*membrane*) tiene una tensión $\tau$ (en N/m) y una densidad $\sigma$ (en kg/m²), y el desplazamiento vertical $u(r,t)$ de cada punto, a distancia $r$ del centro, obedece la ecuación de ondas (*wave equation*, la que describe cómo viaja una perturbación) $\sigma\,u_{tt}=\tau\,(u_{rr}+u_r/r)$ (el desarrollo está en [Ecuaciones en derivadas parciales](https://aaramirez.github.io/mate-ecuaciones-en-derivadas-parciales/09-tres-o-mas-variables.html)). Un **modo normal** (*normal mode*) es un movimiento $u=R(r)\cos\omega t$ en que todos los puntos oscilan a la vez. Al sustituir queda
 
 $$
 R''+\frac1r R'+k^2R=0,\qquad k^2=\frac{\sigma\omega^2}{\tau}\ \ (\text{en m}^{-2}),
@@ -69,7 +69,7 @@ $$
 (n+r)(n+r-1)a_n+\sum_{k=0}^n\big[(n-k+r)p_k+q_k\big]a_{n-k}=0 .
 $$
 
-El término $k=0$ da $\big[(n+r)(n+r-1)+p_0(n+r)+q_0\big]a_n=F(n+r)\,a_n$. Con $n=0$ queda $F(r)a_0=0$, y como $a_0\ne0$, $F(r)=0$. Con $n\ge1$ queda [(8.2)](https://aaramirez.github.io/mate-ecuaciones-diferenciales/08-frobenius-y-funciones-especiales.html#eq:ed08-rec). Cada paso es una equivalencia, de modo que el recíproco vale. $\blacksquare$
+El término $k=0$ da $\big[(n+r)(n+r-1)+p_0(n+r)+q_0\big]a_n=F(n+r)\,a_n$. Con $n=0$ queda $F(r)a_0=0$, y como $a_0\ne0$, $F(r)=0$. Con $n\ge1$ queda [(8.2)](https://aaramirez.github.io/mate-ecuaciones-diferenciales/08-frobenius-y-funciones-especiales.html#eq:ed08-rec). Cada paso es una equivalencia, de modo que el recíproco vale.
 
 ∎
 
@@ -77,7 +77,7 @@ La ecuación indicial es de segundo grado: tiene dos raíces $r_1\ge r_2$ (si so
 
 **Teorema 8.5** (la primera solución de Frobenius). Sean $r_1\ge r_2$ las raíces reales de $F$ y $\rho$ el menor de los radios de convergencia de $P$ y $Q$. Entonces existe una solución $y_1=x^{r_1}\sum_{n\ge0}a_nx^n$, con $a_0=1$, cuya serie converge para $\lvert x\rvert<\rho$.
 
-**Demostración · [Teorema 8.5](https://aaramirez.github.io/mate-ecuaciones-diferenciales/08-frobenius-y-funciones-especiales.html#ed08-frobenius).** Los coeficientes existen: como $F(r)=(r-r_1)(r-r_2)$, para $n\ge1$ es $F(r_1+n)=n\,(n+r_1-r_2)>0$, y la recurrencia [(8.2)](https://aaramirez.github.io/mate-ecuaciones-diferenciales/08-frobenius-y-funciones-especiales.html#eq:ed08-rec) con $r=r_1$ determina cada $a_n$ de los anteriores. Por [Proposición 8.4](https://aaramirez.github.io/mate-ecuaciones-diferenciales/08-frobenius-y-funciones-especiales.html#ed08-recurrencia), la serie formal resuelve la ecuación. Que converge para $\lvert x\rvert<\rho$ se enuncia sin demostración (Fuchs; se prueba con una serie mayorante, como la del radio de convergencia del cap. 7). $\blacksquare$
+**Demostración · [Teorema 8.5](https://aaramirez.github.io/mate-ecuaciones-diferenciales/08-frobenius-y-funciones-especiales.html#ed08-frobenius).** Los coeficientes existen: como $F(r)=(r-r_1)(r-r_2)$, para $n\ge1$ es $F(r_1+n)=n\,(n+r_1-r_2)>0$, y la recurrencia [(8.2)](https://aaramirez.github.io/mate-ecuaciones-diferenciales/08-frobenius-y-funciones-especiales.html#eq:ed08-rec) con $r=r_1$ determina cada $a_n$ de los anteriores. Por [Proposición 8.4](https://aaramirez.github.io/mate-ecuaciones-diferenciales/08-frobenius-y-funciones-especiales.html#ed08-recurrencia), la serie formal resuelve la ecuación. Que converge para $\lvert x\rvert<\rho$ se enuncia sin demostración (Fuchs; se prueba con una serie mayorante, como la del radio de convergencia del cap. 7).
 
 ∎
 
@@ -133,7 +133,7 @@ $$
 
 Para $N=0$ es $u_0=1$ y queda el caso 2. Para $N\ge1$ es el caso 3, con $C=u_N$ y primer coeficiente $-u_0/N\ne0$. En cualquier caso $y_2$ es independiente de $y_1$ por ser $y_2/y_1$ no constante.
 
-Falta el criterio de $C$. Si el lado derecho de [(8.2)](https://aaramirez.github.io/mate-ecuaciones-diferenciales/08-frobenius-y-funciones-especiales.html#eq:ed08-rec) se anula en $n=N$ con $r=r_2$, la ecuación $0\cdot a_N=0$ deja libre a $a_N$ y la recurrencia da una serie de Frobenius para $r_2$, sin logaritmo, $z=x^{r_2}\sum a_nx^n$. Como $y_1,y_2$ son una base, $z=\alpha y_1+\beta y_2$ con $\beta\ne0$ (si no, $z$ sería múltiplo de $y_1$, que empieza con $x^{r_1}$, y no con $x^{r_2}$). Despejando, $\beta u_N\,y_1\ln x$ sería una serie $x^{r_2}\sum c_nx^n$, y entonces $\ln x=x^{r_2-r_1}\cdot(\text{cociente de series})$, imposible: $\ln x$ no está acotada y, sin embargo, crece más despacio que toda potencia $x^{-m}$. Por tanto $C=u_N=0$. Al revés, si $C=0$, $y_2=x^{r_2}\sum b_nx^n$ es una serie de Frobenius y cumple la recurrencia, cuya ecuación en $n=N$ es $0\cdot b_N=(\text{lado derecho})$, así que este se anula. $\blacksquare$
+Falta el criterio de $C$. Si el lado derecho de [(8.2)](https://aaramirez.github.io/mate-ecuaciones-diferenciales/08-frobenius-y-funciones-especiales.html#eq:ed08-rec) se anula en $n=N$ con $r=r_2$, la ecuación $0\cdot a_N=0$ deja libre a $a_N$ y la recurrencia da una serie de Frobenius para $r_2$, sin logaritmo, $z=x^{r_2}\sum a_nx^n$. Como $y_1,y_2$ son una base, $z=\alpha y_1+\beta y_2$ con $\beta\ne0$ (si no, $z$ sería múltiplo de $y_1$, que empieza con $x^{r_1}$, y no con $x^{r_2}$). Despejando, $\beta u_N\,y_1\ln x$ sería una serie $x^{r_2}\sum c_nx^n$, y entonces $\ln x=x^{r_2-r_1}\cdot(\text{cociente de series})$, imposible: $\ln x$ no está acotada y, sin embargo, crece más despacio que toda potencia $x^{-m}$. Por tanto $C=u_N=0$. Al revés, si $C=0$, $y_2=x^{r_2}\sum b_nx^n$ es una serie de Frobenius y cumple la recurrencia, cuya ecuación en $n=N$ es $0\cdot b_N=(\text{lado derecho})$, así que este se anula.
 
 ∎
 
@@ -157,7 +157,7 @@ $$
 
 **Proposición 8.9** (la serie de J de ν resuelve la ecuación de Bessel). La serie [(8.3)](https://aaramirez.github.io/mate-ecuaciones-diferenciales/08-frobenius-y-funciones-especiales.html#eq:ed08-bessel) converge para todo $x$ y resuelve $x^2y''+xy'+(x^2-\nu^2)y=0$. Vale $J_0(0)=1$ y $J_\nu(0)=0$ si $\nu>0$.
 
-**Demostración · [Proposición 8.9](https://aaramirez.github.io/mate-ecuaciones-diferenciales/08-frobenius-y-funciones-especiales.html#ed08-bessel-sol).** Se toma $a_0=\dfrac1{2^\nu\Gamma(\nu+1)}$ en la solución de Frobenius con $r=\nu$. La recurrencia da $a_{2m}=\dfrac{(-1)^m a_0}{4^m\,m!\,(\nu+1)(\nu+2)\cdots(\nu+m)}$ y, como $\Gamma(m+\nu+1)=(\nu+m)\cdots(\nu+1)\Gamma(\nu+1)$, esto es $\dfrac{(-1)^m}{2^{2m+\nu}\,m!\,\Gamma(m+\nu+1)}$, el coeficiente de $x^{2m+\nu}$ en [(8.3)](https://aaramirez.github.io/mate-ecuaciones-diferenciales/08-frobenius-y-funciones-especiales.html#eq:ed08-bessel). Los polinomios $P=1$ y $Q=x^2-\nu^2$ tienen radio infinito, y por [Teorema 8.5](https://aaramirez.github.io/mate-ecuaciones-diferenciales/08-frobenius-y-funciones-especiales.html#ed08-frobenius) la serie converge siempre. $\blacksquare$
+**Demostración · [Proposición 8.9](https://aaramirez.github.io/mate-ecuaciones-diferenciales/08-frobenius-y-funciones-especiales.html#ed08-bessel-sol).** Se toma $a_0=\dfrac1{2^\nu\Gamma(\nu+1)}$ en la solución de Frobenius con $r=\nu$. La recurrencia da $a_{2m}=\dfrac{(-1)^m a_0}{4^m\,m!\,(\nu+1)(\nu+2)\cdots(\nu+m)}$ y, como $\Gamma(m+\nu+1)=(\nu+m)\cdots(\nu+1)\Gamma(\nu+1)$, esto es $\dfrac{(-1)^m}{2^{2m+\nu}\,m!\,\Gamma(m+\nu+1)}$, el coeficiente de $x^{2m+\nu}$ en [(8.3)](https://aaramirez.github.io/mate-ecuaciones-diferenciales/08-frobenius-y-funciones-especiales.html#eq:ed08-bessel). Los polinomios $P=1$ y $Q=x^2-\nu^2$ tienen radio infinito, y por [Teorema 8.5](https://aaramirez.github.io/mate-ecuaciones-diferenciales/08-frobenius-y-funciones-especiales.html#ed08-frobenius) la serie converge siempre.
 
 ∎
 
@@ -173,7 +173,7 @@ $$
 x^2y''+xy'+\big(x^2-\tfrac14\big)y=x^{3/2}u''+\big(\tfrac34-\tfrac12-\tfrac14\big)x^{-1/2}u+x^{3/2}u=x^{3/2}(u''+u).
 $$
 
-Entonces $y=x^{-1/2}(A\operatorname{sen}x+B\cos x)$. Cerca de $0$, $J_{1/2}\approx a_0x^{1/2}$ con $a_0=\dfrac1{\sqrt2\,\Gamma(3/2)}=\sqrt{2/\pi}$ (pues $\Gamma(\tfrac32)=\tfrac12\sqrt\pi$), y $x^{-1/2}A\operatorname{sen}x\approx Ax^{1/2}$: $A=\sqrt{2/\pi}$ y $B=0$. La serie [(8.3)](https://aaramirez.github.io/mate-ecuaciones-diferenciales/08-frobenius-y-funciones-especiales.html#eq:ed08-bessel) con $\nu=-\tfrac12$ empieza con $x^{-1/2}$ y su valor $a_0x^{-1/2}\approx\sqrt{2/\pi}\,x^{-1/2}$ fija $B=\sqrt{2/\pi}$; y como esa serie solo tiene potencias $x^{-1/2+2m}$, $A=0$. $\blacksquare$
+Entonces $y=x^{-1/2}(A\operatorname{sen}x+B\cos x)$. Cerca de $0$, $J_{1/2}\approx a_0x^{1/2}$ con $a_0=\dfrac1{\sqrt2\,\Gamma(3/2)}=\sqrt{2/\pi}$ (pues $\Gamma(\tfrac32)=\tfrac12\sqrt\pi$), y $x^{-1/2}A\operatorname{sen}x\approx Ax^{1/2}$: $A=\sqrt{2/\pi}$ y $B=0$. La serie [(8.3)](https://aaramirez.github.io/mate-ecuaciones-diferenciales/08-frobenius-y-funciones-especiales.html#eq:ed08-bessel) con $\nu=-\tfrac12$ empieza con $x^{-1/2}$ y su valor $a_0x^{-1/2}\approx\sqrt{2/\pi}\,x^{-1/2}$ fija $B=\sqrt{2/\pi}$; y como esa serie solo tiene potencias $x^{-1/2+2m}$, $A=0$.
 
 ∎
 
@@ -313,7 +313,7 @@ $$
 (x^2-1)v^{(n+2)}+2(n+1)x\,v^{(n+1)}+n(n+1)v^{(n)}=2n\big[x\,v^{(n+1)}+(n+1)v^{(n)}\big].
 $$
 
-Con $w=v^{(n)}$ queda $(x^2-1)w''+2xw'-n(n+1)w=0$, que multiplicada por $-1$ es la ecuación de Legendre. Como $v$ es un polinomio de grado $2n$, $w$ lo es de grado $n$, y salvo un factor el único polinomio que resuelve la ecuación es $P_n$: la recurrencia $a_{k+2}=\dfrac{k(k+1)-n(n+1)}{(k+1)(k+2)}\,a_k$ (como en el cap. 7) solo se anula en $k=n$, así que de las dos series, par e impar, termina una sola. Para fijar el factor, $v=(x-1)^n(x+1)^n$ y $v^{(n)}(1)=n!\,2^n$, de modo que $w/(2^nn!)$ vale $1$ en $x=1$. $\blacksquare$
+Con $w=v^{(n)}$ queda $(x^2-1)w''+2xw'-n(n+1)w=0$, que multiplicada por $-1$ es la ecuación de Legendre. Como $v$ es un polinomio de grado $2n$, $w$ lo es de grado $n$, y salvo un factor el único polinomio que resuelve la ecuación es $P_n$: la recurrencia $a_{k+2}=\dfrac{k(k+1)-n(n+1)}{(k+1)(k+2)}\,a_k$ (como en el cap. 7) solo se anula en $k=n$, así que de las dos series, par e impar, termina una sola. Para fijar el factor, $v=(x-1)^n(x+1)^n$ y $v^{(n)}(1)=n!\,2^n$, de modo que $w/(2^nn!)$ vale $1$ en $x=1$.
 
 ∎
 
@@ -343,7 +343,7 @@ $$
 \frac{d}{dx}\big[x^{-\nu}J_\nu\big]=\sum_{m\ge1}\frac{(-1)^m\,2m\,x^{2m-1}}{2^{2m+\nu}\,m!\,\Gamma(m+\nu+1)}=-\sum_{k\ge0}\frac{(-1)^k\,x^{2k+1}}{2^{2k+\nu+1}\,k!\,\Gamma(k+\nu+2)}=-x^{-\nu}J_{\nu+1}.
 $$
 
-Al desarrollar el producto en cada identidad, $\nu x^{\nu-1}J_\nu+x^\nu J_\nu'=x^\nu J_{\nu-1}$ y $-\nu x^{-\nu-1}J_\nu+x^{-\nu}J_\nu'=-x^{-\nu}J_{\nu+1}$, se obtienen $J_\nu'=J_{\nu-1}-\frac\nu xJ_\nu$ y $J_\nu'=-J_{\nu+1}+\frac\nu xJ_\nu$; sumar y restar da las otras dos. Con $\nu=0$, la segunda identidad da $J_0'=-J_1$. $\blacksquare$
+Al desarrollar el producto en cada identidad, $\nu x^{\nu-1}J_\nu+x^\nu J_\nu'=x^\nu J_{\nu-1}$ y $-\nu x^{-\nu-1}J_\nu+x^{-\nu}J_\nu'=-x^{-\nu}J_{\nu+1}$, se obtienen $J_\nu'=J_{\nu-1}-\frac\nu xJ_\nu$ y $J_\nu'=-J_{\nu+1}+\frac\nu xJ_\nu$; sumar y restar da las otras dos. Con $\nu=0$, la segunda identidad da $J_0'=-J_1$.
 
 ∎
 
@@ -365,11 +365,11 @@ $$
 
 Se integra de $0$ a $1$. En $x=0$ el corchete vale $0$ (es $x$ por algo acotado). En $x=1$ vale $u'(1)v(1)-u(1)v'(1)$, y con $\alpha$ y $\beta$ ceros de $J_0$ es $u(1)=J_0(\alpha)=0$ y $v(1)=J_0(\beta)=0$. Así $(\beta^2-\alpha^2)\int_0^1xuv\,dx=0$, y para $\alpha\ne\beta$ la integral es $0$.
 
-Para la norma, con $\alpha$ un cero de $J_0$ y $u=J_0(\alpha x)$: $\dfrac{d}{dx}\big[(xu')^2\big]=2xu'\,(xu')'=-2\alpha^2x^2uu'=-\alpha^2x^2(u^2)'$. Se integra de $0$ a $1$ y se integra por partes el lado derecho: $u'(1)^2=-\alpha^2\big[x^2u^2\big]_0^1+2\alpha^2\int_0^1xu^2dx=2\alpha^2\int_0^1xu^2dx$, porque $u(1)=0$. Como $u'(1)=\alpha J_0'(\alpha)=-\alpha J_1(\alpha)$ por [Teorema 8.14](https://aaramirez.github.io/mate-ecuaciones-diferenciales/08-frobenius-y-funciones-especiales.html#ed08-rec-bessel), resulta $\int_0^1xu^2dx=\tfrac12J_1(\alpha)^2$. $\blacksquare$
+Para la norma, con $\alpha$ un cero de $J_0$ y $u=J_0(\alpha x)$: $\dfrac{d}{dx}\big[(xu')^2\big]=2xu'\,(xu')'=-2\alpha^2x^2uu'=-\alpha^2x^2(u^2)'$. Se integra de $0$ a $1$ y se integra por partes el lado derecho: $u'(1)^2=-\alpha^2\big[x^2u^2\big]_0^1+2\alpha^2\int_0^1xu^2dx=2\alpha^2\int_0^1xu^2dx$, porque $u(1)=0$. Como $u'(1)=\alpha J_0'(\alpha)=-\alpha J_1(\alpha)$ por [Teorema 8.14](https://aaramirez.github.io/mate-ecuaciones-diferenciales/08-frobenius-y-funciones-especiales.html#ed08-rec-bessel), resulta $\int_0^1xu^2dx=\tfrac12J_1(\alpha)^2$.
 
 ∎
 
-Con ello una función $f$ en $[0,1]$ se desarrolla en una **serie de Fourier-Bessel** (*Fourier-Bessel series*, una suma de modos), $f(x)=\sum c_kJ_0(\alpha_kx)$ con $c_k=\dfrac{2}{J_1(\alpha_k)^2}\displaystyle\int_0^1xf(x)J_0(\alpha_kx)\,dx$ (que la serie converja a $f$ es el teorema de Sturm-Liouville, de [Ecuaciones en derivadas parciales](https://aaramirez.github.io/mate-ecuaciones-en-derivadas-parciales/temario.html)). Es la forma de escribir cualquier golpe inicial sobre el tambor como suma de sus modos.
+Con ello una función $f$ en $[0,1]$ se desarrolla en una **serie de Fourier-Bessel** (*Fourier-Bessel series*, una suma de modos), $f(x)=\sum c_kJ_0(\alpha_kx)$ con $c_k=\dfrac{2}{J_1(\alpha_k)^2}\displaystyle\int_0^1xf(x)J_0(\alpha_kx)\,dx$ (que la serie converja a $f$ es el teorema de Sturm-Liouville, de [Ecuaciones en derivadas parciales](https://aaramirez.github.io/mate-ecuaciones-en-derivadas-parciales/10-sturm-liouville.html)). Es la forma de escribir cualquier golpe inicial sobre el tambor como suma de sus modos.
 
 ## Clasificación por singularidades: la ecuación hipergeométrica y sus casos (Gegenbauer, Legendre)
 
@@ -401,7 +401,7 @@ Los casos se comprueban sustituyendo. Con $b=c$ la serie [(8.9)](https://aaramir
 
 **Proposición 8.18** (Legendre y Gegenbauer como hipergeométricas). Con $z=1-2x$, es $y(x)=F\big(-n,\,n+2\lambda;\,\lambda+\tfrac12;\,\tfrac{1-z}2\big)$ solución de $(1-z^2)\,\dfrac{d^2y}{dz^2}-(2\lambda+1)\,z\,\dfrac{dy}{dz}+n(n+2\lambda)\,y=0$, la ecuación de los **polinomios de Gegenbauer** $C_n^{(\lambda)}$. Con $\lambda=\tfrac12$ es la de Legendre, y $P_n(z)=F\big(-n,n+1;1;\tfrac{1-z}2\big)$.
 
-**Demostración · [Proposición 8.18](https://aaramirez.github.io/mate-ecuaciones-diferenciales/08-frobenius-y-funciones-especiales.html#ed08-gegenbauer).** Con $x=\tfrac{1-z}2$ se tiene $\dfrac{d}{dx}=-2\dfrac d{dz}$ y $x(1-x)=\dfrac{1-z^2}4$. Para [(8.8)](https://aaramirez.github.io/mate-ecuaciones-diferenciales/08-frobenius-y-funciones-especiales.html#eq:ed08-hiper) con $a=-n$, $b=n+2\lambda$, $c=\lambda+\tfrac12$ (de modo que $a+b+1=2\lambda+1$): $x(1-x)y_{xx}=(1-z^2)y_{zz}$; $c-(2\lambda+1)x=\lambda+\tfrac12-(2\lambda+1)\tfrac{1-z}2=\tfrac{(2\lambda+1)z}2$, y por tanto $[\ ]y_x=-(2\lambda+1)z\,y_z$; $-ab=n(n+2\lambda)$. La ecuación queda la del enunciado. Con $\lambda=\tfrac12$ es $(1-z^2)y''-2zy'+n(n+1)y=0$, y $F(-n,n+1;1;0)=1=P_n(1)$ identifica al polinomio $F(-n,n+1;1;\tfrac{1-z}2)$ con $P_n$. $\blacksquare$
+**Demostración · [Proposición 8.18](https://aaramirez.github.io/mate-ecuaciones-diferenciales/08-frobenius-y-funciones-especiales.html#ed08-gegenbauer).** Con $x=\tfrac{1-z}2$ se tiene $\dfrac{d}{dx}=-2\dfrac d{dz}$ y $x(1-x)=\dfrac{1-z^2}4$. Para [(8.8)](https://aaramirez.github.io/mate-ecuaciones-diferenciales/08-frobenius-y-funciones-especiales.html#eq:ed08-hiper) con $a=-n$, $b=n+2\lambda$, $c=\lambda+\tfrac12$ (de modo que $a+b+1=2\lambda+1$): $x(1-x)y_{xx}=(1-z^2)y_{zz}$; $c-(2\lambda+1)x=\lambda+\tfrac12-(2\lambda+1)\tfrac{1-z}2=\tfrac{(2\lambda+1)z}2$, y por tanto $[\ ]y_x=-(2\lambda+1)z\,y_z$; $-ab=n(n+2\lambda)$. La ecuación queda la del enunciado. Con $\lambda=\tfrac12$ es $(1-z^2)y''-2zy'+n(n+1)y=0$, y $F(-n,n+1;1;0)=1=P_n(1)$ identifica al polinomio $F(-n,n+1;1;\tfrac{1-z}2)$ con $P_n$.
 
 ∎
 
@@ -447,7 +447,7 @@ $$
 y(x)=\sum_{n=0}^{N-1}(-1)^nn!\,x^{n+1}+(-1)^Nx^{N+1}\int_0^\infty\frac{s^Ne^{-s}}{1+xs}\,ds .
 $$
 
-Como $1+xs\ge1$ para $x>0$, la última integral vale a lo más $N!$. $\blacksquare$
+Como $1+xs\ge1$ para $x>0$, la última integral vale a lo más $N!$.
 
 ∎
 
